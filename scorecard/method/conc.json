@@ -1,0 +1,2893 @@
+{
+ "CA": {
+  "top1": 0.057,
+  "top4": 0.102,
+  "universe": 1149,
+  "basis": "licenses",
+  "date": "FY2024-25 (report published 2026-03-01)",
+  "multistate": 0.07,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "STIIIZY (Shryne Group)",
+    "relation": "owns",
+    "stores": 65,
+    "wording": "According to its own Oct. 13, 2026 press release, STIIIZY operates 65 retail locations in California; its April 2026 release said it also has three retail stores in Michigan.",
+    "docs": [
+     "company_statement: STIIIZY press release: STIIIZY Bets Big on California as Retail Footprint Reaches 65 Stores Statewide (via Cannabis Business Times) https://www.cannabisbusinesstimes.com/dispensary/news/15837368/stiiizy-bets-big-on-california-as-retail-footprint-reaches-65-stores-statewide",
+     "company_statement: STIIIZY press release: STIIIZY Maximizes Retail Footprint Ahead of 4/20 (PR Newswire) https://www.prnewswire.com/news-releases/stiiizy-maximizes-retail-footprint-ahead-of-420-302742410.html"
+    ]
+   },
+   {
+    "name": "Catalyst Cannabis",
+    "relation": "owns",
+    "stores": 29,
+    "wording": "Catalyst Cannabis's own website lists at least 29 California store locations, each with a state retail license number.",
+    "docs": [
+     "company_statement: Catalyst Cannabis website (store directory in site footer), on article 'Catalyst Acquires Former Planet 13 Santa Ana Superstore' https://catalyst-cannabis.com/blog/catalyst-acquires-former-planet-13-santa-ana-superstore"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (CA stores acquired from Eaze)",
+    "relation": "owns",
+    "stores": 12,
+    "wording": "According to an April 2026 joint announcement, Vireo Growth operates 12 California dispensaries acquired from Eaze; Vireo's August 2026 results release says it operates in 10 states.",
+    "docs": [
+     "company_statement: Glass House Brands press release: California Retail Joint Venture with Vireo Growth https://glasshousebrands.com/?p=7090",
+     "company_statement: Vireo Growth Q2 2026 results release (GlobeNewswire) https://www.financialcontent.com/article/gnwcq-2026-8-11-vireo-growth-inc-announces-second-quarter-2026-results"
+    ]
+   },
+   {
+    "name": "Glass House Brands Inc.",
+    "relation": "owns",
+    "stores": 11,
+    "wording": "According to its April 13, 2026 press release, Glass House Brands operates 11 California retail locations.",
+    "docs": [
+     "company_statement: Glass House Brands press release: California Retail Joint Venture with Vireo Growth https://glasshousebrands.com/?p=7090"
+    ]
+   },
+   {
+    "name": "Nectar",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "Nectar's store locator lists three California stores (Costa Mesa, Merced, Daly City) alongside its Oregon stores.",
+    "docs": [
+     "company_statement: Nectar store locations page https://nectar.store/locations/"
+    ]
+   },
+   {
+    "name": "Oregrown",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Oregrown's website lists a store in Chico, California, and four in Oregon.",
+    "docs": [
+     "company_statement: Oregrown website https://oregrown.com/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Catalyst Cannabis operates 33 locations per DCC records",
+    "source": "MJBizDaily, Dec. 10, 2025 (https://mjbizdaily.com/?p=613180)",
+    "why_not_counted": "trade press; only the company's own 29 listed stores used"
+   },
+   {
+    "claim": "STIIIZY is California's largest cannabis retailer",
+    "source": "MJBizDaily, Dec. 10, 2025",
+    "why_not_counted": "trade press characterization; ranking not independently established from a regulator roster"
+   },
+   {
+    "claim": "Vireo/Glass House California retail JV would combine 23 stores under one 50/50 entity",
+    "source": "Glass House press release Apr. 13, 2026; Vireo Q2 release Aug. 11, 2026",
+    "why_not_counted": "announced but not shown as closed (subject to regulatory approval); counted as two separate owners"
+   },
+   {
+    "claim": "TerrAscend (4), Cannabist (4), Green Thumb (1), Jushi (1) California stores",
+    "source": "prior list (mso_store_counts_prior), from SEC filings",
+    "why_not_counted": "not re-opened in this pass; would add 10 stores to the multistate figure (0.079)"
+   }
+  ]
+ },
+ "OR": {
+  "top1": 0.058,
+  "top4": 0.071,
+  "universe": 764,
+  "basis": "licenses",
+  "date": "2026-05-21 (presentation date; table undated)",
+  "multistate": 0.071,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Nectar",
+    "relation": "owns",
+    "stores": 44,
+    "wording": "Nectar's own store locator lists 44 Oregon dispensaries and three in California.",
+    "docs": [
+     "company_statement: Nectar store locations page https://nectar.store/locations/"
+    ]
+   },
+   {
+    "name": "Kaleafa",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "Kaleafa's website lists six open Oregon stores and three Washington stores under the Kaleafa name.",
+    "docs": [
+     "company_statement: Kaleafa locations page https://kaleafa.com/locations/"
+    ]
+   },
+   {
+    "name": "Oregrown",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Oregrown's website lists four Oregon stores and one in Chico, California.",
+    "docs": [
+     "company_statement: Oregrown website https://oregrown.com/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "La Mota has 28 locations / was granted 50+ licenses; described as second-largest chain",
+    "source": "MapQuest listing; Willamette Week, Apr. 12, 2023",
+    "why_not_counted": "directory/news; no current company or regulator store list opened"
+   },
+   {
+    "claim": "Mr. Nice Guy has 16 Oregon locations",
+    "source": "AP via The Nugget, Nov. 21, 2018",
+    "why_not_counted": "old news report; company site could not be read"
+   },
+   {
+    "claim": "Diem Cannabis operates Oregon stores and Massachusetts stores (would be a multistate chain)",
+    "source": "Eric Casey substack ('three retail locations in Oregon'); Leafly listings",
+    "why_not_counted": "news/listings only; company locator not opened"
+   },
+   {
+    "claim": "Groundworks (Electric Lettuce, Serra, others) is one of the 'Big Four' with ~25 stores",
+    "source": "student GIS project (rbolt13.github.io)",
+    "why_not_counted": "not documentation"
+   },
+   {
+    "claim": "Nectar is 'the largest recreational cannabis dispensary chain in Oregon'",
+    "source": "Nectar text on Leafly listing; Marijuana Venture",
+    "why_not_counted": "self-description/trade press; used only to frame the top-4 upper bound, not as a ranking claim"
+   }
+  ]
+ },
+ "GA": {
+  "top1": 0.321,
+  "top4": 0.964,
+  "universe": 28,
+  "basis": "licenses",
+  "date": "2026-11-04",
+  "multistate": 0.5,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Trulieve Cannabis Corp. (licensee Trulieve GA, Inc.)",
+    "relation": "owns",
+    "stores": 9,
+    "wording": "According to the Georgia Access to Medical Cannabis Commission's license list, Trulieve GA, Inc. holds 9 of the state's 28 active dispensing licenses; Trulieve's Nov. 5, 2026 results release says it has medical operations in Florida, Georgia, Pennsylvania and West Virginia.",
+    "docs": [
+     "state_license_record: GMCC - Find a Licensed Medical Cannabis Dispensary / Verify a License (last updated Nov 4, 2026) https://www.gmcc.ga.gov/licensing/verify-a-license",
+     "company_statement: Trulieve Reports Third Quarter 2026 Results (PR Newswire, via Finviz) https://finviz.com/news/416579/trulieve-reports-third-quarter-2026-results"
+    ]
+   },
+   {
+    "name": "True Bliss Dispensary (licensees TT GA Retail, 2, 3, 4, 6, 7, 8, 9 LLC)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "According to the Commission's license list, eight dispensing licenses are held by TT GA Retail LLC entities doing business as True Bliss Dispensary.",
+    "docs": [
+     "state_license_record: GMCC - Find a Licensed Medical Cannabis Dispensary / Verify a License (last updated Nov 4, 2026) https://www.gmcc.ga.gov/licensing/verify-a-license"
+    ]
+   },
+   {
+    "name": "Fine Fettle (licensees FFD GA Smyrna/Athens/Decatur/Evans/Macon LLC)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to the Commission's license list, five dispensing licenses are held by FFD GA LLC entities, two of them doing business as Fine Fettle; Fine Fettle's website says it has dispensaries in Connecticut, Massachusetts and Georgia.",
+    "docs": [
+     "state_license_record: GMCC - Find a Licensed Medical Cannabis Dispensary / Verify a License (last updated Nov 4, 2026) https://www.gmcc.ga.gov/licensing/verify-a-license",
+     "company_statement: Fine Fettle website https://finefettle.com"
+    ]
+   },
+   {
+    "name": "Botanical Sciences (licensees Georgia Dispensary 1, 2, 3, 4, 6 LLC)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to the Commission's license list, five dispensing licenses are held by Georgia Dispensary LLC entities doing business as Botanical Sciences.",
+    "docs": [
+     "state_license_record: GMCC - Find a Licensed Medical Cannabis Dispensary / Verify a License (last updated Nov 4, 2026) https://www.gmcc.ga.gov/licensing/verify-a-license"
+    ]
+   },
+   {
+    "name": "Treevana Remedy Inc.",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "According to the Commission's license list, Treevana Remedy Inc. holds one dispensing license.",
+    "docs": [
+     "state_license_record: GMCC - Find a Licensed Medical Cannabis Dispensary / Verify a License (last updated Nov 4, 2026) https://www.gmcc.ga.gov/licensing/verify-a-license"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "True Bliss Dispensary (TT GA Retail LLCs) is owned by TheraTrue, which also operates a dispensary in Ohio - would make it a multistate chain (multistate share would be 22/28 = 0.786)",
+    "source": "Cannabis Business Times (TheraTrue CEO announcement: 'first dispensary in Cleveland'); Kalkine/press re TheraTrue 'licensed in Georgia and Ohio'",
+    "why_not_counted": "no regulator record or company statement opened that ties the TT GA Retail LLCs to TheraTrue Georgia LLC; Ohio store documented only in trade press"
+   },
+   {
+    "claim": "Grouping of separately named LLCs (TT GA Retail n, Georgia Dispensary n, FFD GA city) under one owner",
+    "source": "GMCC roster d/b/a names and naming pattern",
+    "why_not_counted": "COUNTED, but note: the roster shows common trade names, not ownership chains; GMCC rule requires each dispensing applicant to name its production license. A GMCC records request for the dispensing applications would confirm."
+   }
+  ]
+ },
+ "RI": {
+  "top1": 0.111,
+  "top4": 0.444,
+  "universe": 9,
+  "basis": "licenses",
+  "date": "2026-11-28 (accessed; renewals dated through May 2026)",
+  "multistate": 0.333,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Green Thumb Industries Inc. (RISE Warwick; licensee Summit Medical Compassion Center, Inc.)",
+    "relation": "controls_by_agreement",
+    "stores": 1,
+    "wording": "According to its 2025 annual report filed with the SEC, Green Thumb Industries lists the RISE Warwick license holder, Summit Medical Compassion Center, Inc., in its subsidiary table at 0% ownership, and the center's state ownership disclosure lists Green Thumb entities as interest holders.",
+    "docs": [
+     "state_license_record: RI DBR Form 2 - Disclosure of Owners and Interest Holders: RISE Warwick https://dbr.ri.gov/media/531/download",
+     "sec_filing: Green Thumb Industries Form 10-K, FY2025 https://www.otcmarkets.com/filing-file/b94ff68a-fec4-4e77-8224-12aaf4337b26/contents",
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   },
+   {
+    "name": "Sweetspot (licensee Plant Based Compassionate Care)",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "According to the Cannabis Control Commission's list, Plant Based Compassionate Care does business as Sweetspot Dispensary in Exeter; Sweetspot's website lists Rhode Island among five states where it operates.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers",
+     "company_statement: Sweetspot Farms website https://www.sweetspotfarms.com/"
+    ]
+   },
+   {
+    "name": "Solar Cannabis Co. (licensee Solar Therapeutics Rhode Island)",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "According to the Commission's list, Solar Therapeutics Rhode Island does business as Solar Cannabis Co. in Warwick; Solar's 2023 press release describes the Warwick store as its fourth location, after its Massachusetts dispensaries.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers",
+     "company_statement: Solar Cannabis Co. press release: Officially Arrives in Rhode Island (Newswire) https://www.newswire.com/news/solar-cannabis-co-officially-arrives-in-rhode-island-opens-its-adult-21991258"
+    ]
+   },
+   {
+    "name": "Thomas C. Slater Compassion Center",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Licensed compassion center MMP CC 001 (Providence), per the Commission's list.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   },
+   {
+    "name": "Ocean State Controlled Botanicals d/b/a Newport Cannabis Co.",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Licensed compassion center MMP CC 002 (Portsmouth), per the Commission's list.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   },
+   {
+    "name": "Aura of Rhode Island, Inc.",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Licensed compassion center MMP CC 005 (Central Falls), per the Commission's list.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   },
+   {
+    "name": "Mother Earth Wellness Inc.",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Licensed compassion center MMP CC 006 (Pawtucket), per the Commission's list.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   },
+   {
+    "name": "Green Wave CC, LLC",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Licensed compassion center MMP CC 008 (Foster), per the Commission's list.",
+    "docs": [
+     "state_license_record: RI Cannabis Control Commission - Licensed Compassion Centers https://ccc.ri.gov/cannabis-office/compassion-centers/licensed-compassion-centers"
+    ]
+   }
+  ],
+  "alleged_not_counted": []
+ },
+ "CO": {
+  "top1": 0.087,
+  "top4": 0.11,
+  "universe": 644,
+  "basis": "licenses",
+  "date": "2026-10",
+  "multistate": 0.087,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Vireo Growth Inc. (Schwazze/Star Buds/Emerald Fields, Green Dragon, LivWell assets)",
+    "relation": "owns",
+    "stores": 56,
+    "wording": "According to an Aug. 7, 2026 press release Vireo Growth filed with the SEC, its Colorado retail footprint reached 56 operational locations after it completed the purchase of 17 PharmaCann dispensaries. Vireo had managed those 17 stores under a management services agreement from March 2026 until that closing.",
+    "docs": [
+     "sec_filing: Vireo Growth Inc. Form 8-K, Exhibit 99.2: 'Vireo Growth Receives Regulatory Approval and Completes Acquisition of PharmaCann Colorado Retail Assets' https://www.sec.gov/Archives/edgar/data/0001771706/000110465926095427/tm2622759d4_ex99-2.htm",
+     "sec_filing: Vireo Growth Inc. Form 8-K, Exhibit 99.1: 'Vireo Growth Inc. Completes Acquisition of FLUENT Corp.' https://www.sec.gov/Archives/edgar/data/0001771706/000110465926128260/tm2629831d1_ex99-1.htm"
+    ]
+   },
+   {
+    "name": "Verdant Capital Partners (Native Roots dispensaries)",
+    "relation": "owns",
+    "stores": 15,
+    "wording": "According to its own Aug. 2026 press release, Verdant Capital Partners took ownership and operation of 15 Native Roots dispensaries in Colorado effective July 31, 2026.",
+    "docs": [
+     "company_statement: Verdant Capital Partners press release: 'Verdant Capital Partners Completes Acquisition of Native Roots Retail Operations' (PR Newswire) https://www.prnewswire.com/news-releases/verdant-capital-partners-completes-acquisition-of-native-roots-retail-operations-302841742.html"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "The Cannabist Company (Columbia Care) holds 8 Colorado dispensaries that it agreed to sell to Vireo",
+    "source": "Vireo Growth press release, July 20, 2026 (https://www.stocktitan.net/news/VREOF/vireo-growth-inc-to-acquire-certain-assets-of-the-cannabist-company-e4jcemit04b4.html): 'Vireo will deepen its presence in Colorado with eight dispensaries'",
+    "why_not_counted": "The count comes from the buyer's announcement, not from a Cannabist or MED record. No closing announcement was found through Nov. 23, 2026 (Vireo's news list on StockTitan), and the deal closes in stages through 2027. If it closes, Vireo would have about 64 stores (about 9.9%)."
+   },
+   {
+    "claim": "JARS (Euflora) operates 6 Colorado stores (from the input list)",
+    "source": "input list (prior research)",
+    "why_not_counted": "No company or regulator record opened"
+   },
+   {
+    "claim": "Silver Stem Fine Cannabis 'runs 11 stores across the state'",
+    "source": "Colorado Springs Gazette, April 2026 (co-CEO quoted)",
+    "why_not_counted": "News report. The company's own locator and the MED roster were not opened"
+   },
+   {
+    "claim": "Native Roots kept about 4 stores outside the Verdant sale; LivWell and Native Roots were each once described as the largest Colorado chain (21 stores)",
+    "source": "MJBizDaily, Mar. 10, 2026; Westword, Mar. 2026",
+    "why_not_counted": "Trade press"
+   },
+   {
+    "claim": "Schwazze 'remains the largest cannabis operator in the state'",
+    "source": "Zacks Small-Cap Research note, 2025",
+    "why_not_counted": "Analyst commentary, not a record"
+   }
+  ]
+ },
+ "WA": {
+  "top1": 0.011,
+  "top4": 0.042,
+  "universe": 473,
+  "basis": "licenses",
+  "date": "2024-04-03",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [],
+  "alleged_not_counted": [
+   {
+    "claim": "A regional brand (Kaleafa) may operate stores in both WA and OR",
+    "source": "input list (prior research)",
+    "why_not_counted": "No record opened. Even if true, any one group is held to 5 licenses (1.1%)"
+   }
+  ]
+ },
+ "HI": {
+  "top1": 0.167,
+  "top4": 0.583,
+  "universe": 24,
+  "basis": "open stores",
+  "date": "2025-12",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Aloha Green Holdings Inc. (Aloha Green Apothecary)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Aloha Green Holdings Inc. (Aloha Green Apothecary) had 4 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Manoa Botanicals LLC (Noa Botanicals)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Manoa Botanicals LLC (Noa Botanicals) had 4 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "TCG Retro Market 1 LLC (Cure Oahu)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee TCG Retro Market 1 LLC (Cure Oahu) had 3 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Hawaiian Ethos LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Hawaiian Ethos LLC had 3 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Lau Ola LLC (Big Island Grown)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Lau Ola LLC (Big Island Grown) had 3 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Maui Wellness Group LLC (Maui Grown Therapies)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Maui Wellness Group LLC (Maui Grown Therapies) had 3 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Pono Life Sciences Maui LLC (Pono Life Maui)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Pono Life Sciences Maui LLC (Pono Life Maui) had 2 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   },
+   {
+    "name": "Green Aloha Ltd.",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the Hawaii Department of Health's January 2026 report to the Legislature, licensee Green Aloha Ltd. had 2 retail dispensing locations as of December 2025.",
+    "docs": [
+     "state_license_record: Hawaii Dept. of Health, OMCCR, Annual Report: Medical Cannabis Dispensary Licensing System, Report to the 2026 Legislature (Table 1) https://health.hawaii.gov/opppd/files/2026/01/OMCCR_MCDLS-AR-to-2026Leg_sub-20260120.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": []
+ },
+ "TX": {
+  "top1": 0.333,
+  "top4": 1.0,
+  "universe": null,
+  "basis": "licenses (3 operating licensees)",
+  "date": "2025-12-05",
+  "multistate": null,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "Texas publishes no store counts; measured by license: 3 operating licensees.",
+  "groups": [
+   {
+    "name": "Vireo Growth Inc. (via FLUENT Corp. subsidiary Cansortium Texas, LLC, d/b/a Fluent; TCUP license #0004)",
+    "relation": "owns",
+    "stores": null,
+    "wording": "According to a Nov. 9, 2026 press release Vireo Growth filed with the SEC, Vireo completed its acquisition of FLUENT Corp. FLUENT's Texas operating entity, Cansortium Texas, LLC, which holds one of Texas's three active medical cannabis dispensing licenses, is to be sold to Legacy Therapeutics, LLC, subject to regulatory approval.",
+    "docs": [
+     "sec_filing: Vireo Growth Inc. Form 8-K, Exhibit 99.1: 'Vireo Growth Inc. Completes Acquisition of FLUENT Corp.' https://www.sec.gov/Archives/edgar/data/0001771706/000110465926128260/tm2629831d1_ex99-1.htm",
+     "state_license_record: Texas DPS, Licensed Dispensaries https://www.dps.texas.gov/section/compassionate-use-program/licensed-dispensaries"
+    ]
+   },
+   {
+    "name": "Surterra Texas LLC (d/b/a Goodblend; TCUP license #0006)",
+    "relation": "owns",
+    "stores": null,
+    "wording": "According to the Texas Department of Public Safety, Surterra Texas LLC, doing business as Goodblend, holds one of the state's three active medical cannabis dispensing licenses.",
+    "docs": [
+     "state_license_record: Texas DPS, Licensed Dispensaries https://www.dps.texas.gov/section/compassionate-use-program/licensed-dispensaries"
+    ]
+   },
+   {
+    "name": "Texas Original (TCUP license #0005)",
+    "relation": "owns",
+    "stores": null,
+    "wording": "According to the Texas Department of Public Safety, Texas Original holds one of the state's three active medical cannabis dispensing licenses.",
+    "docs": [
+     "state_license_record: Texas DPS, Licensed Dispensaries https://www.dps.texas.gov/section/compassionate-use-program/licensed-dispensaries"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Goodblend's parent is Parallel, a multistate operator (Surterra, Florida)",
+    "source": "tx.goodblend.com logo alt text: 'the parent company of Surterra- Florida Medical Marijuana Dispensaries'",
+    "why_not_counted": "Not a filing or regulator record, and the site lists no stores outside Texas. A Parallel/Surterra Florida filing or the Florida OMMU license record would settle it."
+   },
+   {
+    "claim": "Multistate operators (e.g., Green Thumb Industries, Cresco Labs) won conditional TCUP licenses",
+    "source": "MJBizDaily, Apr. 6, 2026; DPS corrected tabulation, May 8, 2026",
+    "why_not_counted": "Conditional licensees may not sell yet, and the corrected tabulation changed some awards"
+   },
+   {
+    "claim": "Fluent Texas will pass to Legacy Therapeutics, LLC",
+    "source": "Vireo 8-K Ex. 99.1, Nov. 9, 2026",
+    "why_not_counted": "Pending regulatory approval, so Vireo/FLUENT is still treated as owner"
+   }
+  ]
+ },
+ "FL": {
+  "top1": 0.2164,
+  "top4": 0.5245,
+  "universe": 795,
+  "basis": "approved medical dispensing locations, regulator count (OMMU weekly update); medical-only state",
+  "date": "2026-11-20",
+  "multistate": 0.8088,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Trulieve Cannabis Corp.",
+    "relation": "owns",
+    "stores": 172,
+    "wording": "According to the Florida Office of Medical Marijuana Use's Nov. 20, 2026 update, Trulieve has 172 approved dispensing locations in Florida.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Trulieve Form 8-K, Ex. 99.1, Q3 2026 results https://www.sec.gov/Archives/edgar/data/0001754195/000175419526000087/exhibit991trlvearningsrele.htm"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp.",
+    "relation": "owns",
+    "stores": 89,
+    "wording": "Florida's Office of Medical Marijuana Use lists 89 approved M\u00dcV dispensing locations (Nov. 20, 2026); Verano Holdings says M\u00dcV is one of its dispensary banners.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Verano Holdings Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/ccb726fd-4f4d-4647-a4ec-8521c06940a5/contents",
+     "company_statement: Verano press release: M\u00dcV Bradfordville opening (86 Florida M\u00dcV locations, 163 nationwide, 13 states) https://verano.gcs-web.com/news-releases/news-release-details/verano-hosting-grand-opening-celebration-muv-bradfordville"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 82,
+    "wording": "Florida's Office of Medical Marijuana Use lists 82 approved dispensing locations for Curaleaf Florida, LLC (Nov. 20, 2026), a Curaleaf Holdings company per its SEC filings.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Curaleaf Form 8-K, Ex. 99, Q3 2026 earnings release https://www.sec.gov/Archives/edgar/data/0001756770/000162828026069455/q326-exx99xxearningsrelease.htm"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (Green Dragon; includes former FLUENT stores)",
+    "relation": "owns",
+    "stores": 74,
+    "wording": "According to a Nov. 9, 2026 Vireo Growth release filed with the SEC, Vireo operates approximately 74 Florida dispensaries after acquiring FLUENT; the state's Nov. 20 update lists 74 Green Dragon locations.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Vireo Growth Form 8-K, Ex. 99.1: Completion of FLUENT acquisition https://www.sec.gov/Archives/edgar/data/0001771706/000110465926128260/tm2629831d1_ex99-1.htm",
+     "sec_filing: Vireo Growth Form 8-K, Ex. 99.1: Q3 2026 results https://www.sec.gov/Archives/edgar/data/0001771706/000110465926124793/vreof-ex99d1.htm"
+    ]
+   },
+   {
+    "name": "Arboretum Bidco LLC (operating as AYR; vehicle of former AYR Wellness senior noteholders)",
+    "relation": "owns",
+    "stores": 65,
+    "wording": "Florida's Office of Medical Marijuana Use lists 65 Ayr Cannabis Dispensary locations (Nov. 20, 2026). AYR Wellness said on June 2, 2026 that its Florida operations were transferred to Arboretum Bidco LLC, an entity set up by its senior secured noteholders.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "company_statement: AYR Wellness press release: closing of Florida, New Jersey and Nevada transfers to Arboretum Bidco LLC https://ir.ayrwellness.com/news-events/press-releases/detail/276/ayr-wellness-announces-closing-of-florida-new-jersey-and"
+    ]
+   },
+   {
+    "name": "TransactionCo (former Parallel/Surterra Wellness assets)",
+    "relation": "owns",
+    "stores": 43,
+    "wording": "Florida's Office of Medical Marijuana Use lists 43 Surterra Wellness locations (Nov. 20, 2026). According to a July 27, 2026 SNDL release, the Surterra business is held by a creditor vehicle ('TransactionCo') that also holds former Parallel operations in Texas and Massachusetts.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "company_statement: SNDL press release (reprinted by Cannabis Business Times): completion of Parallel transaction https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/15830945/sndl-acquires-assets-from-parallel-positions-for-nasdaqconsolidated-operations"
+    ]
+   },
+   {
+    "name": "Planet 13 Holdings Inc.",
+    "relation": "owns",
+    "stores": 34,
+    "wording": "Florida's Office of Medical Marijuana Use lists 34 Planet 13 locations (Nov. 20, 2026); Planet 13's Q3 2026 SEC filing says it holds its Florida license through its subsidiary VidaCann and also operates in Nevada and Illinois.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Planet 13 Form 10-Q, quarter ended Sept. 30, 2026 https://www.sec.gov/Archives/edgar/data/0001813452/000143774926036573/plnh20260930_10q.htm"
+    ]
+   },
+   {
+    "name": "Cresco Labs Inc. (Sunnyside)",
+    "relation": "owns",
+    "stores": 31,
+    "wording": "Florida's Office of Medical Marijuana Use lists 31 Sunnyside locations (Nov. 20, 2026); Cresco Labs' Q3 2026 financial statements identify Sunnyside as its dispensary brand and list a Florida dispensary subsidiary.",
+    "docs": [
+     "state_license_record: OMMU Weekly Update, Nov. 20, 2026 https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/112026-OMMU-Update.pdf",
+     "sec_filing: Cresco Labs unaudited interim financial statements, Q3 2026 (filed financials) https://s202.q4cdn.com/903809940/files/doc_financials/2026/q3/Q3-2026-Final.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Vireo Growth will add Planet 13's 34 Florida locations (would give Vireo about 108 and make it No. 2 in Florida).",
+    "source": "Vireo Q3 2026 8-K Ex. 99.1; Planet 13 Q3 2026 10-Q",
+    "why_not_counted": "Merger pending (stockholder meeting Dec. 10, 2026; regulatory approvals outstanding); no record shows Vireo runs the stores now."
+   },
+   {
+    "claim": "SNDL owns or controls Surterra Wellness's 43 Florida stores.",
+    "source": "SNDL July 27, 2026 release",
+    "why_not_counted": "SNDL says it holds indirect economic exposure equal to 66.7% of TransactionCo's equity through the Sunstream joint venture, accounts for it under the equity method, and only expects operational control after a future conversion. Counted under TransactionCo instead."
+   },
+   {
+    "claim": "Sanctuary Cannabis (27), Cookies Florida (20), Mint Cannabis (17), Jungle Boys (15), Insa (9) and Bloom (1) belong to chains operating in other states.",
+    "source": "Prior list figure (738 of 795 in 2+ state chains); brand presence in other states",
+    "why_not_counted": "Not documented in a record I opened tying the Florida MMTC licensee to the same owner as the out-of-state stores (brand licensing is common). Excluded from the multistate share."
+   },
+   {
+    "claim": "Trulieve still controls Harvest stores outside Florida.",
+    "source": "Trulieve Q3 2026 8-K",
+    "why_not_counted": "Not relevant to Florida count; Trulieve deconsolidated Harvest on June 3, 2026 and reports an equity investment and an MSA receivable without describing control."
+   }
+  ]
+ },
+ "NJ": {
+  "top1": 0.0159,
+  "top4": 0.054,
+  "universe": 315,
+  "basis": "open stores, regulator figure stated as 'more than 315 medicinal and recreational dispensaries open' (includes a small number of medical-only dispensaries; late",
+  "date": "2026-07-16",
+  "multistate": 0.041,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "TerrAscend Corp. (The Apothecarium; Union Chill; Aunt Mary's)",
+    "relation": "owns 3; controls_by_agreement 2 (company-described option/consolidated-entity structures)",
+    "stores": 5,
+    "wording": "TerrAscend says it has five retail locations in New Jersey; for one of them, Aunt Mary's in Flemington, its Sept. 16, 2026 release describes an option to buy a 35% stake.",
+    "docs": [
+     "company_statement: TerrAscend press release: Closing of Aunt Mary's transaction (GlobeNewswire) https://www.globenewswire.com/news-release/2026/09/16/3363349/0/en/index.html",
+     "state_license_record: NJ Department of Health release: TerrAscend issued permit to dispense in Phillipsburg as 'The Apothecarium' https://www.nj.gov/health/news/2020/approved/20201123a.shtml"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to Curaleaf's Q3 2026 earnings release filed with the SEC, it has four dispensaries in New Jersey.",
+    "docs": [
+     "sec_filing: Curaleaf Form 8-K, Ex. 99, Q3 2026 earnings release https://www.sec.gov/Archives/edgar/data/0001756770/000162828026069455/q326-exx99xxearningsrelease.htm"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Verano Holdings has said it operates four Zen Leaf dispensaries in New Jersey (Mount Holly, Elizabeth, Lawrence Township and Neptune Township).",
+    "docs": [
+     "company_statement: Verano press release: Opening of Zen Leaf Mount Holly, fourth NJ dispensary (Cboe Canada filing page) https://www.cboe.com/ca/equities/securities/VRNO/5548288342070038",
+     "sec_filing: Verano Holdings Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/ccb726fd-4f4d-4647-a4ec-8521c06940a5/contents"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Vireo Growth will acquire Cannabist's New Jersey retail assets.",
+    "source": "Vireo Q3 2026 8-K Ex. 99.1",
+    "why_not_counted": "Agreement pending; NJ assets not closed and no NJ store count given."
+   },
+   {
+    "claim": "Ascend Wellness has more New Jersey stores through partner-owned locations (e.g., East Coasting, Eatontown).",
+    "source": "Ascend Q3 2026 8-K (last10k copy)",
+    "why_not_counted": "Ascend calls these 'partner owned and operated'; no record I opened shows Ascend runs them, and its NJ store count is not stated."
+   },
+   {
+    "claim": "Arboretum (former AYR) operates 3 NJ stores; GTI (RISE), Ascend, iAnthus, Acreage, Cannabist and Sweetspot each hold about 3-4.",
+    "source": "AYR June 2, 2026 release (NJ operations transferred to Arboretum New Jersey LLC, no count); trade press; prior list",
+    "why_not_counted": "Store counts not documented in a record I opened. Each would be at or below 4 stores, so none changes the top owner."
+   }
+  ]
+ },
+ "WV": {
+  "top1": 0.1316,
+  "top4": 0.4474,
+  "universe": 76,
+  "basis": "licenses (state-issued active dispensary licenses, Nov. 2026, from the state's NCS Analytics transparency dashboard linked by the Office of Medical Cannabis); t",
+  "date": "2026-11-18",
+  "multistate": 0.2237,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Trulieve Cannabis Corp.",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "The West Virginia Office of Medical Cannabis's 2025 biennial report lists 10 dispensary locations under four Trulieve-named permittees.",
+    "docs": [
+     "state_license_record: WV Office of Medical Cannabis, 2025 Biennial Report (Nov. 1, 2023-Oct. 31, 2025) https://omc.wv.gov/media/9/download?inline",
+     "sec_filing: Trulieve Form 8-K, Ex. 99.1, Q3 2026 results https://www.sec.gov/Archives/edgar/data/0001754195/000175419526000087/exhibit991trlvearningsrele.htm"
+    ]
+   },
+   {
+    "name": "Harvest Care Medical, LLC",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "The West Virginia Office of Medical Cannabis's 2025 biennial report lists 10 dispensary locations for Harvest Care Medical, LLC.",
+    "docs": [
+     "state_license_record: WV OMC 2025 Biennial Report https://omc.wv.gov/media/9/download?inline"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Verano WV LLC; Zen Leaf)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "The West Virginia Office of Medical Cannabis's 2025 biennial report lists seven dispensary locations for Verano WV LLC.",
+    "docs": [
+     "state_license_record: WV OMC 2025 Biennial Report https://omc.wv.gov/media/9/download?inline",
+     "sec_filing: Verano Holdings Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/ccb726fd-4f4d-4647-a4ec-8521c06940a5/contents"
+    ]
+   },
+   {
+    "name": "Firelands (Mountaineer Releaf, LLC and Mountaineer Remedy LLC)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "The West Virginia Office of Medical Cannabis's 2025 biennial report lists seven dispensary locations under two permittees it labels 'Firelands.'",
+    "docs": [
+     "state_license_record: WV OMC 2025 Biennial Report https://omc.wv.gov/media/9/download?inline"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Columbia Care WV LLC's 5 locations belong to The Cannabist Company (formerly Columbia Care), a multistate operator now in a creditor-protection sale process.",
+    "source": "OMC Table 15 permittee name; prior list",
+    "why_not_counted": "I did not open a Cannabist filing tying the WV permittee to the parent or showing who holds it after the sale process. Counted as a 5-store group but not in the multistate share."
+   },
+   {
+    "claim": "Logan Investment Partners, LLC (5) and Logan Investments (1) are one owner; HCWV Sub LLC (2) is affiliated with Harvest Care Medical; Greenlight operates 7 WV stores; Firelands and Yuma Way operate in other states.",
+    "source": "Name similarity; prior list",
+    "why_not_counted": "No record I opened links these permittees. If HCWV Sub were Harvest Care's, Harvest Care would have 12 (15.8%) and be the single largest owner."
+   },
+   {
+    "claim": "Harvest Care Medical says it runs 10 stores; state finder showed 9 of 65.",
+    "source": "Prior list",
+    "why_not_counted": "Superseded: state report lists 10 locations."
+   }
+  ]
+ },
+ "IA": {
+  "top1": 0.6,
+  "top4": 1.0,
+  "universe": 5,
+  "basis": "open stores (licensed medical cannabidiol dispensaries listed by the regulator); medical-only state",
+  "date": "2026-11-25",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Iowa Cannabis Company",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "Iowa's Department of Health and Human Services lists three of the state's five medical dispensaries under the Iowa Cannabis Company name, and the company's website lists locations in Waterloo, Iowa City and Council Bluffs.",
+    "docs": [
+     "state_license_record: Iowa HHS dispensary list https://hhs.iowa.gov/health-prevention/medical-cannabis-patients-caregivers",
+     "company_statement: Iowa Cannabis Company website, locations https://iacanna.com/"
+    ]
+   },
+   {
+    "name": "Bud & Mary's",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Iowa's Department of Health and Human Services lists two Bud & Mary's dispensaries, in Windsor Heights and Sioux City.",
+    "docs": [
+     "state_license_record: Iowa HHS dispensary list https://hhs.iowa.gov/health-prevention/medical-cannabis-patients-caregivers"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Iowa Cannabis Company is part of Cannabis & Glass, a chain that also operates in Washington and Oregon.",
+    "source": "Prior list",
+    "why_not_counted": "No record I opened ties the Iowa licensee to Cannabis & Glass; HHS does not publish licensee owners and the company site names no parent."
+   },
+   {
+    "claim": "Bud & Mary's operates dispensaries in other states (e.g., Utah).",
+    "source": "Brand name / company URL structure",
+    "why_not_counted": "Company page could not be opened; no record ties the Iowa licensee to out-of-state stores."
+   }
+  ]
+ },
+ "VA": {
+  "top1": 0.28,
+  "top4": 1.0,
+  "universe": 0,
+  "basis": "open stores: no adult-use retail stores exist yet. The regulator says retail cannabis sales begin July 1, 2027. The 25 existing dispensaries are medical-only an",
+  "date": "2026-11-28",
+  "multistate": null,
+  "cap": "Yes (not confirmed)",
+  "confidence": "medium",
+  "note": "No adult-use store is open until July 2027; measured on the 25 medical dispensaries open now (AYR Virginia 7, Jushi 6, GTI 6, Verano 6, per the regulator).",
+  "groups": [],
+  "alleged_not_counted": [
+   {
+    "claim": "AYR Virginia's permits and 7 stores are now held by Arboretum Virginia LLC, part of the former AYR noteholders' Arboretum group (which also holds FL, NJ, NV stores).",
+    "source": "Business of Cannabis article (June 3, 2026)",
+    "why_not_counted": "Trade press only; the AYR June 2, 2026 release I opened covers FL, NJ and NV, not Virginia; the regulator still lists the owner as 'AYR Virginia'. Not counted in the documented multistate share."
+   },
+   {
+    "claim": "Jushi operates stores in other states.",
+    "source": "Prior list",
+    "why_not_counted": "No Jushi filing opened; excluded from the documented multistate share."
+   }
+  ]
+ },
+ "ND": {
+  "top1": 0.5,
+  "top4": 1.0,
+  "universe": 8,
+  "basis": "open stores (registered medical dispensaries listed by regulator)",
+  "date": "2026-11-28",
+  "multistate": 0.5,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "The North Dakota Department of Health and Human Services lists four registered dispensaries operating under the Curaleaf name (Devils Lake, Jamestown, Dickinson and Minot), and Curaleaf's own investor presentation reports four North Dakota dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: ND HHS Dispensary Locations https://www.hhs.nd.gov/mm/dispensary-locations",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Pure Dakota Health",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "The state lists three dispensaries under the Pure Dakota Health name (Bismarck, Fargo, Williston); in 2025 legislative testimony, the company's CEO described Pure Dakota Health as having dispensaries in those three cities.",
+    "docs": [
+     "state_license_record: ND HHS Dispensary Locations https://www.hhs.nd.gov/mm/dispensary-locations",
+     "company_statement: Testimony of Casey Neumann, CEO of Pure Dakota Health, to ND Senate Human Services Committee (SB 2294), Jan. 29, 2025 https://ndlegis.gov/assembly/69-2025/testimony/SHUMSER-2294-20250129-32251-F-NEUMANN_CASEY_J.pdf"
+    ]
+   },
+   {
+    "name": "We-Mend LLC (Strive Life - Grand Forks)",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "The state lists one dispensary, Strive Life, in Grand Forks.",
+    "docs": [
+     "state_license_record: ND HHS Dispensary Locations https://www.hhs.nd.gov/mm/dispensary-locations"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Strive Life Grand Forks is a partner of Item 9 Labs Corp. following Item 9 Labs' 'Strive Life' business model",
+    "source": "Item 9 Labs press release via Benzinga (https://www.benzinga.com/node/13778042)",
+    "why_not_counted": "Describes a brand/business-model partnership; no record shows Item 9 Labs owns or runs the store. Not opened beyond search snippet; Item 9 Labs not treated as a controlling group."
+   }
+  ]
+ },
+ "DE": {
+  "top1": 0.214,
+  "top4": 0.786,
+  "universe": 14,
+  "basis": "open stores (licensed compassion-center dispensary locations listed by the regulator, all holding or eligible for conversion licenses; 13 reported selling adult",
+  "date": "2026-09-01",
+  "multistate": 0.143,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Arboretum DE PermitCo LLC (stores listed by OMC as 'AYR Wellness'; former Columbia Care Delaware / The Cannabist Company)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "Delaware's Office of the Marijuana Commissioner lists three dispensaries under the name AYR Wellness, at the Wilmington, Smyrna and Rehoboth Beach addresses formerly operated by Columbia Care. According to a May 2026 SEC filing by The Cannabist Company, its Delaware subsidiary sold substantially all of its Delaware assets to Arboretum DE PermitCo LLC.",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/",
+     "sec_filing: The Cannabist Company Holdings Inc. Form 8-K (event date May 7, 2026), Item 2.01 https://www.streetinsider.com/Basic+Content/Form+8-K+Cannabist+Co+Holdings+For%3A+May+07/26461053.html"
+    ]
+   },
+   {
+    "name": "The Farm",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "The state lists three dispensaries operated under The Farm name (Felton, New Castle and Frankford).",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/"
+    ]
+   },
+   {
+    "name": "Fresh Delaware",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "The state lists three dispensaries operated under the Fresh Delaware name (Newark, Milford and Seaford).",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/"
+    ]
+   },
+   {
+    "name": "MariMed Inc. (Thrive Dispensary)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "The state lists two Thrive Dispensary locations (Wilmington and Lewes). MariMed Inc. states in its investor materials that its 13 dispensaries in Massachusetts, Illinois, Maryland, Delaware and Ohio operate under the Thrive brand, and its SEC filings describe a dispensary facility it owns in Delaware.",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/",
+     "sec_filing: MariMed Inc. Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/503d7b91-e477-47de-b90b-d1cfe2012e4e/contents",
+     "company_statement: MariMed 4Q25 Investor Deck https://d1io3yog0oux5.cloudfront.net/_a6b784526dee8ea2ef48f69b3a4a7279/marimedadvisors/db/461/5259/pdf/4Q+25+IR+Deck+FINAL.pdf"
+    ]
+   },
+   {
+    "name": "Best Buds (CannTech)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "The state lists two Best Buds (CannTech) dispensaries, in Dover and Georgetown.",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/"
+    ]
+   },
+   {
+    "name": "Field Supply Cannabis & Provisions",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "The state lists one Field Supply dispensary, in Wilmington.",
+    "docs": [
+     "state_license_record: Delaware OMC Dispensaries https://omc.delaware.gov/dispensaries/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "The three Delaware 'AYR Wellness' stores belong to the same Arboretum group (Arboretum Bidco LLC / Arboretum Investments LLC, the vehicle of Ayr's senior noteholders) that took over Ayr's Florida, New Jersey and Nevada operations, which would make them multistate-chain stores",
+    "source": "Inference from the OMC 'AYR Wellness' label, the buyer name 'Arboretum DE PermitCo LLC', and AYR Wellness's June 2, 2026 release (https://d1io3yog0oux5.cloudfront.net/_3fe221cf2f9719447f6bc3e8c493be97/ayrstrategies/news/2026-06-02_AYR_Wellness_Announces_Closing_of_Florida_New_276.pdf) saying Arboretum intends to operate as 'Ayr Wellness'",
+    "why_not_counted": "No opened record states that Arboretum DE PermitCo LLC is a subsidiary or affiliate of Arboretum Bidco; the Ayr release does not mention Delaware. If confirmed, multistate share rises to 5/14 = 35.7%."
+   },
+   {
+    "claim": "Mint Cannabis, a retail-only licensee, is about to open a store near Georgetown",
+    "source": "WHYY Sept. 8, 2026 (https://whyy.org/articles/delaware-retail-cannabis-sales-fall-slow/) - deputy commissioner said it should open in September",
+    "why_not_counted": "News only; not on the OMC dispensary list; no record found that it has opened."
+   }
+  ]
+ },
+ "NV": {
+  "top1": 0.12,
+  "top4": 0.324,
+  "universe": 108,
+  "basis": "licensed retail stores listed by regulator (109 listed; 1 medical-only excluded; 3 consumption lounges and tribal stores not included)",
+  "date": "2026-10-02",
+  "multistate": 0.333,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Green Thumb Industries Inc. (RISE)",
+    "relation": "owns",
+    "stores": 13,
+    "wording": "According to its 2025 annual report, Green Thumb Industries holds up to thirteen adult-use retail locations in Nevada; the Nevada Cannabis Compliance Board's Oct. 2, 2026 list shows 13 stores operating under the RISE name.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/",
+     "state_license_record: CCB Single Business Entity: Integral Associates LLC, DBA RISE, D044 https://ccb.nv.gov/single-business-entity/?pdb=956",
+     "sec_filing: Green Thumb Industries Form 10-K FY2025 (filed 2026-02-25) https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/gtbif-20251231.htm"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (Deep Roots Harvest; Silver State Relief via C21 Investments)",
+    "relation": "owns",
+    "stores": 9,
+    "wording": "According to Vireo Growth's SEC filings, it completed its merger with Deep Roots in June 2025 and its acquisition of C21 Investments, owner of the three Silver State Relief dispensaries, in August 2026. The state's Oct. 2 list shows six Deep Roots Harvest and three Silver State Relief stores.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/",
+     "state_license_record: CCB owner/officer affiliation search https://ccb.nv.gov/license-search",
+     "sec_filing: Vireo Growth Form 10-Q Q2 2026 https://www.sec.gov/Archives/edgar/data/1771706/000110465926097118/vreof-20260630x10q.htm",
+     "sec_filing: Vireo Growth Form 8-K Ex. 99.1 (Aug. 21, 2026) - completion of C21 Investments acquisition https://www.sec.gov/Archives/edgar/data/1771706/000110465926101481/tm2623956d2_ex99-1.htm"
+    ]
+   },
+   {
+    "name": "Thrive Cannabis Marketplace (trade-name group; owner not verified)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "The state lists seven stores operating under the Thrive Cannabis Marketplace name.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "The state lists six stores under the Curaleaf name; Curaleaf's own investor presentation reports six Nevada dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "The Dispensary (trade-name group; see alleged_not_counted re Arboretum/Ayr)",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "The state lists six stores operating under the name The Dispensary.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to Verano's 2025 annual report, it has five operating dispensaries in Nevada; the state lists five Zen Leaf stores.",
+    "docs": [
+     "state_license_record: CCB List of Licensees (10/02/2026) https://ccb.nv.gov/list-of-licensees/",
+     "sec_filing: Verano Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1848416/000162828026017011/vrnof-20251231.htm"
+    ]
+   },
+   {
+    "name": "The Source (trade-name group; owner not verified)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "The state lists five stores under the name The Source.",
+    "docs": [
+     "state_license_record: CCB List of Licensees https://ccb.nv.gov/list-of-licensees/"
+    ]
+   },
+   {
+    "name": "Jushi Holdings Inc. (Beyond/Hello)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to its 2025 annual report, Jushi holds licenses for three Nevada dispensaries; the state lists three Beyond/Hello stores.",
+    "docs": [
+     "state_license_record: CCB List of Licensees https://ccb.nv.gov/list-of-licensees/",
+     "sec_filing: Jushi Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1909747/000162828026022436/jush-20251231.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "The six 'The Dispensary' stores belong to Arboretum (the Ayr Wellness senior-noteholder vehicle; Ayr's Nevada operations transferred to Arboretum Nevada LLC on June 2, 2026), a multistate operator",
+    "source": "AYR Wellness release June 2, 2026 (https://d1io3yog0oux5.cloudfront.net/_3fe221cf2f9719447f6bc3e8c493be97/ayrstrategies/news/2026-06-02_AYR_Wellness_Announces_Closing_of_Florida_New_276.pdf); a search-engine snippet of a CCB entity page showed 'Arboretum NV PermitCo LLC, DBA The Dispensary' but the page (pdb IDs) had changed when opened",
+    "why_not_counted": "The Ayr release does not name the Nevada stores or DBA, and the CCB entity record could not be re-opened. Grouped as a trade-name group but excluded from multistate share. If confirmed: multistate share = 42/108 = 38.9%."
+   },
+   {
+    "claim": "Vireo has 'approximately 14 operational dispensaries' in Nevada",
+    "source": "Vireo 8-K Ex. 99.1, Aug. 21, 2026",
+    "why_not_counted": "Company statement; CCB list shows only 9 stores under Vireo-linked names (Deep Roots Harvest 6, Silver State Relief 3). The 14 may count licenses (NV dual medical/adult-use) or stores under other names not documented. If Vireo truly controls 14 storefronts, it would be the top owner (13.0%)."
+   },
+   {
+    "claim": "Planet 13 Holdings owns Medizin in addition to its Planet 13 superstore; Mint Cannabis, Cookies, Greenlight and others are out-of-state chains",
+    "source": "General knowledge / prior list",
+    "why_not_counted": "No record opened in this pass; Planet 13 (1 store listed) and others left out of multistate share."
+   }
+  ]
+ },
+ "IL": {
+  "top1": 0.036,
+  "top4": 0.146,
+  "universe": 274,
+  "basis": "licenses (active Adult Use Dispensing Organization licenses, each listed with a street address; operating status not stated)",
+  "date": "2026-01-09",
+  "multistate": 0.182,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Illinois' license list shows 10 dispensaries under the Curaleaf name, and Curaleaf's investor presentation reports 10 Illinois dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Green Thumb Industries Inc. (RISE)",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "According to its 2025 annual report, Green Thumb Industries has 10 operating Illinois dispensaries, which it describes as the statutory cap.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "sec_filing: Green Thumb Industries Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/gtbif-20251231.htm"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "According to Verano's 2025 annual report, it operates 10 dispensaries in Illinois.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "sec_filing: Verano Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1848416/000162828026017011/vrnof-20251231.htm"
+    ]
+   },
+   {
+    "name": "Ascend Wellness Holdings, Inc.",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Illinois' license list shows 10 dispensaries under the Ascend name. Ascend Wellness Holdings' SEC filings say it owns, manages and operates dispensaries in Illinois and six other states.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "sec_filing: Ascend Wellness Holdings Form 10-Q Q2 2026 https://www.sec.gov/Archives/edgar/data/1756390/000162828026056352/aawh-20260630.htm"
+    ]
+   },
+   {
+    "name": "Cresco Labs (Sunnyside) - trade-name group",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Illinois' license list shows 10 dispensaries under the Sunnyside name.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf"
+    ]
+   },
+   {
+    "name": "Ivy Hall - trade-name group (owner not verified)",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Illinois' license list shows 10 dispensaries under the Ivy Hall name.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf"
+    ]
+   },
+   {
+    "name": "MariMed Inc. (Thrive)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to MariMed's SEC filing, it owns and operates five adult-use dispensaries in Illinois.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "sec_filing: MariMed Form 10-Q Q3 2025 https://www.otcmarkets.com/filing-file/503d7b91-e477-47de-b90b-d1cfe2012e4e/contents"
+    ]
+   },
+   {
+    "name": "Jushi Holdings Inc. (Beyond/Hello)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to Jushi's 2025 annual report, it held five Illinois adult-use dispensaries at year-end 2025, one of which was turned over to a buyer in January 2026.",
+    "docs": [
+     "state_license_record: IDFPR Adult Use Dispensary list https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/licenselookup/adultusedispensaries.pdf",
+     "sec_filing: Jushi Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1909747/000162828026022436/jush-20251231.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Sunnyside stores are owned by Cresco Labs, a multistate operator",
+    "source": "Prior list / general knowledge",
+    "why_not_counted": "No Cresco filing opened (search budget exhausted); grouped by trade name but excluded from multistate share. Including Cresco: multistate = 60/274 = 21.9%."
+   },
+   {
+    "claim": "Verilife (8 stores), Bloc (7), Consume (6), Windy City Cannabis (6), Cookies (5), Mission (3, 4Front), Cannabist (2), Planet 13 (1) are multistate chains or licensed brands",
+    "source": "IDFPR list shows the names only",
+    "why_not_counted": "No parent record opened; excluded from multistate share."
+   }
+  ]
+ },
+ "MA": {
+  "top1": 0.007,
+  "top4": 0.03,
+  "universe": 406,
+  "basis": "licenses (Marijuana Retailer licenses with status Active in the CCC's 'Adult-Use Marijuana Establishment Licenses, Commence Ops' dataset; extracted in chunks, +",
+  "date": "2026-11-28",
+  "multistate": 0.03,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Green Thumb Industries Inc. (RISE)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to its 2025 annual report, Green Thumb Industries has three adult-use dispensaries in Massachusetts.",
+    "docs": [
+     "sec_filing: Green Thumb Industries Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/gtbif-20251231.htm",
+     "state_license_record: CCC commence-ops dataset https://masscannabiscontrol.com/resource/l_licenses_commence_ops.csv?print=1"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "State records show three active adult-use retail licenses held by Curaleaf Massachusetts, Inc.; Curaleaf reports four Massachusetts dispensaries in total.",
+    "docs": [
+     "state_license_record: CCC commence-ops dataset https://masscannabiscontrol.com/resource/l_licenses_commence_ops.csv?print=1",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Insa (I.N.S.A., Inc. / Insa, Inc.)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "State records show three active adult-use retail licenses held by I.N.S.A., Inc. and Insa, Inc.",
+    "docs": [
+     "state_license_record: CCC commence-ops dataset https://masscannabiscontrol.com/resource/l_licenses_commence_ops.csv?print=1"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp.",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to Verano's 2025 annual report, it operates two Massachusetts dispensaries, in Sharon and Plymouth.",
+    "docs": [
+     "sec_filing: Verano Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1848416/000162828026017011/vrnof-20251231.htm"
+    ]
+   },
+   {
+    "name": "Jushi Holdings Inc. (Nature's Remedy)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to Jushi's 2025 annual report, it operates two adult-use dispensaries in Massachusetts under the Nature's Remedy brand.",
+    "docs": [
+     "sec_filing: Jushi Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1909747/000162828026022436/jush-20251231.htm",
+     "state_license_record: CCC commence-ops dataset https://masscannabiscontrol.com/resource/l_licenses_commence_ops.csv?print=1"
+    ]
+   },
+   {
+    "name": "Ascend Wellness Holdings, Inc.",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "State records show two active adult-use retail licenses held by Ascend Mass, LLC; Ascend Wellness Holdings reports operating dispensaries in Massachusetts and six other states.",
+    "docs": [
+     "state_license_record: CCC commence-ops dataset https://masscannabiscontrol.com/resource/l_licenses_commence_ops.csv?print=1",
+     "sec_filing: Ascend Wellness Holdings 10-Q Q2 2026 https://www.sec.gov/Archives/edgar/data/1756390/000162828026056352/aawh-20260630.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "A 2026 Massachusetts law raised the per-owner cap to 6 retail licenses (5 for most owners for now); Insa holds 6 stores",
+    "source": "Prior list (list_4.json)",
+    "why_not_counted": "Not confirmed: Curaleaf's Aug. 2026 10-Q still describes the three-license limit, and the CCC dataset shows only 3 active retail licenses under Insa entity names. Search budget was exhausted before the statute could be checked. If true and Insa has 6, top1 = 6/406 = 1.5% - still far below any concentration threshold."
+   },
+   {
+    "claim": "Other licensees belong to multistate chains (e.g., MariMed via ARL Healthcare (3), Ayr/Arboretum via Sira Naturals (3), Cannabist via Patriot Care (2), PharmaCann via Pharmacannis Massachusetts (2), Holistic Industries (3), Theory Wellness (3), Good Chemistry, Cookies, Cresco); prior list said 17 multistate chains hold ~13.8% of stores",
+    "source": "Prior list / general knowledge",
+    "why_not_counted": "No parent record opened tying these MA licensees to multistate parents; excluded. Multistate share of 3.0% is a documented floor only."
+   }
+  ]
+ },
+ "MI": {
+  "top1": 0.048,
+  "top4": 0.114,
+  "universe": 835,
+  "basis": "licenses",
+  "date": "2026-02-28",
+  "multistate": 0.061,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Lume Cannabis Co.",
+    "relation": "owns",
+    "stores": 40,
+    "wording": "Lume's website lists 40 Michigan locations.",
+    "docs": [
+     "company_statement: Lume locations page https://www.lume.com/locations"
+    ]
+   },
+   {
+    "name": "JARS Cannabis",
+    "relation": "owns",
+    "stores": 34,
+    "wording": "JARS's website lists 34 Michigan stores (another line on the same page says 33).",
+    "docs": [
+     "company_statement: JARS Michigan page https://jarscannabis.com/mi",
+     "company_statement: JARS locations page https://jarscannabis.com/locations"
+    ]
+   },
+   {
+    "name": "Cloud Cannabis",
+    "relation": "owns",
+    "stores": 11,
+    "wording": "Cloud Cannabis's website lists 11 Michigan dispensaries.",
+    "docs": [
+     "company_statement: Cloud Cannabis website https://www.cloudcannabis.com/"
+    ]
+   },
+   {
+    "name": "C3 Industries (High Profile)",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "High Profile's website lists 10 open Michigan stores.",
+    "docs": [
+     "company_statement: High Profile locations page https://highprofilecannabis.com/locations/"
+    ]
+   },
+   {
+    "name": "Ascend Wellness Holdings, Inc.",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "Ascend's website lists six Michigan dispensaries.",
+    "docs": [
+     "company_statement: Ascend store list https://letsascend.com/"
+    ]
+   },
+   {
+    "name": "Joyology",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "Joyology's website lists five Michigan locations.",
+    "docs": [
+     "company_statement: Joyology website https://joyology.com/"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "The Zen Leaf website lists one Michigan store, in Buchanan.",
+    "docs": [
+     "company_statement: Zen Leaf dispensary locations https://zenleafdispensaries.com/locations/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "JARS had 21 Michigan stores (Feb. 2024); about 47 of 850 licenses belong to multistate chains",
+    "source": "Prior list",
+    "why_not_counted": "Superseded by JARS's current locator (34); 47-store chain figure not supported by any record opened."
+   },
+   {
+    "claim": "House of Dank, Skymint, Pleasantrees, Puff, Gage/Cookies and others operate sizable Michigan chains",
+    "source": "General knowledge / prior list",
+    "why_not_counted": "Company sites blocked automated reads or showed no locations; not counted."
+   }
+  ]
+ },
+ "OH": {
+  "top1": 0.034,
+  "top4": 0.129,
+  "universe": 233,
+  "basis": "open stores",
+  "date": "2026-10-26",
+  "multistate": 0.193,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Greenlight",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "Greenlight's website lists eight Ohio dispensaries.",
+    "docs": [
+     "company_statement: Greenlight Dispensary website https://greenlightdispensary.com/"
+    ]
+   },
+   {
+    "name": "Trulieve-branded Ohio stores (Trulieve Cannabis Corp. / Harvest Enterprises)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "Trulieve's dispensary locator lists eight Ohio locations.",
+    "docs": [
+     "company_statement: Trulieve dispensary locator https://www.trulieve.com/dispensaries"
+    ]
+   },
+   {
+    "name": "Ascend Wellness Holdings, Inc.",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "Ascend's website lists seven Ohio dispensaries; the company says its store count includes partner-owned and -operated dispensaries.",
+    "docs": [
+     "company_statement: Ascend (letsascend.com) store list https://letsascend.com/",
+     "company_statement: Ascend Wellness Holdings corporate site https://awholdings.com/"
+    ]
+   },
+   {
+    "name": "Bloom (Bloom Medicinals)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "Bloom's website lists seven open Ohio dispensaries and one in Maryland.",
+    "docs": [
+     "company_statement: Bloom website (bloommarijuana.com) https://bloommarijuana.com/"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "According to Verano's SEC filings it operates Zen Leaf dispensaries; the Zen Leaf website lists six Ohio stores.",
+    "docs": [
+     "company_statement: Zen Leaf dispensary locations https://zenleafdispensaries.com/locations/",
+     "sec_filing: Verano Holdings Corp. Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/ccb726fd-4f4d-4647-a4ec-8521c06940a5/contents"
+    ]
+   },
+   {
+    "name": "Shangri-La Dispensaries",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "Shangri-La's website lists six Ohio dispensaries.",
+    "docs": [
+     "company_statement: Shangri-La Dispensaries website https://shangriladispensaries.com/"
+    ]
+   },
+   {
+    "name": "Theory Wellness",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Theory Wellness's website lists two Ohio dispensaries, in Columbus and Sherwood.",
+    "docs": [
+     "company_statement: Theory Wellness Ohio page https://theorywellness.org/oh"
+    ]
+   },
+   {
+    "name": "Insa",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Insa's website lists one Ohio dispensary, in Willoughby Hills.",
+    "docs": [
+     "company_statement: Insa website https://www.insa.com/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Green Thumb (6), Jushi (6), Cresco (6), Curaleaf (5), Cannabist (5), Acreage (5), Ayr (4), TerrAscend (1), MariMed (1) Ohio stores",
+    "source": "Prior list (mso_store_counts_prior), dated 2023-2026",
+    "why_not_counted": "Store pages unreadable (JavaScript or blocked) and the filings were not opened in this pass; web search budget ran out."
+   }
+  ]
+ },
+ "VT": {
+  "top1": 0.009,
+  "top4": 0.036,
+  "universe": 110,
+  "basis": "licenses",
+  "date": "2026-03",
+  "multistate": 0.018,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Sweetspot",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Sweetspot's website lists one Vermont store, in Essex Junction, alongside stores in four other states.",
+    "docs": [
+     "company_statement: Sweetspot store list https://sweetspotfarms.com/store"
+    ]
+   },
+   {
+    "name": "Theory Wellness",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Theory Wellness's website lists Vermont among the states where it has locations.",
+    "docs": [
+     "company_statement: Theory Wellness website https://theorywellness.org/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "FWR Inc. d/b/a Grassroots Vermont / HELLOHI and other former medical dispensaries (integrated licensees) are affiliated with out-of-state operators",
+    "source": "CCB Dec. 2024 board deck (search result, not opened in full)",
+    "why_not_counted": "No ownership record opened; integrated licensees are not in the retailer license count above."
+   }
+  ]
+ },
+ "CT": {
+  "top1": 0.133,
+  "top4": 0.373,
+  "universe": 75,
+  "basis": "open stores",
+  "date": "2026-11-28",
+  "multistate": 0.56,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Fine Fettle",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Fine Fettle's website lists 10 Connecticut locations, and Connecticut's retail roster lists 10 licensees with 'FFD' names in those towns, several of them equity joint ventures.",
+    "docs": [
+     "company_statement: Fine Fettle locations page https://www.finefettle.com/locations",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "According to Verano's SEC filings, the company operates Zen Leaf dispensaries; the Zen Leaf website lists seven Connecticut stores, matching seven Zen Leaf locations on the state roster.",
+    "docs": [
+     "company_statement: Zen Leaf dispensary locations https://zenleafdispensaries.com/locations/",
+     "sec_filing: Verano Holdings Corp. Form 10-Q, quarter ended Sept. 30, 2025 https://www.otcmarkets.com/filing-file/ccb726fd-4f4d-4647-a4ec-8521c06940a5/contents",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Budr Cannabis",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "Budr Cannabis's website lists seven Connecticut stores and one in New York; the state roster lists seven Budr-named or Budr-branded licensed locations.",
+    "docs": [
+     "company_statement: Budr Cannabis website locations https://budrcannabis.com/",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Connecticut's retail roster lists four licensees named Curaleaf; Curaleaf states it operates dispensaries in 15 states.",
+    "docs": [
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD",
+     "company_statement: Curaleaf investor relations overview https://ir.curaleaf.com/"
+    ]
+   },
+   {
+    "name": "C3 Industries (High Profile)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "High Profile's website lists four Connecticut stores; the state roster shows High Profile or C3-named licensees in those four towns.",
+    "docs": [
+     "company_statement: High Profile locations page https://highprofilecannabis.com/locations/",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Shangri-La Dispensaries",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Shangri-La's website lists four Connecticut stores, matching four Shangri-La locations on the state roster.",
+    "docs": [
+     "company_statement: Shangri-La Dispensaries website https://shangriladispensaries.com/",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Sweetspot",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Sweetspot's website lists two Connecticut stores, in Stamford and West Hartford.",
+    "docs": [
+     "company_statement: Sweetspot store list https://sweetspotfarms.com/store",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   },
+   {
+    "name": "Insa",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Insa's website lists two Connecticut stores, in Hartford and New Haven.",
+    "docs": [
+     "company_statement: Insa website https://www.insa.com/",
+     "state_license_record: DCP retail locations dataset https://data.ct.gov/api/views/42yd-3x3d/rows.json?accessType=DOWNLOAD"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Higher Collective operates 7 Connecticut stores (Bridgeport, Hamden, Hartford, Killingly, New London, Torrington, Willington) as one chain",
+    "source": "Higher Collective press releases (PR Newswire, 2023-2024); state roster shows Nutmeg ___ JV LLC licensees at these addresses",
+    "why_not_counted": "Company's own statements describe each outlet as independently owned by its store owner; no record opened shows Higher Collective or a common parent owning or running the stores. If counted as one group (7), top-4 would be 31/75 = 41.3%."
+   },
+   {
+    "claim": "Crisp Cannabis (Mohave CT LLC, Debbie's Dispensary LLC, Sara's Dispensary LLC; 3 stores) and Clone Cannabis (Divine 1 LLC, 3 stores) are chains",
+    "source": "DCP roster dba names",
+    "why_not_counted": "Below the top 4 either way; Divine 1 LLC holds all 3 under one licensee name, Crisp ownership across 3 LLCs not documented."
+   },
+   {
+    "claim": "Bluepoint Apothecary (RISE, Branford) belongs to Green Thumb Industries; Acreage Connecticut Retail JV (LIT New Haven) belongs to Acreage/Canopy USA",
+    "source": "DCP roster dba names; prior list",
+    "why_not_counted": "Parent record (SEC subsidiary list or GTI/Acreage locator) not opened; gtigrows.com and risecannabis.com did not return store data."
+   }
+  ]
+ },
+ "NE": {
+  "top1": null,
+  "top4": null,
+  "universe": 0,
+  "basis": "licenses",
+  "date": "2026-11-28",
+  "multistate": null,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "No dispensary is open.",
+  "groups": [],
+  "alleged_not_counted": []
+ },
+ "NH": {
+  "top1": 0.429,
+  "top4": 1.0,
+  "universe": 7,
+  "basis": "open stores (medical-only; all registered ATC dispensary locations listed by the regulator)",
+  "date": "2026-11-28",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Temescal Wellness, Inc.",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the New Hampshire Department of Health and Human Services, Temescal Wellness, Inc. operates three of the state's seven alternative treatment center dispensary locations (Dover, Lebanon and Keene).",
+    "docs": [
+     "state_license_record: NH DHHS Alternative Treatment Centers list https://www.dhhs.nh.gov/programs-services/population-health/therapeutic-cannabis/alternative-treatment-centers"
+    ]
+   },
+   {
+    "name": "GraniteLeaf Cannabis (formerly Prime ATC)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the New Hampshire Department of Health and Human Services, GraniteLeaf Cannabis (formerly Prime ATC) operates two dispensary locations, in Merrimack and Chichester.",
+    "docs": [
+     "state_license_record: NH DHHS Alternative Treatment Centers list https://www.dhhs.nh.gov/programs-services/population-health/therapeutic-cannabis/alternative-treatment-centers"
+    ]
+   },
+   {
+    "name": "Sanctuary ATC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the New Hampshire Department of Health and Human Services, Sanctuary ATC operates two dispensary locations, in Plymouth and Conway.",
+    "docs": [
+     "state_license_record: NH DHHS Alternative Treatment Centers list https://www.dhhs.nh.gov/programs-services/population-health/therapeutic-cannabis/alternative-treatment-centers"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Temescal Wellness, Inc. (NH) is part of the same multistate company as Temescal Wellness of Massachusetts, LLC.",
+    "source": "Massachusetts Cannabis Control Commission renewal record MC281550 (Temescal Wellness of Massachusetts, LLC, generated 12/03/2020), https://masscannabiscontrol.com/wp-content/uploads/2021/07/MC281550_Temescal-Wellness-of-Massachusetts-LLC.pdf",
+    "why_not_counted": "The MA record lists Temescal Wellness, Inc. as an NH nonprofit ATC in which the MA management-company manager (Edward Rebholz Jr.) serves on the board. A shared director at a nonprofit is not ownership or a documented management/services agreement over the NH stores, so NH stores are not counted as multistate-chain stores."
+   }
+  ]
+ },
+ "DC": {
+  "top1": 0.027,
+  "top4": 0.093,
+  "universe": 75,
+  "basis": "open stores (licensed physical medical cannabis retailers listed by ABCA; adults 21+ may self-certify; 2 internet-only retailers excluded)",
+  "date": "2026-11-28",
+  "multistate": 0.0,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Bloom at North LLC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to ABCA licensing data published by the District, Bloom at North LLC holds the retailer licenses for two Bloom @ North locations.",
+    "docs": [
+     "state_license_record: DC GIS / ABCA Medical Cannabis Licensed Retailers layer (Health_WebMercator MapServer/31) https://maps2.dcgis.dc.gov/DCGIS/rest/services/DCGIS_DATA/Health_WebMercator/MapServer/31/query?where=1%3D1&outFields=*&returnGeometry=false&f=json"
+    ]
+   },
+   {
+    "name": "Hotbox DC LLC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to ABCA licensing data published by the District, Hotbox DC LLC holds the retailer licenses for two locations (HotBox DC and HotBox Georgetown).",
+    "docs": [
+     "state_license_record: DC GIS / ABCA Medical Cannabis Licensed Retailers layer https://maps2.dcgis.dc.gov/DCGIS/rest/services/DCGIS_DATA/Health_WebMercator/MapServer/31/query?where=1%3D1&outFields=*&returnGeometry=false&f=json"
+    ]
+   },
+   {
+    "name": "New Leaf Smoke Shop LLC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to ABCA licensing data published by the District, New Leaf Smoke Shop LLC holds the retailer licenses for two New Leaf locations.",
+    "docs": [
+     "state_license_record: DC GIS / ABCA Medical Cannabis Licensed Retailers layer https://maps2.dcgis.dc.gov/DCGIS/rest/services/DCGIS_DATA/Health_WebMercator/MapServer/31/query?where=1%3D1&outFields=*&returnGeometry=false&f=json"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Same-brand pairs (Apple Dream Shop / Apple Dream Dispensary; UpNSmoke II and IV; BluntSluts Club and Parlour) share an owner.",
+    "source": "ABCA retailer list and DC GIS layer",
+    "why_not_counted": "Licensed to different legal entities (e.g., 'La La Juice Corp.' vs 'G La La Juice Corp'; 'UpNSmoke II LLC' vs 'UpNSmoke IV LLC'); BluntSluts Parlour is not in the GIS layer. No ownership disclosure opened shows common owners. Even if each pair were combined, top owner would be 2-3 stores (under 4%)."
+   },
+   {
+    "claim": "Cookies DC is part of the multistate Cookies chain.",
+    "source": "Trade name on ABCA list",
+    "why_not_counted": "License held by VentureForth LLC; brand name only, no record showing Cookies owns or operates the store."
+   }
+  ]
+ },
+ "MD": {
+  "top1": 0.031,
+  "top4": 0.125,
+  "universe": 128,
+  "basis": "open stores (storefront dispensaries on the regulator's locator; 3 delivery-only entries excluded; all serve medical and adult-use)",
+  "date": "2026-11-20",
+  "multistate": 0.273,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Ascend Wellness Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to its annual report for 2025 filed with the SEC, Ascend Wellness Holdings operates four Maryland dispensaries, in Aberdeen, Crofton, Ellicott City and Laurel.",
+    "docs": [
+     "sec_filing: Ascend Wellness Holdings Form 10-K FY2025 https://investors.awholdings.com/static-files/27e552d4-b16e-48dd-bfbe-d89568a243d6",
+     "state_license_record: MCA Dispensary Locator https://cannabis.maryland.gov/Pages/Dispensary-Locator.aspx"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to its annual information form filed with the SEC, Curaleaf had four dispensaries in Maryland as of Dec. 31, 2025.",
+    "docs": [
+     "sec_filing: Curaleaf Annual Information Form (Exhibit 99.1 to Form 40-F) FY2025 https://www.sec.gov/Archives/edgar/data/1756770/000175677026000019/q425-exx991xaif.htm",
+     "sec_filing: Curaleaf Form 10-Q Q3 2026 https://www.sec.gov/Archives/edgar/data/1756770/000162828026069653/curlf-20260930.htm"
+    ]
+   },
+   {
+    "name": "Green Thumb Industries Inc. (RISE Dispensaries)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to its 2025 annual report filed with the SEC, Green Thumb Industries owns four retail dispensary licenses in Maryland; the state's dispensary locator lists four RISE stores.",
+    "docs": [
+     "sec_filing: Green Thumb Industries Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/gtbif-20251231.htm",
+     "state_license_record: MCA Dispensary Locator https://cannabis.maryland.gov/Pages/Dispensary-Locator.aspx"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Verano Holdings says in its SEC annual report that it runs dispensaries under the Zen Leaf banner, and the Zen Leaf website lists four Maryland stores (Elkridge, Germantown, Pasadena and Towson).",
+    "docs": [
+     "company_statement: Zen Leaf Dispensaries locations page https://zenleafdispensaries.com/locations/",
+     "sec_filing: Verano Holdings Form 10-K FY2025 (MD&A excerpt) https://pubt.io/view/4A860E4EF7E51B8E508AE13E94FEA5135F19B281"
+    ]
+   },
+   {
+    "name": "TerrAscend Corp. (The Apothecarium)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to its 2025 annual report filed with the SEC, TerrAscend operates four Apothecarium-branded dispensaries in Maryland (Cumberland, Salisbury, Nottingham and Burtonsville).",
+    "docs": [
+     "sec_filing: TerrAscend Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1778129/000119312526104092/tsndf-20251231.htm"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (Green Goods)",
+    "relation": "owns 2 + controls_by_agreement 2",
+    "stores": 4,
+    "wording": "According to its 2025 annual report filed with the SEC, Vireo Growth operates two Maryland dispensary licenses and manages two more under management agreements with the licensees.",
+    "docs": [
+     "sec_filing: Vireo Growth Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1771706/000110465926029561/vreof-20251231x10k.htm",
+     "sec_filing: Vireo Growth Form 10-Q Q3 2026 https://www.sec.gov/Archives/edgar/data/1771706/000110465926126197/vreof-20260930x10q.htm"
+    ]
+   },
+   {
+    "name": "Harvest Enterprises, LLC (Trulieve-branded; Trulieve holds equity-method interest)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to Trulieve's SEC filings, Trulieve operated three Maryland dispensaries at the end of 2025; since June 3, 2026, those operations sit with Harvest, which Trulieve says runs Trulieve-branded stores in Arizona, Connecticut, Maryland and Ohio and in which Trulieve keeps a minority, equity-method interest.",
+    "docs": [
+     "sec_filing: Trulieve Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1754195/000175419526000019/tcnnf-20251231.htm",
+     "sec_filing: Trulieve Form 10-Q Q3 2026 https://www.sec.gov/Archives/edgar/data/1754195/000175419526000089/tcnnf-20260930.htm",
+     "state_license_record: MCA Dispensary Locator https://cannabis.maryland.gov/Pages/Dispensary-Locator.aspx"
+    ]
+   },
+   {
+    "name": "iAnthus Capital Holdings, Inc.",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to its 2025 annual report filed with the SEC, iAnthus operates three dispensaries in Maryland.",
+    "docs": [
+     "sec_filing: iAnthus Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1643154/000119312526128941/ithuf-20251231.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Story Cannabis (4 locator entries: Hyattsville, Mechanicsville, Silver Spring, Waldorf) is one owner, possibly part of a multistate company.",
+    "source": "MCA Dispensary Locator trade names",
+    "why_not_counted": "Brand name only; no ownership record opened. Would not change top-4 (already four groups at the 4-store legal maximum) but could add 3.1 points to the multistate share if documented."
+   },
+   {
+    "claim": "The Cannabist Company (Columbia Care) operates the Chevy Chase 'Columbia Care' store.",
+    "source": "MCA Dispensary Locator trade name; brief's prior list (Cannabist 1, creditor protection)",
+    "why_not_counted": "No 2026 SEC filing opened confirming it is still owned or operated by Cannabist during its liquidation sale process."
+   },
+   {
+    "claim": "Cookies Baltimore, Starbuds Baltimore, Bloom Medicinals, Sweetspot and Temescal (via The Living Room address) belong to out-of-state chains.",
+    "source": "Trade names on MCA locator / archived MCA list",
+    "why_not_counted": "Brand or address only; no license-ownership record or filing opened. Brand licensing is not ownership."
+   },
+   {
+    "claim": "Prior list counted Vireo at 2 Maryland stores.",
+    "source": "list_6.json prior",
+    "why_not_counted": "Not an allegation; updated: Vireo 10-K shows 2 operated + 2 managed under agreements (4 total). The 2 managed may be the HA-MD stores in which Vireo bought a 49% interest in June 2026."
+   }
+  ]
+ },
+ "MO": {
+  "top1": 0.093,
+  "top4": 0.295,
+  "universe": 227,
+  "basis": "licenses (222 comprehensive + 5 microbusiness dispensary licenses issued; regulator notes issued licenses may not all be active)",
+  "date": "2026-07-22",
+  "multistate": 0.291,
+  "cap": "Yes",
+  "confidence": "low",
+  "note": "",
+  "groups": [
+   {
+    "name": "Good Day Farm",
+    "relation": "owns",
+    "stores": 21,
+    "wording": "Good Day Farm's own website lists 21 Good Day Farm dispensaries in Missouri, plus stores in Arkansas and Louisiana.",
+    "docs": [
+     "company_statement: Good Day Farm Dispensary website location menu https://gooddayfarmdispensary.com/"
+    ]
+   },
+   {
+    "name": "Codes Dispensary",
+    "relation": "owns",
+    "stores": 20,
+    "wording": "The Codes Dispensary website lists 20 Codes locations in Missouri and one in Little Rock, Arkansas.",
+    "docs": [
+     "company_statement: Codes Dispensary website location list https://codesdispensary.com/"
+    ]
+   },
+   {
+    "name": "Key Cannabis (formerly Elevate Dispensaries)",
+    "relation": "owns",
+    "stores": 14,
+    "wording": "The Key Cannabis website lists 14 Key Cannabis dispensaries in Missouri, plus locations in Arizona and Illinois.",
+    "docs": [
+     "company_statement: Key Cannabis website locations https://www.keycannabis.com/"
+    ]
+   },
+   {
+    "name": "BeLeaf Co. (Swade)",
+    "relation": "owns",
+    "stores": 12,
+    "wording": "The Swade Cannabis website, operated under the BeLeaf Co. name, lists 12 Swade dispensary locations.",
+    "docs": [
+     "company_statement: Swade Cannabis website https://swadecannabis.com/"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc.",
+    "relation": "owns",
+    "stores": 11,
+    "wording": "According to its 2025 annual report filed with the SEC, Vireo Growth operated 11 Missouri dispensaries as of March 17, 2026.",
+    "docs": [
+     "sec_filing: Vireo Growth Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1771706/000110465926029561/vreof-20251231x10k.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Good Day Farm controls a larger network through affiliates, including Codes (20), Fresh Karma (6) and 3Fifteen Primo (4) stores, about 51-61 stores in total, above the 10% cap.",
+    "source": "Pending Missouri lawsuit(s) as described in the prior research list (complaint not opened in this pass)",
+    "why_not_counted": "Lawsuit allegation; no DCR record, order or court finding opened that documents common ownership or control. Codes is counted only as its own separate group."
+   },
+   {
+    "claim": "Greenlight's 16 Missouri stores belong to one multistate owner.",
+    "source": "Greenlight website locations page (https://greenlightdispensary.com/locations/), listing 16 MO stores plus OH, WV, NV, IL",
+    "why_not_counted": "Greenlight's own page says its dispensaries 'are independently owned and operated pursuant to State regulatory authorities'; no record names a common owner. If counted as one group, top-4 would be 69/227 (30.4%) and multistate share 36.1%."
+   },
+   {
+    "claim": "DCR ownership data would show common owners across differently branded stores.",
+    "source": "DCR Market Study p. 14",
+    "why_not_counted": "The regulator states 'usable license ownership data were not available at the time of this study'; its licensee dashboard lists entity and trade names but not owners."
+   }
+  ]
+ },
+ "MT": {
+  "top1": 0.087,
+  "top4": 0.185,
+  "universe": 542,
+  "basis": "licenses (licensed dispensary locations with Sales Type 'Adult Use' on the DOR list: about 550 rows minus 8 'Medical Only'; locations are licensed, not confirme",
+  "date": "2026-11",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "J N J Management LLC and affiliated licensees (controlling beneficial owners John Hoofman Jr., Karl Hartmann Jr., Adam Kunin); brands incl. Bloom, Sweetgrass, The Higher Standard, Stink Blossom, Fat Hippie",
+    "relation": "owns",
+    "stores": 47,
+    "wording": "According to Montana Department of Revenue lists, the same three people (John Hoofman Jr., Karl Hartmann Jr. and Adam Kunin) are controlling beneficial owners of eight licensees, including J N J Management LLC, which together hold 49 licensed dispensary locations, 47 of them licensed for adult-use sales.",
+    "docs": [
+     "state_license_record: MT DOR Controlling Beneficial Owners list (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/controlling-beneficial-owners",
+     "state_license_record: MT DOR Licensed Dispensary Locations (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/dispensary-locations"
+    ]
+   },
+   {
+    "name": "Seed of Life Labs LLC",
+    "relation": "owns",
+    "stores": 19,
+    "wording": "According to the Montana Department of Revenue, Seed of Life Labs LLC holds 19 licensed adult-use dispensary locations.",
+    "docs": [
+     "state_license_record: MT DOR Licensed Dispensary Locations / Controlling Beneficial Owners (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/dispensary-locations"
+    ]
+   },
+   {
+    "name": "Elevated (CBO Matthew Martin)",
+    "relation": "owns",
+    "stores": 18,
+    "wording": "According to the Montana Department of Revenue, the licensee Elevated holds 18 licensed adult-use dispensary locations.",
+    "docs": [
+     "state_license_record: MT DOR Licensed Dispensary Locations / Controlling Beneficial Owners (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/dispensary-locations"
+    ]
+   },
+   {
+    "name": "Top Shelf Botanicals (CBO Joseph Stucki)",
+    "relation": "owns",
+    "stores": 16,
+    "wording": "According to the Montana Department of Revenue, Top Shelf Botanicals holds 16 licensed adult-use dispensary locations.",
+    "docs": [
+     "state_license_record: MT DOR Licensed Dispensary Locations / Controlling Beneficial Owners (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/dispensary-locations"
+    ]
+   },
+   {
+    "name": "Grizzly Pine, LLC + Terpene Time Extracts (CBO Elliot Lindsey)",
+    "relation": "owns",
+    "stores": 12,
+    "wording": "According to Montana Department of Revenue lists, Elliot Lindsey is the controlling beneficial owner of licensees holding 12 licensed dispensary locations.",
+    "docs": [
+     "state_license_record: MT DOR lists (November 2026) https://revenue.mt.gov/card/cannabis/cannabis-licenses/lists/controlling-beneficial-owners"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Some Montana licensees are tied to out-of-state companies (e.g., J N J Management LLC lists a 314 (St. Louis) phone number; Grizzly Pine a 262 (Wisconsin) number).",
+    "source": "MT DOR list phone column",
+    "why_not_counted": "Phone area codes are not ownership records; the CBO list names individuals and does not show out-of-state companies."
+   }
+  ]
+ },
+ "NM": {
+  "top1": 0.045,
+  "top4": 0.14,
+  "universe": 665,
+  "basis": "licenses",
+  "date": "2026-10-01",
+  "multistate": 0.032,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "Top 4 not fully documented; at most about 14%.",
+  "groups": [
+   {
+    "name": "Ultra Health",
+    "relation": "owns",
+    "stores": 30,
+    "wording": "Ultra Health's website describes 30 Ultra Health dispensaries in New Mexico; another line on the same site says 28 locations.",
+    "docs": [
+     "company_statement: Ultra Health, New Mexico dispensaries page https://ultrahealth.com/new-mexico-dispensaries/"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (via majority-owned Vireo Health of Rocky Mountain, LLC; former Schwazze/R. Greenleaf stores)",
+    "relation": "owns",
+    "stores": 21,
+    "wording": "According to a press release Vireo Growth filed with the SEC on March 24, 2026, Vireo acquired 21 dispensaries in New Mexico in its purchase of assets of Schwazze.",
+    "docs": [
+     "sec_filing: Vireo Growth Form 8-K Exhibit 99.1, 'Vireo Growth Inc. Announces Closing of Acquisition of Assets of Schwazze' https://www.sec.gov/Archives/edgar/data/1771706/000110465926034509/tm269781d1_ex99-1.htm",
+     "company_statement: Vireo Growth CSE Form 7 Monthly Progress Report (month end March 2026) https://webfiles.thecse.com/TM_CSE_Form_7_Monthly_Progress_Report_-_April_2026.pdf",
+     "sec_filing: Vireo Growth Form 8-K Exhibit 99.1, Third Quarter 2026 Results https://www.sec.gov/Archives/edgar/data/0001771706/000110465926124793/vreof-ex99d1.htm"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Ultra Health has 38 locations across New Mexico",
+    "source": "Santa Fe New Mexican via AOL, Feb. 2025",
+    "why_not_counted": "news report; the company's own site says 28-30"
+   },
+   {
+    "claim": "Directory counts of other chains (PurLife, Everest, Urban Wellness, Pecos Valley, Score 420)",
+    "source": "munchmakers / Leafly directories",
+    "why_not_counted": "directory listings are not documentation"
+   },
+   {
+    "claim": "A 2025 state-commissioned study found retail sales far from concentrated",
+    "source": "prior dataset entry",
+    "why_not_counted": "study not opened in this pass"
+   }
+  ]
+ },
+ "PA": {
+  "top1": 0.109,
+  "top4": 0.383,
+  "universe": 201,
+  "basis": "open stores",
+  "date": "2026-11-10",
+  "multistate": 0.537,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Green Thumb Industries Inc. (RISE)",
+    "relation": "owns",
+    "stores": 22,
+    "wording": "The Pennsylvania Department of Health lists 22 RISE dispensary locations with product as of Nov. 10, 2026; according to its 2025 Form 10-K, Green Thumb Industries owns and operates the RISE Dispensaries chain, including in Pennsylvania.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf",
+     "sec_filing: Green Thumb Industries Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1795139/000119312526071672/gtbif-20251231.htm",
+     "sec_filing: Green Thumb Form 8-K Ex. 99.1, Third Quarter 2026 Results https://www.sec.gov/Archives/edgar/data/0001795139/000119312526447207/gtbif-ex99_1.htm"
+    ]
+   },
+   {
+    "name": "Trulieve Cannabis Corp.",
+    "relation": "owns",
+    "stores": 20,
+    "wording": "The Pennsylvania Department of Health lists 20 Trulieve locations with product as of Nov. 10, 2026; Trulieve's 2025 Form 10-K reported 21 Pennsylvania dispensaries at Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf",
+     "sec_filing: Trulieve Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1754195/000175419526000019/tcnnf-20251231.htm"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 18,
+    "wording": "The Pennsylvania Department of Health lists 18 Curaleaf locations with product as of Nov. 10, 2026, and Curaleaf's investor presentation reports 18 Pennsylvania dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Jushi Holdings Inc. (Beyond Hello)",
+    "relation": "owns",
+    "stores": 17,
+    "wording": "According to its 2025 Form 10-K, Jushi Holdings operates 18 Pennsylvania dispensaries under the Beyond Hello brand through subsidiaries; the Department of Health's Nov. 10, 2026 list shows 17 of those locations with product available.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf",
+     "sec_filing: Jushi Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1909747/000162828026022436/jush-20251231.htm"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 17,
+    "wording": "The Pennsylvania Department of Health lists 17 Zen Leaf locations with product as of Nov. 10, 2026; Verano Holdings' 2025 Form 10-K says Verano operates dispensaries under the Zen Leaf banner and holds Pennsylvania dispensary licenses.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf",
+     "sec_filing: Verano Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1848416/000162828026017011/vrnof-20251231.htm"
+    ]
+   },
+   {
+    "name": "Sunnyside (brand; parent not documented here)",
+    "relation": "owns",
+    "stores": 16,
+    "wording": "The Pennsylvania Department of Health lists 16 dispensary locations under the Sunnyside name.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    ]
+   },
+   {
+    "name": "Verilife (brand; parent not documented here)",
+    "relation": "owns",
+    "stores": 9,
+    "wording": "The Pennsylvania Department of Health lists nine locations under the Verilife name.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    ]
+   },
+   {
+    "name": "Ethos (brand)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "The Department of Health lists eight Ethos locations.",
+    "docs": [
+     "state_license_record: PA DOH, 'Medical Marijuana Dispensaries in Pennsylvania with Product' (product available as of 11/10/2026) https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/medical-marijuana/Medical%20Marijuana%20Dispensaries%20in%20Pennsylvania%20with%20Product.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Sunnyside (16 PA stores) is owned by Cresco Labs",
+    "source": "common industry knowledge / prior dataset",
+    "why_not_counted": "no Cresco SEC filing or company page opened; counted as a brand group but not as multistate"
+   },
+   {
+    "claim": "Verilife (9) is PharmaCann; Columbia Care (3) is The Cannabist Company; Insa, Terrapin Care Station, Fluent operate in other states",
+    "source": "prior dataset / trade press",
+    "why_not_counted": "no record opened for these ties in this pass"
+   },
+   {
+    "claim": "Vireo Growth holds a 49% JV interest in PhytoNatural, a PA clinical registrant authorized for up to six dispensaries",
+    "source": "Vireo 8-K Ex. 99.1 (Q2 and Q3 2026 results)",
+    "why_not_counted": "the filing says the permit is non-operational, so there are no open stores to count"
+   }
+  ]
+ },
+ "AZ": {
+  "top1": 0.16,
+  "top4": 0.432,
+  "universe": 169,
+  "basis": "open stores",
+  "date": "2026-11-01",
+  "multistate": 0.32,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "JARS Cannabis (incl. former Sonoran Roots / Ponderosa stores)",
+    "relation": "owns",
+    "stores": 27,
+    "wording": "JARS Cannabis's website lists 27 Arizona locations. In an Aug. 25, 2026 release, JARS said it had agreed to acquire Sonoran Roots, whose eight Ponderosa stores would make up part of that 27-store network.",
+    "docs": [
+     "company_statement: JARS Cannabis, Arizona dispensaries page https://jarscannabis.com/az",
+     "company_statement: JARS Cannabis home page https://jarscannabis.com/",
+     "company_statement: JARS / Sonoran Roots press release as reproduced by Cannabis Business Times https://www.cannabisbusinesstimes.com/us-states/arizona/news/15833457/jars-cannabis-sonoran-roots-join-forces-to-create-arizonas-largest-cannabis-retail-network"
+    ]
+   },
+   {
+    "name": "Harvest Enterprises, LLC (former Trulieve Arizona operations)",
+    "relation": "owns",
+    "stores": 22,
+    "wording": "Trulieve's 2025 Form 10-K reported 22 Arizona dispensaries. According to its mid-2026 Form 10-Q, Trulieve stopped controlling Harvest Enterprises, LLC, which holds its former mixed medical and adult-use operations, on June 3, 2026. It keeps a 90% non-voting equity interest and provides consulting and administrative services under a management services agreement.",
+    "docs": [
+     "sec_filing: Trulieve Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1754195/000175419526000019/tcnnf-20251231.htm",
+     "sec_filing: Trulieve Form 10-Q, quarter ended June 30, 2026 https://www.sec.gov/Archives/edgar/data/0001754195/000175419526000069/tcnnf-20260630.htm"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 16,
+    "wording": "Curaleaf's investor presentation reports 16 Arizona dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Verano Holdings Corp. (Zen Leaf)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "Verano's 2025 Form 10-K says Verano operates dispensaries under the Zen Leaf banner in Arizona, and the Zen Leaf website lists eight Arizona locations. The 10-K also reports that Verano acquired the Arizona subsidiaries it calls 'Cannabist AZ,' with several dispensaries under the Cannabist or SWC names.",
+    "docs": [
+     "company_statement: Zen Leaf locations page https://zenleafdispensaries.com/locations/",
+     "sec_filing: Verano Holdings Form 10-K FY2025 https://www.sec.gov/Archives/edgar/data/1848416/000162828026017011/vrnof-20251231.htm"
+    ]
+   },
+   {
+    "name": "The Flower Shop (TFS Brands)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "The Flower Shop's website lists three Arizona stores and two in Utah.",
+    "docs": [
+     "company_statement: The Flower Shop, Contact Us https://theflowershopusa.com/contact-us"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "JARS completed its acquisition of Sonoran Roots/Ponderosa in 2026",
+    "source": "prior dataset ('news reports')",
+    "why_not_counted": "no closing release or ADHS record opened; the 27 count rests on JARS's own store page"
+   },
+   {
+    "claim": "Verano holds additional Arizona stores acquired from The Cannabist Company",
+    "source": "Cannabis Business Times (news) and Verano 10-K (no count)",
+    "why_not_counted": "no store count documented"
+   },
+   {
+    "claim": "iAnthus operates 1 Arizona store; other multistate operators (e.g., Story, Sol Flower/Sunday Goods, The Mint, Nature's Medicines, Cookies) hold Arizona stores",
+    "source": "prior dataset / trade knowledge",
+    "why_not_counted": "no record opened"
+   },
+   {
+    "claim": "About 57% (96 of 169) of Arizona stores are run by multistate chains",
+    "source": "prior dataset",
+    "why_not_counted": "it relied on counting Harvest as Trulieve and on undocumented groups"
+   }
+  ]
+ },
+ "SD": {
+  "top1": 0.233,
+  "top4": 0.433,
+  "universe": 60,
+  "basis": "licenses",
+  "date": "2026-05-12",
+  "multistate": 0.0,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Genesis Farms",
+    "relation": "owns",
+    "stores": 14,
+    "wording": "According to the South Dakota Department of Health's establishment list, 14 of the state's 60 certified dispensaries are registered to Genesis Farms.",
+    "docs": [
+     "state_license_record: SD DOH Medical Cannabis Establishments List https://doh.sd.gov/programs/medical-cannabis/med-cannabis-establishments/establishments-list/"
+    ]
+   },
+   {
+    "name": "Puffy's LLC",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "According to the Department of Health's list, Puffy's LLC holds five dispensary registrations (three in Rapid City and two in Sturgis).",
+    "docs": [
+     "state_license_record: SD DOH Medical Cannabis Establishments List https://doh.sd.gov/programs/medical-cannabis/med-cannabis-establishments/establishments-list/"
+    ]
+   },
+   {
+    "name": "The Flower Shop LLC (South Dakota)",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to the Department of Health's list, The Flower Shop holds four dispensary registrations (Aberdeen, Brookings, Mitchell and Sioux Falls).",
+    "docs": [
+     "state_license_record: SD DOH Medical Cannabis Establishments List https://doh.sd.gov/programs/medical-cannabis/med-cannabis-establishments/establishments-list/"
+    ]
+   },
+   {
+    "name": "Dakota Herb LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Department of Health's list, Dakota Herb LLC holds three dispensary registrations.",
+    "docs": [
+     "state_license_record: SD DOH Medical Cannabis Establishments List https://doh.sd.gov/programs/medical-cannabis/med-cannabis-establishments/establishments-list/"
+    ]
+   },
+   {
+    "name": "BHCC LLC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the Department of Health's list, BHCC LLC holds two dispensary registrations.",
+    "docs": [
+     "state_license_record: SD DOH Medical Cannabis Establishments List https://doh.sd.gov/programs/medical-cannabis/med-cannabis-establishments/establishments-list/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Four 'Royzzz of ...' dispensaries (North Sioux City, Sioux Falls, Watertown, Gavins Point/Yankton) share common ownership",
+    "source": "shared trade name on the DOH list",
+    "why_not_counted": "they are registered to four separate LLCs, and no record I found shows a common owner. If they were combined (4), top-4 would be 27/60 = 45% instead of 26/60 = 43%."
+   },
+   {
+    "claim": "The Flower Shop in South Dakota is part of a chain that also operates in Minnesota",
+    "source": "prior dataset entry",
+    "why_not_counted": "no ownership record found; same-name businesses are not evidence of common ownership"
+   }
+  ]
+ },
+ "UT": {
+  "top1": 0.25,
+  "top4": 0.625,
+  "universe": 16,
+  "basis": "open stores",
+  "date": "2026-11-28",
+  "multistate": 0.562,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Utah's medical cannabis program lists four pharmacies under the Curaleaf name (Lehi, Park City, Provo and Springville), and Curaleaf's own investor presentation reports four Utah dispensaries as of Dec. 31, 2025.",
+    "docs": [
+     "state_license_record: Utah DHHS/UDAF 'License and Customer Numbers with Expiration Dates' roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf",
+     "state_license_record: Utah Medical Cannabis Program, Find a pharmacy https://medicalcannabis.utah.gov/pharmacies",
+     "sec_filing: Curaleaf Form 6-K Exhibit 99.1, 'Curaleaf Completes Acquisition of Deseret Wellness' https://www.sec.gov/Archives/edgar/data/1756770/000110465923044160/tm2312443d1_ex99-1.htm",
+     "company_statement: Curaleaf Investor Deck 4Q25 https://filecache.investorroom.com/mr5ir_curaleaf/853/Curaleaf%20Investor%20Deck%204Q25.pdf"
+    ]
+   },
+   {
+    "name": "Justice Cannabis Co. (Bloc Pharmacy)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Utah's program lists two Bloc Pharmacy locations (South Jordan and St. George); Bloc's website says the brand is part of the parent company Justice Cannabis Co. and lists Bloc stores in Illinois, Michigan, New Jersey and Pennsylvania.",
+    "docs": [
+     "state_license_record: Utah roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf",
+     "company_statement: Bloc Dispensary FAQ https://blocdispensary.com/faq",
+     "company_statement: Bloc Dispensary home page (store list) https://blocdispensary.com/"
+    ]
+   },
+   {
+    "name": "The Flower Shop (TFS Brands)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Utah's program lists two Flower Shop pharmacies (North Logan and South Ogden); The Flower Shop's website lists those two Utah stores and three Arizona stores.",
+    "docs": [
+     "state_license_record: Utah roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf",
+     "company_statement: The Flower Shop, Contact Us (location list) https://theflowershopusa.com/contact-us"
+    ]
+   },
+   {
+    "name": "Beehive Farmacy",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Utah's program lists two Beehive Farmacy pharmacies, in Salt Lake City and Brigham City.",
+    "docs": [
+     "state_license_record: Utah roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf"
+    ]
+   },
+   {
+    "name": "Dragonfly Wellness",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "Utah's program lists two Dragonfly Wellness pharmacies, in Salt Lake City and Price.",
+    "docs": [
+     "state_license_record: Utah roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (WholesomeCo)",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "In its March 2026 monthly report to the Canadian Securities Exchange, Vireo Growth reported one Utah dispensary; Utah's program lists the WholesomeCo Cannabis pharmacy in West Bountiful.",
+    "docs": [
+     "state_license_record: Utah Medical Cannabis Program, Find a pharmacy https://medicalcannabis.utah.gov/pharmacies",
+     "company_statement: Vireo Growth CSE Form 7 Monthly Progress Report (month end March 2026) https://webfiles.thecse.com/TM_CSE_Form_7_Monthly_Progress_Report_-_April_2026.pdf"
+    ]
+   },
+   {
+    "name": "The Forest",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "Utah's program lists one pharmacy named The Forest.",
+    "docs": [
+     "state_license_record: Utah roster (3.2.26) https://medicalcannabis.utah.gov/wp-content/uploads/License-and-Customer-Numbers-with-Expiration-Dates.xlsx-3.2.26.pdf"
+    ]
+   },
+   {
+    "name": "Boojum Medical",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "UDAF awarded an independent pharmacy license in Moab to Boojum Medical.",
+    "docs": [
+     "state_license_record: UDAF press release, independent pharmacy license awarded in Moab https://ag.utah.gov/2025/12/17/utah-medical-cannabis-licensing-board-awards-new-independent-pharmacy-license-in-moab/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Bloc Pharmacy is operated by Justice Cannabis, which holds licenses in several other states",
+    "source": "St. George News, June 11, 2021",
+    "why_not_counted": "news report; counted instead on Bloc's own website statement"
+   },
+   {
+    "claim": "WholesomeCo Cannabis acquired by Vireo Growth (closing May 12, 2025)",
+    "source": "Vireo GlobeNewswire release as reproduced by santelog.com / stocktitan",
+    "why_not_counted": "original filing not opened; Vireo's Utah store count is supported by its CSE Form 7"
+   },
+   {
+    "claim": "The Forest pharmacy (license 7005-1) was previously a Cannabist/Columbia Care location",
+    "source": "inference from older third-party directories",
+    "why_not_counted": "no record opened that ties The Forest to a multistate owner"
+   }
+  ]
+ },
+ "LA": {
+  "top1": 0.111,
+  "top4": 0.444,
+  "universe": 27,
+  "basis": "licenses (permitted retail locations: 10 base permits + 17 satellite locations); LDH does not publish an open/closed status",
+  "date": "2026-11-28",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Capitol Wellness Solutions, LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, Capitol Wellness Solutions, LLC holds the Region 2 retail permit and two satellite locations (3 of 27 permitted locations).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   },
+   {
+    "name": "The Apothecary Shoppe, LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, The Apothecary Shoppe, LLC holds the Region 4 retail permit and two satellite locations (3 of 27).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   },
+   {
+    "name": "Medicis, LLC (d/b/a Good Day Farms)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, Medicis, LLC holds the Region 5 retail permit and two satellite locations (3 of 27); a Louisiana Board of Pharmacy listing shows Medicis, LLC doing business as Good Day Farms.",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518",
+     "state_license_record: Louisiana Board of Pharmacy, Therapeutic Marijuana Pharmacy Locations (legacy page, undated) https://www.pharmacy.la.gov/page/therapeutic-marijuana-pharmacy-locations"
+    ]
+   },
+   {
+    "name": "The Medicine Cabinet Pharmacy, LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, The Medicine Cabinet Pharmacy, LLC holds the Region 6 retail permit and two satellite locations (3 of 27).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   },
+   {
+    "name": "Hope Pharmacy, LLC (d/b/a Good Day Farms)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, Hope Pharmacy, LLC holds the Region 7 retail permit and two satellite locations (3 of 27); a Louisiana Board of Pharmacy listing shows Hope Pharmacy, LLC doing business as Good Day Farms.",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518",
+     "state_license_record: Louisiana Board of Pharmacy, Therapeutic Marijuana Pharmacy Locations (legacy page, undated) https://www.pharmacy.la.gov/page/therapeutic-marijuana-pharmacy-locations"
+    ]
+   },
+   {
+    "name": "Delta Medmar, LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, Delta Medmar, LLC holds the Region 8 retail permit and two satellite locations (3 of 27).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   },
+   {
+    "name": "Willow Pharmacy, Inc.",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Louisiana Department of Health's retailer list, Willow Pharmacy, Inc. holds the Region 9 retail permit and two satellite locations (3 of 27).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   },
+   {
+    "name": "H & W Acquisition Company LLC",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the Louisiana Department of Health's retailer list, H & W Acquisition Company LLC holds a Region 1 retail permit and one satellite location (2 of 27).",
+    "docs": [
+     "state_license_record: LDH Medical Marijuana Retailers list https://ldh.la.gov/page/4518"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Good Day Farm (Arkansas-based multistate operator; also one of Louisiana's 2 licensed producers via Good Day Farm Louisiana LLC) owns or runs the 6 Good Day Farm-branded locations held by Medicis, LLC (3) and Hope Pharmacy, LLC (3).",
+    "source": "Good Day Farm store locator (gooddayfarmdispensary.com lists 6 LA stores: Bossier City, Jennings, Lake Charles, Natchitoches, Shreveport (Mansfield), Sulphur); Good Day Farm press release 2024-12-04 calling 3005 L'Auberge Blvd, Lake Charles 'Good Day Farm's new flagship store' (https://prnewswire.com/news-releases/good-day-farm-makes-history-with-opening-of-largest-medical-cannabis-dispensary-in-the-south-302322673.html); Board of Pharmacy listing shows both LLCs 'd/b/a Good Day Farms'.",
+    "why_not_counted": "No public record found documenting a management, services, ownership or option agreement between Good Day Farm and Medicis, LLC or Hope Pharmacy, LLC. The state records show only the permit holders and a trade name (d/b/a); the company's own materials claim the branded stores but do not state any legal relationship with the permit holders. LDH's 2024 and 2025 Act 150 producer reports describe Good Day Farm's only relationship with pharmacies as wholesale distribution. Branding is not counted as control. If it were (6 of 27), the top group would be 22.2% and multistate share 22.2%."
+   },
+   {
+    "claim": "NOLA Cannabis Co. stores (H & W Acquisition Company LLC and Crescent City Therapeutics, LLC permits, 4 locations) are 'managed by an arm of Good Day Farms'.",
+    "source": "Hemp Gazette, 2026-05-24 (https://hempgazette.com/?p=15226), unattributed",
+    "why_not_counted": "trade press only, no source cited; no state, SEC or court record found"
+   },
+   {
+    "claim": "Good Day Farm executives/investors (Alex Gray, Terry Fitch, Reid Dove, Todd Denton, Peyton Bush) are officers/directors of NOLA PharmaHoldings, LLC, which raised equity to invest in Louisiana's medical cannabis market.",
+    "source": "MJBizDaily 2024-06-24 (https://mjbizdaily.com/?p=392038), citing SEC Form D filed 2024-05-23 by NOLA PharmaHoldings, LLC (CIK 0002023766, accession 0002023766-24-000001, located via EDGAR full-text search)",
+    "why_not_counted": "The Form D itself could not be opened (sec.gov blocked from this environment); per the article it describes an equity raise and names no pharmacy, permit or management agreement. Good Day Farm declined to confirm affiliation."
+   }
+  ]
+ },
+ "AL": {
+  "top1": 0.6,
+  "top4": 1.0,
+  "universe": 5,
+  "basis": "open stores (opening dates posted by the regulator; all dates on or before 2026-11-23)",
+  "date": "2026-11-28",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "high",
+  "note": "",
+  "groups": [
+   {
+    "name": "CCS of Alabama, LLC (dba Callie's Apothecary)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the Alabama Medical Cannabis Commission, CCS of Alabama, LLC, doing business as Callie's Apothecary, holds dispensary license DSPY000137 and has opened dispensaries in Montgomery, Talladega and Bessemer, 3 of the state's 5 open dispensaries.",
+    "docs": [
+     "state_license_record: AMCC Dispensary Opening Announcements https://amcc.alabama.gov/?p=1651",
+     "state_license_record: AMCC Applicant/Licensee Summary Information, Dispensary https://amcc.alabama.gov/wp-content/uploads/2026/01/Applicant-Licensee-Info-DISPENSARY-2.pdf",
+     "state_license_record: AMCC press release, second dispensary opens in Talladega https://amcc.alabama.gov/?p=3447"
+    ]
+   },
+   {
+    "name": "GP6 Wellness, LLC (dba Bama Bloom)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the Alabama Medical Cannabis Commission, GP6 Wellness, LLC, doing business as BamaBloom, holds dispensary license DSPY000337 and has opened dispensaries in Athens and Birmingham, 2 of the state's 5 open dispensaries.",
+    "docs": [
+     "state_license_record: AMCC Dispensary Opening Announcements https://amcc.alabama.gov/?p=1651",
+     "state_license_record: AMCC Applicant/Licensee Summary Information, Dispensary https://amcc.alabama.gov/wp-content/uploads/2026/01/Applicant-Licensee-Info-DISPENSARY-2.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": []
+ },
+ "ME": {
+  "top1": 0.033,
+  "top4": 0.094,
+  "universe": 180,
+  "basis": "licenses (active adult-use Cannabis Retail Store licenses; not a count of open storefronts)",
+  "date": "2025-12-31",
+  "multistate": 0.028,
+  "cap": "No",
+  "confidence": "low",
+  "note": "",
+  "groups": [
+   {
+    "name": "Cannabis Cured",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "According to its own website, Cannabis Cured operates six adult-use stores in Maine.",
+    "docs": [
+     "company_statement: Cannabis Cured website (blog/footer) https://cannabiscured.com/blog"
+    ]
+   },
+   {
+    "name": "HighNorth Mystique of Maine",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "According to its own website, HighNorth lists six Maine store locations; the site does not say which sell to adults 21+ without a medical card.",
+    "docs": [
+     "company_statement: HighNorth website, locations https://www.highnorthmaine.com/"
+    ]
+   },
+   {
+    "name": "Theory Wellness",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to its own website, Theory Wellness operates four adult-use stores in Maine (a fifth, in Augusta, is listed as coming soon) and dispensaries in other states including Massachusetts and Vermont.",
+    "docs": [
+     "company_statement: Theory Wellness Maine dispensaries page https://theorywellness.org/maine/",
+     "company_statement: Theory Wellness home page https://theorywellness.org/"
+    ]
+   },
+   {
+    "name": "Curaleaf Holdings, Inc.",
+    "relation": "owns",
+    "stores": 1,
+    "wording": "According to a January 2026 Curaleaf press release, its Bangor store is the company's only adult-use location in Maine; its other four Maine locations are medical.",
+    "docs": [
+     "company_statement: Curaleaf press release: Curaleaf Celebrates Launch of Adult-Use Sales in Maine at Bangor Dispensary https://www.prnewswire.com/news-releases/curaleaf-celebrates-launch-of-adult-use-sales-in-maine-at-bangor-dispensary-302666342.html"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "HighNorth stores are operated by Acreage Holdings / Canopy USA (via Wellness Connection of Maine), which would make them multistate-chain stores.",
+    "source": "Acreage 2022 press release on converting its Brewer, Maine dispensary to adult use (via Benzinga); Canopy USA acquisition of Acreage completed 2024-12-09",
+    "why_not_counted": "The current HighNorth site names only 'HighNorth Mystique of Maine' and no record from 2025-26 was found tying today's six stores to Acreage/Canopy USA; counted as a Maine-only group."
+   },
+   {
+    "claim": "Sweet Dirt operates 3 Maine stores.",
+    "source": "third-party directory (munchmakers) and a Yahoo/Press Herald item saying at least one has closed",
+    "why_not_counted": "no company or state record opened; uncertain whether open"
+   }
+  ]
+ },
+ "NY": {
+  "top1": 0.004,
+  "top4": 0.014,
+  "universe": 763,
+  "basis": "open stores (regulator's statement of 'adult-use cannabis dispensaries across New York State'; page undated)",
+  "date": "2026-11-28 (accessed)",
+  "multistate": 0.01,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Curaleaf Holdings, Inc. (Curaleaf NY, LLC)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the New York Office of Cannabis Management's dispensary list, three licensed adult-use dispensaries operate under the Curaleaf name (Newburgh, Plattsburgh and Forest Hills).",
+    "docs": [
+     "state_license_record: OCM Dispensary Location Verification list https://cannabis.ny.gov/dispensary-location-verification",
+     "company_statement: Curaleaf press release, Jan. 21, 2026 (161 retail locations nationwide) https://www.prnewswire.com/news-releases/curaleaf-celebrates-launch-of-adult-use-sales-in-maine-at-bangor-dispensary-302666342.html"
+    ]
+   },
+   {
+    "name": "Green Thumb Industries Inc. (Fiorello Pharmaceuticals, Inc. dba RISE)",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the New York Office of Cannabis Management's dispensary list, three licensed adult-use dispensaries operate under the RISE name, one listed as Fiorello Pharmaceuticals, Inc. doing business as RISE.",
+    "docs": [
+     "state_license_record: OCM Dispensary Location Verification list https://cannabis.ny.gov/dispensary-location-verification"
+    ]
+   },
+   {
+    "name": "Etain",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "According to the New York Office of Cannabis Management's dispensary list, three licensed adult-use dispensaries operate under the Etain name.",
+    "docs": [
+     "state_license_record: OCM Dispensary Location Verification list https://cannabis.ny.gov/dispensary-location-verification"
+    ]
+   },
+   {
+    "name": "PharmaCann Inc. (Verilife)",
+    "relation": "owns",
+    "stores": 2,
+    "wording": "According to the New York Office of Cannabis Management's dispensary list, two licensed adult-use dispensaries operate under the Verilife name.",
+    "docs": [
+     "state_license_record: OCM Dispensary Location Verification list https://cannabis.ny.gov/dispensary-location-verification"
+    ]
+   }
+  ],
+  "alleged_not_counted": []
+ },
+ "AK": {
+  "top1": 0.031,
+  "top4": 0.092,
+  "universe": 196,
+  "basis": "licenses (Retail Marijuana Store entries on AMCO's 2025-2026 list of licenses to be renewed; not all may be operating)",
+  "date": "2025 (2025-2026 license year)",
+  "multistate": 0.0,
+  "cap": "No",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Alaskan Grown Cannabis",
+    "relation": "owns",
+    "stores": 6,
+    "wording": "According to the Alaska Alcohol and Marijuana Control Office's 2025-2026 renewal list, six retail marijuana store licenses are listed under the name Alaskan Grown Cannabis.",
+    "docs": [
+     "state_license_record: AMCO 2025-2026 List of Licenses to be Renewed https://www.commerce.alaska.gov/web/Portals/9/pub/MCB/MJRenewals/2025/2025-2026 - List of Licenses to be Renewed.pdf"
+    ]
+   },
+   {
+    "name": "Red Run Cannabis Company",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to AMCO's 2025-2026 renewal list, four retail store licenses are listed under the name Red Run Cannabis Company.",
+    "docs": [
+     "state_license_record: AMCO 2025-2026 List of Licenses to be Renewed https://www.commerce.alaska.gov/web/Portals/9/pub/MCB/MJRenewals/2025/2025-2026 - List of Licenses to be Renewed.pdf"
+    ]
+   },
+   {
+    "name": "Uncle Herb's",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to AMCO's 2025-2026 renewal list, four retail store licenses are listed under the name Uncle Herb's.",
+    "docs": [
+     "state_license_record: AMCO 2025-2026 List of Licenses to be Renewed https://www.commerce.alaska.gov/web/Portals/9/pub/MCB/MJRenewals/2025/2025-2026 - List of Licenses to be Renewed.pdf"
+    ]
+   },
+   {
+    "name": "Green Degree",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "According to AMCO's 2025-2026 renewal list, four retail store licenses are listed under the name Green Degree.",
+    "docs": [
+     "state_license_record: AMCO 2025-2026 List of Licenses to be Renewed https://www.commerce.alaska.gov/web/Portals/9/pub/MCB/MJRenewals/2025/2025-2026 - List of Licenses to be Renewed.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": []
+ },
+ "AR": {
+  "top1": 0.162,
+  "top4": 0.243,
+  "universe": 37,
+  "basis": "licenses",
+  "date": "2026-06-04",
+  "multistate": 0.162,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [
+   {
+    "name": "Good Day Farm (Good Day Farm Retail Management)",
+    "relation": "controls_by_agreement",
+    "stores": 6,
+    "wording": "Arkansas Medical Marijuana Commission records list six dispensary licenses operating under the Good Day Farm (GDF) name, and Good Day Farm's own website lists six Arkansas dispensaries. In a 2022 press release, Good Day Farm Retail Management described itself as relocating its Little Rock dispensary. The licenses are held by separately named companies; the management agreements themselves are not published by the state.",
+    "docs": [
+     "state_license_record: Arkansas MMC minutes, May 7, 2026 - dispensary renewals https://www.dfa.arkansas.gov/wp-content/uploads/MMC_Minutes05072026.pdf",
+     "state_license_record: Arkansas MMC minutes, June 4, 2026 https://www.dfa.arkansas.gov/wp-content/uploads/MMC_Minutes06042026.pdf",
+     "state_license_record: Arkansas MMC minutes, Oct. 11, 2023 https://www.dfa.arkansas.gov/wp-content/uploads/MMC_Minutes10112023.pdf",
+     "state_license_record: Arkansas MMC minutes, Oct. 6, 2022 https://www.dfa.arkansas.gov/wp-content/uploads/MMC_Minutes10062022.pdf",
+     "company_statement: Good Day Farm dispensary website - locations menu https://gooddayfarmdispensary.com/",
+     "company_statement: Good Day Farm Retail Management relocates Little Rock dispensary to Chenal (PR Newswire) https://prnewswire.com/news-releases/good-day-farm-retail-management-relocates-little-rock-dispensary-to-chenal-301511219.html"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "CODES dispensaries (CODES Little Rock #145 and CODES Texarkana #97; the MMC noted name changes for these licenses, listed as 'Green Light Little Rock' and 'Superfarm', on 02/06/2025) are part of a Good Day Farm network",
+    "source": "Missouri Independent, May 1, 2026, describing a Jackson County, MO class-action complaint (Local Cannabis/VIBE v. Good Day Farm et al.) that cites a 2025 investor letter about 'Good Day Farm and Codes dispensaries'",
+    "why_not_counted": "lawsuit allegation reported in news; it concerns Missouri, and no Arkansas record ties these licensees to Good Day Farm"
+   },
+   {
+    "claim": "Verano (Zen Leaf) operates one Arkansas dispensary (license #245 'Zen Leaf')",
+    "source": "Cannabis Business Times Verano company profile (2023), listing Zen Leaf Arkansas (1)",
+    "why_not_counted": "trade press only; Verano's current Zen Leaf locator lists no Arkansas store, and the Verano 10-K PDFs could not be read here (they returned binary content). The MMC renewal list shows the 'Zen Leaf' name only."
+   },
+   {
+    "claim": "Greenlight (an MSO) bought and branded Arkansas stores",
+    "source": "Cannabis Business Executive, Sept. 2022 interview",
+    "why_not_counted": "trade press; Greenlight's current site lists no Arkansas operations, and the formerly Green Light-named licenses (#35, #145) had name changes noted at MMC 02/06/2025 and now renew as Elevate West Memphis and CODES Little Rock"
+   },
+   {
+    "claim": "Owners or part-owners of Good Day Farm's cultivator hold stakes in 14 dispensaries",
+    "source": "Arkansas Business, 'Cannabis Firm Ownership Tricky to Track' (c. 2021), from MMC ownership data",
+    "why_not_counted": "news compilation; these are minority, overlapping investor stakes rather than control, and the data is about 5 years old"
+   },
+   {
+    "claim": "Enlightened (#158 Morrilton, #162 Clarksville) shares an operator",
+    "source": "common trade name in MMC renewal lists",
+    "why_not_counted": "a shared trade name alone is not a documented common owner or operator"
+   }
+  ]
+ },
+ "OK": {
+  "top1": 0.008,
+  "top4": 0.032,
+  "universe": 1226,
+  "basis": "licenses",
+  "date": "2026-11-02",
+  "multistate": 0.008,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "Top 4 at most 4 x the largest documented group (10 stores of 1,226).",
+  "groups": [
+   {
+    "name": "Mango Cannabis",
+    "relation": "owns",
+    "stores": 10,
+    "wording": "Mango Cannabis's website lists 10 Oklahoma dispensary locations, or about 0.8% of the 1,226 dispensary licenses OMMA reported on Nov. 2, 2026.",
+    "docs": [
+     "company_statement: Mango Cannabis website - location selector https://mangocannabis.com/"
+    ]
+   },
+   {
+    "name": "Likewise Cannabis",
+    "relation": "owns",
+    "stores": 4,
+    "wording": "Likewise Cannabis's website lists four Oklahoma dispensaries.",
+    "docs": [
+     "company_statement: Likewise Cannabis website https://likewisecannabis.com/"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Fireleaf chain of seven (later nine) Oklahoma City-area dispensaries; Peak chain",
+    "source": "Marijuana Venture article (search result, undated)",
+    "why_not_counted": "trade press only and dated; no current company or state record was opened"
+   },
+   {
+    "claim": "The Nirvana Group operates seven dispensaries",
+    "source": "The Emerald Magazine (search result, undated)",
+    "why_not_counted": "trade press only"
+   },
+   {
+    "claim": "The Joint Cannabis Club oversees five locations",
+    "source": "respectmyregion.com listicle",
+    "why_not_counted": "not a record"
+   }
+  ]
+ },
+ "MN": {
+  "top1": 0.07,
+  "top4": 0.157,
+  "universe": 115,
+  "basis": "licenses",
+  "date": "2026-02-19",
+  "multistate": 0.139,
+  "cap": "Yes",
+  "confidence": "low",
+  "note": "",
+  "groups": [
+   {
+    "name": "Green Thumb Industries Inc. (RISE Dispensaries)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "According to its November 2025 earnings release, Green Thumb Industries operates eight RISE dispensaries in Minnesota.",
+    "docs": [
+     "company_statement: Green Thumb Industries Reports Third Quarter 2025 Results (Nov. 5, 2025 GlobeNewswire release, as reproduced by New Cannabis Ventures) https://www.newcannabisventures.com/green-thumb-industries-q3-revenue-grows-2/"
+    ]
+   },
+   {
+    "name": "Vireo Growth Inc. (Green Goods)",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "According to its November 2025 earnings release, Vireo Growth operates eight Green Goods dispensaries in Minnesota.",
+    "docs": [
+     "company_statement: Vireo Growth Inc. Announces Third Quarter 2025 Results (earnings release PDF, Vireo IR site; furnished as Ex. 99.1 to an 8-K) https://s23.q4cdn.com/291493418/files/doc_financials/2025/q3/VREO-3Q25-Earnings-Release_FINAL.pdf"
+    ]
+   }
+  ],
+  "alleged_not_counted": [
+   {
+    "claim": "Theory Wellness (multistate) operates one Minnesota store; other MSOs are entering via acquisitions",
+    "source": "caller's prior list",
+    "why_not_counted": "no record opened in this pass (web search budget exhausted); a single store would add about 1 point to multistate share"
+   },
+   {
+    "claim": "Vireo had grown its Minnesota footprint through 2026 acquisitions",
+    "source": "caller's prior ('rapid acquisition-led consolidation', 2026-03-17)",
+    "why_not_counted": "the latest Vireo document opened gives eight Minnesota stores; I could not open the Q3 2026 release (greenstocknews fetch failed)"
+   }
+  ]
+ },
+ "MS": {
+  "top1": 0.029,
+  "top4": 0.116,
+  "universe": 171,
+  "basis": "licenses",
+  "date": "2025-12",
+  "multistate": 0.0,
+  "cap": "No",
+  "confidence": "low",
+  "note": "No owner of 2+ stores documented; state rule bars a >10% interest in more than 5 dispensaries, capping any owner near 2.9%.",
+  "groups": [],
+  "alleged_not_counted": [
+   {
+    "claim": "Good Day Farm has dispensaries in Mississippi",
+    "source": "Good Day Farm corporate retail page (https://www.gooddayfarm.com/retail) names Arkansas, Louisiana, Mississippi and Missouri as dispensary states",
+    "why_not_counted": "the company's own store locator (https://gooddayfarmdispensary.com/) lists no Mississippi store, so the statements conflict and give no store count; no state record found"
+   }
+  ]
+ },
+ "KY": {
+  "top1": 0.036,
+  "top4": 0.143,
+  "universe": 28,
+  "basis": "open stores",
+  "date": "2026-11-13",
+  "multistate": 0.0,
+  "cap": "Yes",
+  "confidence": "medium",
+  "note": "",
+  "groups": [],
+  "alleged_not_counted": [
+   {
+    "claim": "Speakeasy runs 8 of 28 open stores (28.6%)",
+    "source": "caller's prior; the state directory shows the shared DBA",
+    "why_not_counted": "the state record shows only a common trade name across 8 different licensee LLCs; no record shows a common owner or manager. One licensee is named 'AR-MO-KY-MS Cannabis Ventures LLC', which is suggestive but not documentation"
+   },
+   {
+    "claim": "Several store brands are tied to out-of-state operators",
+    "source": "caller's prior",
+    "why_not_counted": "no record opened; web search budget was exhausted before company sites could be found"
+   }
+  ]
+ }
+}
