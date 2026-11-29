@@ -2540,64 +2540,58 @@
   "alleged_not_counted": []
  },
  "ME": {
-  "top1": 0.033,
-  "top4": 0.094,
-  "universe": 180,
-  "basis": "licenses (active adult-use Cannabis Retail Store licenses; not a count of open storefronts)",
-  "date": "2025-12-31",
+  "top1": 0.043,
+  "top4": 0.162,
+  "universe": 185,
+  "basis": "licenses (active adult-use Store licenses, OCP data as of Oct. 31, 2026); stores grouped by shared listed owner",
+  "date": "2026-10-31",
   "multistate": 0.028,
   "cap": "No",
-  "confidence": "low",
-  "note": "",
+  "confidence": "high",
+  "note": "According to the state's licensee data, no owner is listed on more than 8 of the 185 active store licenses.",
   "groups": [
+   {
+    "name": "Highly Canna Co",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "",
+    "docs": [
+     "license_record: Maine OCP, Adult Use Establishments and Contacts as of Oct. 31, 2026 (owner fields) https://www.maine.gov/dafs/ocp/sites/maine.gov.dafs.ocp/files/inline-files/Adult_Use_Establishments_And_Contacts_as_of_31_Oct_2026.csv"
+    ]
+   },
+   {
+    "name": "JAR Cannabis Co.",
+    "relation": "owns",
+    "stores": 8,
+    "wording": "",
+    "docs": [
+     "license_record: Maine OCP licensee data, Oct. 31, 2026"
+    ]
+   },
    {
     "name": "Cannabis Cured",
     "relation": "owns",
-    "stores": 6,
-    "wording": "According to its own website, Cannabis Cured operates six adult-use stores in Maine.",
+    "stores": 7,
+    "wording": "",
     "docs": [
-     "company_statement: Cannabis Cured website (blog/footer) https://cannabiscured.com/blog"
+     "license_record: Maine OCP licensee data, Oct. 31, 2026"
     ]
    },
    {
-    "name": "HighNorth Mystique of Maine",
+    "name": "Rugged Roots / Sinsemilla South",
     "relation": "owns",
-    "stores": 6,
-    "wording": "According to its own website, HighNorth lists six Maine store locations; the site does not say which sell to adults 21+ without a medical card.",
+    "stores": 7,
+    "wording": "",
     "docs": [
-     "company_statement: HighNorth website, locations https://www.highnorthmaine.com/"
-    ]
-   },
-   {
-    "name": "Theory Wellness",
-    "relation": "owns",
-    "stores": 4,
-    "wording": "According to its own website, Theory Wellness operates four adult-use stores in Maine (a fifth, in Augusta, is listed as coming soon) and dispensaries in other states including Massachusetts and Vermont.",
-    "docs": [
-     "company_statement: Theory Wellness Maine dispensaries page https://theorywellness.org/maine/",
-     "company_statement: Theory Wellness home page https://theorywellness.org/"
-    ]
-   },
-   {
-    "name": "Curaleaf Holdings, Inc.",
-    "relation": "owns",
-    "stores": 1,
-    "wording": "According to a January 2026 Curaleaf press release, its Bangor store is the company's only adult-use location in Maine; its other four Maine locations are medical.",
-    "docs": [
-     "company_statement: Curaleaf press release: Curaleaf Celebrates Launch of Adult-Use Sales in Maine at Bangor Dispensary https://www.prnewswire.com/news-releases/curaleaf-celebrates-launch-of-adult-use-sales-in-maine-at-bangor-dispensary-302666342.html"
+     "license_record: Maine OCP licensee data, Oct. 31, 2026"
     ]
    }
   ],
   "alleged_not_counted": [
    {
-    "claim": "HighNorth stores are operated by Acreage Holdings / Canopy USA (via Wellness Connection of Maine), which would make them multistate-chain stores.",
-    "source": "Acreage 2022 press release on converting its Brewer, Maine dispensary to adult use (via Benzinga); Canopy USA acquisition of Acreage completed 2024-12-09",
-    "why_not_counted": "The current HighNorth site names only 'HighNorth Mystique of Maine' and no record from 2025-26 was found tying today's six stores to Acreage/Canopy USA; counted as a Maine-only group."
-   },
-   {
-    "claim": "Sweet Dirt operates 3 Maine stores.",
-    "source": "third-party directory (munchmakers) and a Yahoo/Press Herald item saying at least one has closed",
-    "why_not_counted": "no company or state record opened; uncertain whether open"
+    "claim": "Counting principals as well as owners links up to 14 stores (top 4 = 23%, largest 7.6%), still competitive",
+    "source": "Maine OCP licensee data",
+    "why_not_counted": "principals are not owners"
    }
   ]
  },
@@ -2805,32 +2799,50 @@
   ]
  },
  "MN": {
-  "top1": 0.07,
-  "top4": 0.157,
-  "universe": 115,
-  "basis": "licenses",
-  "date": "2026-02-19",
+  "top1": 0.032,
+  "top4": 0.087,
+  "universe": 252,
+  "basis": "licenses (licensed retail sites in OCM's Licensed Cannabis Businesses list, updated Nov. 23, 2026); grouped by legal business name",
+  "date": "2026-11-23",
   "multistate": 0.139,
   "cap": "Yes",
-  "confidence": "low",
-  "note": "",
+  "confidence": "high",
+  "note": "According to OCM's license list, Leafline Labs and Vireo Health of Minnesota hold 8 retail sites each; no other license holder has more than 3.",
   "groups": [
    {
-    "name": "Green Thumb Industries Inc. (RISE Dispensaries)",
+    "name": "Leafline Labs LLC (RISE)",
     "relation": "owns",
     "stores": 8,
-    "wording": "According to its November 2025 earnings release, Green Thumb Industries operates eight RISE dispensaries in Minnesota.",
+    "wording": "",
     "docs": [
-     "company_statement: Green Thumb Industries Reports Third Quarter 2025 Results (Nov. 5, 2025 GlobeNewswire release, as reproduced by New Cannabis Ventures) https://www.newcannabisventures.com/green-thumb-industries-q3-revenue-grows-2/"
+     "license_record: Minnesota OCM, Licensed Cannabis Businesses (updated 11/23/2026) https://mn.gov/ocm/assets/MN_OCM_licensed_businesses_112326_tcm1202-714418.xlsx"
     ]
    },
    {
-    "name": "Vireo Growth Inc. (Green Goods)",
+    "name": "Vireo Health of Minnesota LLC (Green Goods)",
     "relation": "owns",
     "stores": 8,
-    "wording": "According to its November 2025 earnings release, Vireo Growth operates eight Green Goods dispensaries in Minnesota.",
+    "wording": "",
     "docs": [
-     "company_statement: Vireo Growth Inc. Announces Third Quarter 2025 Results (earnings release PDF, Vireo IR site; furnished as Ex. 99.1 to an 8-K) https://s23.q4cdn.com/291493418/files/doc_financials/2025/q3/VREO-3Q25-Earnings-Release_FINAL.pdf"
+     "license_record: Minnesota OCM license list, Nov. 23, 2026"
+    ]
+   },
+   {
+    "name": "Legit Cannabis LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "",
+    "docs": [
+     "license_record: Minnesota OCM license list"
+    ]
+   },
+   {
+    "name": "Sarcastic AF LLC",
+    "relation": "owns",
+    "stores": 3,
+    "wording": "",
+    "docs": [
+     "license_record: Minnesota OCM license list"
     ]
    }
   ],
@@ -2848,21 +2860,58 @@
   ]
  },
  "MS": {
-  "top1": 0.029,
-  "top4": 0.116,
-  "universe": 171,
-  "basis": "licenses",
-  "date": "2025-12",
+  "top1": 0.147,
+  "top4": 0.236,
+  "universe": 191,
+  "basis": "licenses (dispensary licenses in the MMCP business registry, Nov. 2026); grouped by listed owners",
+  "date": "2026-11-28",
   "multistate": 0.0,
   "cap": "No",
-  "confidence": "low",
-  "note": "No owner of 2+ stores documented; state rule bars a >10% interest in more than 5 dispensaries, capping any owner near 2.9%.",
-  "groups": [],
+  "confidence": "high",
+  "note": "According to the state's license registry, the same two co-owners are listed on 28 of 191 dispensary licenses, operating under names including Dabbs, Simpson Legion and Merit Creek.",
+  "groups": [
+   {
+    "name": "Dabbs / Simpson Legion / Merit Creek (shared co-owners)",
+    "relation": "owns",
+    "stores": 28,
+    "wording": "",
+    "docs": [
+     "license_record: Mississippi Medical Cannabis Program, Business Search registry (owner names) https://www.mmcp.ms.gov/search_business"
+    ]
+   },
+   {
+    "name": "Blessed Goat / Diamond Leaf / Coast Cannabis (shared owners)",
+    "relation": "owns",
+    "stores": 7,
+    "wording": "",
+    "docs": [
+     "license_record: MMCP Business Search registry"
+    ]
+   },
+   {
+    "name": "AllsWell / BWD / High Hopes (shared owners)",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "",
+    "docs": [
+     "license_record: MMCP Business Search registry"
+    ]
+   },
+   {
+    "name": "MS Moss Holdings",
+    "relation": "owns",
+    "stores": 5,
+    "wording": "",
+    "docs": [
+     "license_record: MMCP Business Search registry"
+    ]
+   }
+  ],
   "alleged_not_counted": [
    {
     "claim": "Good Day Farm has dispensaries in Mississippi",
-    "source": "Good Day Farm corporate retail page (https://www.gooddayfarm.com/retail) names Arkansas, Louisiana, Mississippi and Missouri as dispensary states",
-    "why_not_counted": "the company's own store locator (https://gooddayfarmdispensary.com/) lists no Mississippi store, so the statements conflict and give no store count; no state record found"
+    "source": "company page",
+    "why_not_counted": "not in the state registry under that name"
    }
   ]
  },
