@@ -10,4 +10,9 @@ D.corrections=D.corrections||[];
 let mj=0;const fix=t=>typeof t==="string"?t.replace(/\bmarijuana\b/g,()=>{mj++;return "cannabis"}):t;
 for(const s in D.states){for(const q in D.rows)D.states[s].rows[q].forEach(r=>{r[0]=fix(r[0]);r[1]=fix(r[1]);});if(D.states[s].say)for(const q in D.states[s].say)D.states[s].say[q]=fix(D.states[s].say[q]);}
 console.log("marijuana->cannabis",mj);
+// Brand rule: no "industry" or "users" in our own voice; tidy number formats.
+const tidy=t=>typeof t!=="string"?t:t.replace(/\bindustry (workers|jobs|work)\b/g,"cannabis $1").replace(/\bindustry job\b/g,"cannabis job").replace(/\bcannabis industry employees\b/g,"cannabis workers").replace(/\bprescription users\b/g,"people with prescriptions").replace(/\badult cannabis users\b/g,"adults who use cannabis").replace(/\badult users\b/g,"adults who use cannabis").replace(/\b(\d+)\.0%/g,"$1%").replace(/\((\d{4}[^()]*?) \(([^()]*)\)\)/g,"($1; $2)");
+for(const s in D.states){for(const q in D.rows)D.states[s].rows[q].forEach(r=>{r[0]=tidy(r[0]);r[1]=tidy(r[1]);});if(D.states[s].say)for(const q in D.states[s].say)D.states[s].say[q]=tidy(D.states[s].say[q]);}
+const ri=D.rows.rights.indexOf("Records and industry jobs");if(ri>=0)D.rows.rights[ri]="Records and cannabis jobs";
+for(const q in D.rubric)(D.rubric[q].rules||[]).forEach(r=>{if(r[0]==="Records and industry jobs")r[0]="Records and cannabis jobs";});
 fs.writeFileSync(W+"out/data_v2.js","window.SC_DATA="+JSON.stringify(D)+";");console.log("marked",n,D.sourcing);

@@ -27,10 +27,10 @@ function rights(s) {
 function equity(s) {
   const st = S[s]; if (st.ls === "prohibited" || st.ls === "low_thc_only") return "No licensed market, so equity isn't rated.";
   const pr = g(s, "equity", "Equity program"); const paid = g(s, "equity", "Money paid out"); const open = g(s, "equity", "Equity businesses open");
-  if (/None|Ended/.test(pr)) return /Ended/.test(pr) ? "Its equity program has ended." : "No equity program.";
+  if (/None|No program|Ended/.test(pr)) return /Ended/.test(pr) ? "Its equity program has ended." : "Has no equity program.";
   const bits = [`${pr === "Active" ? "Has an active" : pr === "Limited" ? "Has a limited" : "Has passed, but not started, an"} equity program.`];
   if (/^\$0\b/.test(paid)) bits.push("Nothing paid out yet."); else if (/\$/.test(paid)) bits.push(`${paid} paid out so far.`); else bits.push("Payouts are not published.");
-  if (/^0\b/.test(open)) bits.push("No equity business is open."); else if (/^\d|At least/.test(open)) bits.push(`${open} equity businesses open.`);
+  if (/^0\b/.test(open)) bits.push("No equity business is open."); else { const m = String(open).match(/^(At least )?(\d+)/); if (m) bits.push(`${m[1] || ""}${m[2]} equity business${m[2] === "1" ? "" : "es"} open.`); }
   return bits.join(" ");
 }
 function market(s) {
