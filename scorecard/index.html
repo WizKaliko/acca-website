@@ -381,7 +381,7 @@ function tabBody(s){
       ${S.cities.length ? `<div><h3>Local equity programs</h3><ul>${S.cities.map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.j)}</a>` : esc(c.j)} · ${esc(c.st)}</li>`).join("")}</ul></div>` : ""}
       <div><h3>In this file</h3><p class="ink2" style="margin:4px 0 0">Details lists the same ${D.rows.access.length + D.rows.rights.length + D.rows.equity.length + D.rows.market.length} measures used for every state. The full research file has all ${Object.keys(S.f).length} coded items with their sources.</p></div></aside></div>`;
   if (UI.tab === "details") return `<div class="tbl"><table class="stack"><tbody>${QS.map(q => `<tr class="grp"><th colspan="2">${esc(QQ[q])} &nbsp;${pill(q, s)}</th></tr>` +
-      D.rows[q].map((lab, i) => { const c = S.rows[q][i]; return `<tr><td class="lab">${esc(lab)}</td><td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}</td></tr>`; }).join("")).join("")}</tbody></table></div>`;
+      D.rows[q].map((lab, i) => { const c = S.rows[q][i]; return `<tr><td class="lab">${esc(lab)}</td><td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}${c[2] === "secondary" ? `<span class="nt" style="font-style:italic">Secondary source</span>` : ""}</td></tr>`; }).join("")).join("")}</tbody></table></div>`;
   // full research file
   const groups = {}; D.order.forEach(fid => { if (S.f[fid]) (groups[D.fields[fid].g] ||= []).push(fid); });
   const fq = UI.fq.toLowerCase();
@@ -405,11 +405,13 @@ function vCompare(){
 function drawCompare(){ const A = D.states[UI.a], B = D.states[UI.b];
   let h = `<thead><tr><th></th><th><a href="#${UI.a}">${esc(A.n)}</a></th><th><a href="#${UI.b}">${esc(B.n)}</a></th></tr></thead><tbody>`;
   QS.forEach(q => { h += `<tr class="grp"><th colspan="3">${esc(QQ[q])}</th></tr><tr><td class="lab"><b>Rating</b></td><td>${pill(q, UI.a)}</td><td>${pill(q, UI.b)}</td></tr>`;
-    D.rows[q].forEach((lab, i) => { h += `<tr><td class="lab">${esc(lab)}</td>${[A, B].map(X => { const c = X.rows[q][i]; return `<td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}</td>`; }).join("")}</tr>`; }); });
+    D.rows[q].forEach((lab, i) => { h += `<tr><td class="lab">${esc(lab)}</td>${[A, B].map(X => { const c = X.rows[q][i]; return `<td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}${c[2] === "secondary" ? `<span class="nt" style="font-style:italic">Secondary source</span>` : ""}</td>`; }).join("")}</tr>`; }); });
   document.getElementById("ct").innerHTML = h + "</tbody>"; }
 function vMethod(){
   return `<div class="crumb"><a href="#overview">Overview</a> › How we rate</div><div class="lede"><h1>How we rate</h1>
-    <p>Each rating adds up points from facts that are measured the same way in every state. We rate the adult 21+ without a medical card. A fact that doesn't apply is left out; a state's unpublished equity results score 0; a fact we could not verify is not published, and the rating is marked provisional.</p></div>
+    <p>Each rating adds up points from facts that are measured the same way in every state. We rate the adult 21+ without a medical card. A fact that doesn't apply is left out; a state's unpublished equity results score 0; a fact we could not verify is not published, and the rating is marked provisional.</p>
+    <p>Ratings reflect state laws and official records as of ${esc(D.asOf)}. ${esc(D.sourcing || "")} Where a state does not publish a result, we score only what can be documented, and we have asked the states for the missing figures. We will update ratings when they respond and list every change below. Corrections: <a href="mailto:[corrections email]">[corrections email]</a>.</p></div>
+    <div class="card" style="padding:16px 18px;margin-bottom:18px"><h3 style="font-size:17px;margin-bottom:8px">Corrections and updates</h3><p class="ink2" style="font-size:14.5px;margin:0">${(D.corrections || []).length ? D.corrections.map(c => esc(c)).join("<br>") : "None yet."}</p></div>
     <div class="card" style="padding:16px 18px;margin-bottom:18px"><h3 style="font-size:17px;margin-bottom:8px">Labels that aren't scores</h3>
       ${Object.entries(D.special).map(([k, v]) => `<div style="display:flex;gap:10px;align-items:start;margin:6px 0"><span class="pill" data-c="${k === "Prohibited" ? "stop" : k === "Low-THC only" ? "t0" : "nd"}" style="min-width:150px">${esc(k)}</span><span class="ink2" style="font-size:14.5px">${esc(v)}</span></div>`).join("")}
       <p class="ink2" style="font-size:14px;margin:10px 0 0">Colors: darker green is better for consumers (brighter green in dark mode). Red with stripes always means prohibited. Amber marks markets where a few companies own or run most stores. Hatching means not scored.</p></div>
