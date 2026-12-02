@@ -12,7 +12,7 @@ var SCORECARD_LIVE = true;
 /* Corrections inbox for the Scorecard. Fill in the address between the quotes,
    e.g. var CORRECTIONS_EMAIL = 'name@example.org';
    It appears on /scorecard/corrections/ (the page the report and footers link to). */
-var CORRECTIONS_EMAIL = '';
+var CORRECTIONS_EMAIL = 'kaliko@thndrstrmstrategies.com';
 document.addEventListener('DOMContentLoaded', function () {
   var addr = (CORRECTIONS_EMAIL || '').trim(); if (!addr) return;
   document.querySelectorAll('[data-corrections-email]').forEach(function (a) { a.href = 'mailto:' + addr; a.textContent = addr; });
