@@ -324,7 +324,7 @@ function vOverview(){
   const ls = k => ST.filter(s => D.states[s].ls === k).length;
   return `<div class="lede"><div><span class="draft">${esc(D.edition || "Draft")} · law and data as of ${esc(D.asOf)}</span></div>
     <h1>Where cannabis stands in all 50 states</h1>
-    <p>The American Cannabis Consumer Scorecard rates every state on four questions every consumer should be able to answer. Start with the national picture, then open any state for the details and sources.</p></div>
+    <p>The American Cannabis Consumer Scorecard rates every state on four questions every consumer should be able to answer. Start with the national picture, then open any state for the details and sources. <a href="/scorecard/report/">Read the 2026 report: The State of the American Cannabis Consumer →</a></p></div>
   <div class="stats">
     <div class="stat"><b>${ls("adult_use")}</b><span><i style="background:var(--t3)"></i>Legal for adults (incl. DC)</span></div>
     <div class="stat"><b>${ls("medical_only")}</b><span><i style="background:var(--t2)"></i>Medical only</span></div>
@@ -366,7 +366,7 @@ function vState(s){
   const S = D.states[s];
   return `<div class="crumb"><a href="#overview">Overview</a> › ${esc(S.n)}</div>
   <div class="shead"><div><div style="margin-bottom:8px"><span class="pill ${S.ls === "prohibited" ? "" : "legal"}"${S.ls === "prohibited" ? ' data-c="stop"' : ""}>${esc(legalOf(s))}</span></div><h1>${esc(S.n)}</h1></div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/scorecard/${s.toLowerCase()}/">One-page profile</a><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
   <div class="tabs" role="tablist" aria-label="State file">
     ${[["summary","Summary"],["details","Details"],["file","Full research file"]].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${UI.tab === k}">${l}</button>`).join("")}</div>
   <div id="tabbody">${tabBody(s)}</div>`;
@@ -377,7 +377,7 @@ function tabBody(s){
       const why = r[2] && r[0] != null ? `<details class="why"><summary>Why ${esc(r[1])}? Score ${r[0]} of 100</summary><table><tbody>${R.rules.map((rule, i) => `<tr><td>${esc(rule[0])}</td><td class="p">${r[2][i] == null ? "not scored" : r[2][i] + " / " + rule[1]}</td></tr>`).join("")}</tbody></table></details>`
         : (D.special[r[1]] && !(r[1] === "Prohibited" && q !== "access") ? `<div class="why muted">${esc(D.special[r[1]])}</div>` : "");
       return `<div class="ans" data-q="${q}">${pill(q, s)}<div><h3>${esc(QQ[q])}</h3><p>${esc(S.say[q])}</p>${why}<div style="margin-top:6px;font-size:14px"><a href="#${q}">See how other states compare →</a></div></div></div>`; }).join("")}</div></div>
-    <aside class="card aside">${S.mso.length ? `<div><h3>Multistate chains here</h3><ul>${S.mso.map(e => `<li>${esc(e[0])}: ${e[1]} store${e[1] === 1 ? "" : "s"}</li>`).join("")}</ul></div>` : ""}
+    <aside class="card aside">${S.mso.length ? `<div><h3>Multistate chains here</h3><ul>${S.mso.map(e => `<li>${esc(e[0])}: ${e[1]} store${e[1] === 1 ? "" : "s"}${e[3] ? ` <span class="muted" style="font-size:13px">(company filing, ${esc(new Date(e[3] + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"}))})</span>` : ""}</li>`).join("")}</ul><p class="ink2" style="margin:6px 0 0;font-size:13.5px">Store counts from each company's own most recent filing. Current counts from state records are on the <a href="/scorecard/${s.toLowerCase()}/">one-page profile</a>.</p></div>` : ""}
       ${S.cities.length ? `<div><h3>Local equity programs</h3><ul>${S.cities.map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.j)}</a>` : esc(c.j)} · ${esc(c.st)}</li>`).join("")}</ul></div>` : ""}
       <div><h3>In this file</h3><p class="ink2" style="margin:4px 0 0">Details lists the same ${D.rows.access.length + D.rows.rights.length + D.rows.equity.length + D.rows.market.length} measures used for every state. The full research file has all ${Object.keys(S.f).length} coded items with their sources.</p></div></aside></div>`;
   if (UI.tab === "details") return `<div class="tbl"><table class="stack"><tbody>${QS.map(q => `<tr class="grp"><th colspan="2">${esc(QQ[q])} &nbsp;${pill(q, s)}</th></tr>` +
@@ -423,7 +423,7 @@ function vMethod(){
 
 // ---- router ----
 function nav(cur){ const items = [["overview","Overview"], ...QS.map(q => [q, QK[q]]), ["compare","Compare"], ["method","How we rate"]];
-  document.getElementById("nav").innerHTML = items.map(([k, l]) => `<a href="#${k}"${k === cur ? ' aria-current="page"' : ""}>${l}</a>`).join(""); }
+  document.getElementById("nav").innerHTML = items.map(([k, l]) => `<a href="#${k}"${k === cur ? ' aria-current="page"' : ""}>${l}</a>`).join("") + `<a href="/scorecard/report/">2026 Report</a>`; }
 function route(){
   const h = (location.hash || "#overview").slice(1); const view = document.getElementById("view"); let cur = h;
   if (D.states[h.toUpperCase()] && h.length === 2){ const s = h.toUpperCase(); cur = ""; view.innerHTML = vState(s); bindState(s); document.getElementById("finder").value = s; }
