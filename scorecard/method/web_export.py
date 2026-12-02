@@ -3,7 +3,8 @@
 import shutil
 SITE = Path('/home/claude/acca-website/scorecard')
 ORDER = sorted(FS, key=lambda k: FS[k]['n'])
-PDF_NAME = 'state-of-the-american-cannabis-consumer-2026.pdf'
+PDF_NAME = 'state-of-the-american-cannabis-consumer-2026-ae98f012.pdf'   # hard-to-guess name, so the direct link isn't passed around
+PRESS_KEY = 'press-54f1f3'   # /scorecard/?press-54f1f3 opens the full report without the form (for reporters)
 # Flip to True when the final PDF is approved: the form then unlocks the download instead of promising an email.
 PDF_LIVE = True
 
@@ -69,6 +70,8 @@ body.web { font-size: 16px; }
 .gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
 .gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
 .dl-ready { margin-top: 14px; }
+.tease { position: relative; max-height: 360px; overflow: hidden; pointer-events: none; user-select: none; }
+.tease::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #fff 78%); }
 .corr-list { font-size: 17px; line-height: 1.6; padding-left: 1.3em; } .corr-email { font-size: 19px; font-weight: 600; margin-top: 18px; }
 #get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
 @media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
@@ -168,13 +171,13 @@ hero = f'''<div class="hero"><div class="hero-in"><div class="hero-copy">
 <div class="kicker">2026 Scorecard Report</div>
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
-<div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/explore/">Explore the data</a></div>
+<div class="btns"><a class="btn" href="#get-report">Get the full report</a><a class="btn ghost" href="/scorecard/explore/">Explore the data</a></div>
 </div><div class="cover-mapwrap">{CMAP_WEB}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
 if PDF_LIVE:
-    GATE_LEDE = f'All {len(pages)} pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
-    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below."'
-    GATE_BTN = 'Get the report'
+    GATE_LEDE = f'Read all four findings, the full state-by-state ratings and how we rated every state, plus the {len(pages)}-page PDF with a one-page profile for every state. It\u2019s free.'
+    GATE_ATTR = 'data-unlock="#dl-ready, #full-report" data-event="report-download" data-event-title="Report download" data-ok="Thanks! The full report is open below, and your PDF is ready."'
+    GATE_BTN = 'Read the full report'
     GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
 else:
     GATE_LEDE = 'The full report, with a one-page profile for every state, is coming soon. Sign up and we’ll email it to you the day it’s out.'
@@ -182,7 +185,7 @@ else:
     GATE_BTN = 'Email me the report'
     GATE_DL = ''
 GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
-<div><div class="eyebrow">Free download</div><h2 id="gate-h">{'Get the full report' if PDF_LIVE else 'Be the first to get the full report'}</h2>
+<div><div class="eyebrow">Free with your email</div><h2 id="gate-h">{'Keep reading: get the full report' if PDF_LIVE else 'Be the first to get the full report'}</h2>
 <p>{GATE_LEDE}</p>
 <p class="fine">You'll also join the American Cannabis Consumer Alliance's free list. We'll email you when a bill moves. Unsubscribe anytime.</p></div>
 <div><form data-signup {GATE_ATTR} novalidate>
@@ -197,15 +200,27 @@ GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div c
 </form>
 {GATE_DL}
 </div></div></section>'''
-body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
+OPEN_N = 3   # cover is pages[0]; the letter and key findings stay open
+TEASE = pages[OPEN_N][0]
+body = hero + ''.join(sec(b, c) for b, c, f in pages[1:OPEN_N])
+body += f'<div class="tease" aria-hidden="true">{sec(TEASE)}</div>' + GATE
+body += '<div id="full-report" hidden>' + ''.join(sec(b, c) for b, c, f in pages[OPEN_N:appx]) + '</div>'
+body += f'''<script>(function(){{ // press link: /scorecard/?{PRESS_KEY} opens everything without the form
+  if (location.search.indexOf('{PRESS_KEY}') < 0) return;
+  try {{ localStorage.setItem('acca-unlock:#dl-ready, #full-report', '1'); }} catch (e) {{}}
+  ['dl-ready', 'full-report'].forEach(function (id) {{ var el = document.getElementById(id); if (el) el.hidden = false; }});
+}})();</script>'''
 body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one page each</h2>
 <p class="lede">Each profile shows the four ratings and the facts behind them. Every fact links to its source in the full research file.</p>
-<div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report</a></p>''')
+<div class="statelinks">{links}</div>''')
 (SITE / 'report').mkdir(exist_ok=True)
 (SITE / 'report' / 'index.html').write_text('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://americancannabisconsumer.com/scorecard/"><title>The State of the American Cannabis Consumer 2026</title><script>location.replace(\'/scorecard/\' + location.hash);</script><meta http-equiv="refresh" content="0; url=/scorecard/"></head><body><p>The report moved to <a href="/scorecard/">americancannabisconsumer.com/scorecard</a>.</p></body></html>\n')
 (SITE / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
     'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
-if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026.pdf', SITE / 'report' / PDF_NAME)
+if PDF_LIVE:
+    for old in (SITE / 'report').glob('*.pdf'):
+        if old.name != PDF_NAME: old.unlink()
+    shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026.pdf', SITE / 'report' / PDF_NAME)
 elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
 
 # ---------- state pages ----------
