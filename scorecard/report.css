@@ -255,6 +255,7 @@ body.web { font-size: 16px; }
 .gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
 .gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
 .dl-ready { margin-top: 14px; }
+.corr-list { font-size: 17px; line-height: 1.6; padding-left: 1.3em; } .corr-email { font-size: 19px; font-weight: 600; margin-top: 18px; }
 #get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
 @media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
 /* profile at reading size, full notes */

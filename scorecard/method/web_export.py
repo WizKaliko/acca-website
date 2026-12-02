@@ -69,6 +69,7 @@ body.web { font-size: 16px; }
 .gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
 .gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
 .dl-ready { margin-top: 14px; }
+.corr-list { font-size: 17px; line-height: 1.6; padding-left: 1.3em; } .corr-email { font-size: 19px; font-weight: 600; margin-top: 18px; }
 #get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
 @media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
 /* profile at reading size, full notes */
@@ -117,7 +118,7 @@ body.web { font-size: 16px; }
 }
 '''
 
-def shell(title, body, cur='', desc='', signup=False):
+def shell(title, body, cur='', desc='', signup=False, script=False):
     opts = ''.join(f'<option value="{s.lower()}">{E(FS[s]["n"])}</option>' for s in ORDER)
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{l}</a>' for k, h, l in
                   [('report', '/scorecard/', 'The report'), ('explore', '/scorecard/explore/', 'Explore the data'), ('method', '/scorecard/explore/#method', 'How we rate')])
@@ -147,17 +148,12 @@ def shell(title, body, cur='', desc='', signup=False):
 </div></header>
 {body}
 <footer class="wfoot">Ratings reflect state law and official records as of November 28, 2026. Corrections, with a source: {CORR_HTML}. <a href="/">American Cannabis Consumer Alliance</a></footer>
-{'<script src="/assets/site.js"></script>' if signup else ''}
+{'<script src="/assets/site.js"></script>' if (signup or script) else ''}
 </body>
 </html>
 '''
 
-ML_HEAD = """<!-- MailerLite Universal -->
-<script>
-(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-ml('account', '2176802');
-</script>"""
+ML_HEAD = ""
 
 REDIRECT_OLD = """<script>(function(){var h=location.hash;if(/^#(overview|access|rights|equity|market|compare|method|[A-Z]{2})$/.test(h))location.replace('/scorecard/explore/'+h);})();</script>"""
 
@@ -177,12 +173,12 @@ hero = f'''<div class="hero"><div class="hero-in"><div class="hero-copy">
 </div></div>'''
 if PDF_LIVE:
     GATE_LEDE = f'All {len(pages)} pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
-    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup."'
+    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below."'
     GATE_BTN = 'Get the report'
     GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
 else:
     GATE_LEDE = 'The full report, with a one-page profile for every state, is coming soon. Sign up and we’ll email it to you the day it’s out.'
-    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out. Check your inbox for an email to confirm your signup."'
+    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out."'
     GATE_BTN = 'Email me the report'
     GATE_DL = ''
 GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
@@ -198,7 +194,7 @@ GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div c
 </div>
 <p style="margin-top:16px"><button class="btn" type="submit">{GATE_BTN}</button></p>
 <p class="form-msg" role="status" aria-live="polite"></p>
-</form><div style="display:none"><div class="ml-embedded" data-form="FY3GyK"></div></div>
+</form>
 {GATE_DL}
 </div></div></section>'''
 body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
@@ -226,7 +222,19 @@ for i, s in STATE_OF_PAGE.items():
     (d / 'index.html').write_text(shell(f'{FS[s]["n"]} · American Cannabis Consumer Scorecard', crumb + sec(b, 'profile') + pn, '',
         f'How {FS[s]["n"]} treats adults who use cannabis: access, protections, equity and market ratings, with the facts behind them.'))
 (SITE / 'report.css').write_text(WEB_CSS)
-# explore tool: corrections address, when set
+# corrections page: the address shows from CORRECTIONS_EMAIL in /assets/site.js (set by Kaliko on GitHub)
+(SITE / 'corrections').mkdir(exist_ok=True)
+(SITE / 'corrections' / 'index.html').write_text(shell('Send a correction · American Cannabis Consumer Scorecard', sec('''<div class="eyebrow">Corrections</div>
+<h2>Found an error? Tell us.</h2>
+<p class="lede">Every rating in the American Cannabis Consumer Scorecard rests on a public record: a statute, a regulation or a regulator's own data. If a fact is wrong or out of date, we want to fix it.</p>
+<h3 style="margin-top:28px">Send us three things</h3>
+<ol class="corr-list"><li>The state and the fact you're correcting (for example, "Ohio, possession limit").</li><li>What it should say.</li><li>A link to the source: the statute, regulation or official record.</li></ol>
+<p class="corr-email" data-corrections hidden>Email your correction to <a data-corrections-email href="#"></a>.</p>
+<p class="corr-email" data-corrections-missing>Our corrections inbox is being set up. Check back soon.</p>
+<p>We review every correction. When one changes a rating, we update the Scorecard and list the change, with its date, in the <a href="/scorecard/explore/#method">corrections log</a>.</p>'''), '', 'How to send a correction to the American Cannabis Consumer Scorecard.', script=True))
+# explore tool: method page links to the corrections page
+xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
+xh = xh.replace('Corrections: <a href="mailto:[corrections email]">[corrections email]</a>.', 'Corrections: <a href="/scorecard/corrections/">send a correction</a>, with a source.'); xp.write_text(xh)
 if CORR:
     xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
     xh = xh.replace('mailto:[corrections email]', f'mailto:{CORR}').replace('[corrections email]', CORR); xp.write_text(xh)

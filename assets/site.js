@@ -3,11 +3,22 @@
 window.accaEvent = function (name, title) {
   try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'event/' + name, title: title || name, event: true }); } catch (e) { /* ignore */ }
 };
-/* ACCA shared script: mobile menu, MailerLite signup, vote countdown, Scorecard and Market flags. */
+/* ACCA shared script: mobile menu, CRM signup, vote countdown, Scorecard and Market flags. */
 
 /* Flip to true when the Scorecard is approved for public launch.
    It reveals every element marked data-scorecard (nav link, homepage teaser). */
 var SCORECARD_LIVE = true;
+
+/* Corrections inbox for the Scorecard. Fill in the address between the quotes,
+   e.g. var CORRECTIONS_EMAIL = 'name@example.org';
+   It appears on /scorecard/corrections/ (the page the report and footers link to). */
+var CORRECTIONS_EMAIL = '';
+document.addEventListener('DOMContentLoaded', function () {
+  var addr = (CORRECTIONS_EMAIL || '').trim(); if (!addr) return;
+  document.querySelectorAll('[data-corrections-email]').forEach(function (a) { a.href = 'mailto:' + addr; a.textContent = addr; });
+  document.querySelectorAll('[data-corrections]').forEach(function (el) { el.hidden = false; });
+  document.querySelectorAll('[data-corrections-missing]').forEach(function (el) { el.hidden = true; });
+});
 if (SCORECARD_LIVE) document.documentElement.classList.add('scorecard-live');
 
 /* Flip to true when Who Controls the Market (/market/) is approved for public launch.
@@ -40,34 +51,12 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
     else show('[data-after]');
   });
 
-  // ---- signup: a copy goes to the ACCA CRM (contact tagged "supporter") ----
-  // Fire and forget: MailerLite below is what the person sees succeed, and it
-  // sends the list emails. The CRM keeps the full list whatever MailerLite's plan allows.
-  function crmSignup(email, zip, first, last) {
-    try {
-      fetch('https://thndr-strm-hub.base44.app/api/apps/6ac14247389deaa864f0553d/functions/publicPledge', {
-        method: 'POST', headers: { 'Content-Type': 'text/plain' }, credentials: 'omit', keepalive: true,
-        body: JSON.stringify({ workspace: 'american-cannabis-consumer-alliance', kind: 'signup', email: email, zip: zip, first: first, last: last,
-          elapsed_ms: Math.round(window.performance && performance.now ? performance.now() : 10000) }),
-      }).catch(function () {});
-    } catch (e) { /* never block the signup */ }
-  }
-
-  // ---- signup: any <form data-signup> posts through the hidden MailerLite embed ----
-  // MailerLite's form requires email and ZIP. We fill its hidden fields, click its submit button,
-  // then report success only when MailerLite shows its own success state.
-  function mlParts() {
-    var ml = document.querySelector('.ml-embedded');
-    if (!ml) return null;
-    var q = function (s) { return ml.querySelector(s); };
-    return { ml: ml, email: q('input[name="fields[email]"], input[type="email"]'), first: q('input[name="fields[name]"]'),
-             last: q('input[name="fields[last_name]"]'), zip: q('input[name="fields[z_i_p]"], input[name*="zip"]'),
-             btn: q('button.primary, button[type="submit"], input[type="submit"]'), ok: q('.ml-form-successBody') };
-  }
-  // The embed sits in a hidden wrapper, so check the success panel's own display value.
-  function visible(el) { return el && getComputedStyle(el).display !== 'none'; }
-  // A signup form with data-unlock="#id" reveals that element after a successful signup
-  // (e.g. the report download), and remembers it on this browser for return visits.
+  // ---- signup: any <form data-signup> posts to the ACCA CRM (contact tagged "supporter") ----
+  // Sent as text/plain JSON (a simple request, no preflight). The CRM answers {ok:true} or {fields:{...}}.
+  // Optional attributes: data-ok (success message), data-event / data-event-title (GoatCounter),
+  // data-unlock="#id" (reveal an element on success, remembered on this browser).
+  var SIGNUP_ENDPOINT = 'https://thndr-strm-hub.base44.app/api/apps/6ac14247389deaa864f0553d/functions/publicPledge';
+  var OPENED_AT = Date.now();
   function unlock(form, save) {
     var sel = form.getAttribute('data-unlock'); if (!sel) return;
     document.querySelectorAll(sel).forEach(function (el) { el.hidden = false; });
@@ -85,37 +74,24 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
       var email = val('email'), zip = val('zip');
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Enter an email address like name@example.com.'; field('email').focus(); return; }
       if (!/^\d{5}(-?\d{4})?$/.test(zip)) { msg.textContent = 'Enter your 5-digit ZIP code so we can tell you about bills where you live.'; field('zip').focus(); return; }
-      // The CRM copy goes first, so the signup is kept even if MailerLite fails to load.
-      if (form.dataset.crmSent !== email) { crmSignup(email, zip, val('first'), val('last')); form.dataset.crmSent = email; }
-      var m = mlParts();
-      if (!m || !m.email || !m.btn) { msg.textContent = "The signup service didn't load. Check your connection and try again."; return; }
-      // After a signup, MailerLite leaves its form in a "thanks" state and won't send again.
-      // Put it back to its starting state so every signup is a fresh submission.
-      var body = m.ml.querySelector('.ml-form-embedBody'), primary = m.ml.querySelector('button.primary'), loading = m.ml.querySelector('button.loading');
-      if (body) body.style.display = ''; if (m.ok) m.ok.style.display = 'none';
-      if (primary) { primary.style.display = ''; primary.disabled = false; } if (loading) loading.style.display = 'none';
-      m.ml.querySelectorAll('.ml-error').forEach(function (e) { e.classList.remove('ml-error'); });
-      m.email.value = email; if (m.zip) m.zip.value = zip;
-      if (m.first) m.first.value = val('first'); if (m.last) m.last.value = val('last');
       var btn = form.querySelector('button[type="submit"]'); btn.disabled = true;
       msg.textContent = 'Signing you up…';
-      m.btn.click();
-      var tries = 0, timer = setInterval(function () {
-        tries++;
-        var err = m.ml.querySelector('.ml-error');
-        if (visible(m.ok)) {
-          clearInterval(timer); btn.disabled = false; form.reset();
-          msg.textContent = form.getAttribute('data-ok') || "You're signed up. Check your inbox for a confirmation email and click the link to finish.";
-          window.accaEvent(form.getAttribute('data-event') || 'signup', form.getAttribute('data-event-title') || 'Free signup');
-          unlock(form, true);
-        } else if (err && tries > 2) {
-          clearInterval(timer); btn.disabled = false;
-          msg.textContent = 'MailerLite rejected that signup. Check your email and ZIP code and try again.';
-        } else if (tries > 40) {
-          clearInterval(timer); btn.disabled = false;
-          msg.textContent = "We couldn't confirm your signup. Try again in a minute.";
-        }
-      }, 250);
+      fetch(SIGNUP_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, credentials: 'omit',
+        body: JSON.stringify({ workspace: 'american-cannabis-consumer-alliance', kind: 'signup', email: email, zip: zip,
+          first: val('first'), last: val('last'), elapsed_ms: Date.now() - OPENED_AT }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { j.status = r.status; return j; }); })
+        .then(function (r) {
+          btn.disabled = false;
+          if (r.ok) {
+            form.reset();
+            msg.textContent = form.getAttribute('data-ok') || "You're signed up. We'll be in touch when it's time to act.";
+            window.accaEvent(form.getAttribute('data-event') || 'signup', form.getAttribute('data-event-title') || 'Free signup');
+            unlock(form, true);
+          } else if (r.fields && r.fields.email) { msg.textContent = 'Check your email address and try again.'; field('email').focus(); }
+          else if (r.fields && r.fields.zip) { msg.textContent = 'Check your ZIP code and try again.'; field('zip').focus(); }
+          else msg.textContent = r.status === 429 ? 'Too many tries from this connection. Wait a few minutes and try again.' : "We couldn't save that just now. Please try again in a few minutes.";
+        })
+        .catch(function () { btn.disabled = false; msg.textContent = "We couldn't reach our server. Check your connection and try again."; });
     });
   });
 
