@@ -531,3 +531,72 @@ html.market-live [data-market]{display:block}
 /* About: board seats */
 .seats{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .seats li{font:600 16px/1 var(--f-display);border:2px solid var(--black);padding:8px 10px}
+
+/* ===== 2026-12 look, from the State of the American Cannabis Consumer report =====
+   Black base, red as the accent (labels, rules, numbers, buttons), condensed caps for the loudest line,
+   a dash-led eyebrow above every section, sharp edges. */
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 12px;font:700 15px/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+.eyebrow::before{content:"";width:28px;height:3px;background:currentColor;flex:none}
+.on-black .eyebrow,.finder-band .eyebrow{color:#B7B0A6}
+h2{font-weight:800}
+.big-statement{font-weight:800}
+.sec-head h2 + p{margin-top:12px}
+html:not(.scorecard-live) [data-scorecard-off]{display:block}
+html.scorecard-live [data-scorecard-off]{display:none}
+
+/* hero */
+.hx{background:var(--black);color:var(--paper)}
+.hx-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hx-kicker{display:inline-block;margin:0 0 18px;background:var(--red);color:#fff;font:700 15px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.hx h1{margin:0 0 18px;text-transform:uppercase;line-height:.9;letter-spacing:-.01em}
+.hx-num{display:block;font:800 clamp(72px,9vw,132px)/.84 var(--f-display);color:var(--red);letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.hx-unit{display:block;font:800 clamp(34px,4.2vw,58px)/.95 var(--f-display);color:var(--paper);margin-top:.08em}
+.hx-lede{font-size:19px;line-height:1.5;color:#E8E4DC;max-width:46ch;margin:0 0 22px}
+.hx .signup-form{max-width:560px}
+.hx .signup{display:flex;border:2px solid var(--paper)}
+.hx .signup input{flex:1;min-width:0;border:0;padding:14px;font:18px var(--f-body);background:#fff}
+.hx .signup input[name=zip]{flex:0 0 7.5em;border-left:2px solid var(--black)}
+.hx .signup button{border:0;background:var(--red);color:#fff;font:700 19px var(--f-display);padding:0 22px;cursor:pointer;letter-spacing:.02em}
+.hx .signup button:hover{background:var(--red-deep)}
+.hx .fine{color:#B7B0A6;font-size:14px;margin:10px 0 0}
+.hx .form-msg{color:#fff}
+.hx .after{border-top:1px solid #3B3733;margin-top:22px;padding-top:14px;font-size:16px}
+.hx .after a{color:var(--paper)}
+.hx-map-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;margin:0 0 12px;font:600 15px var(--f-body);color:#B7B0A6}
+.hx-map-h b{font:800 20px var(--f-display);letter-spacing:.06em;text-transform:uppercase;color:var(--paper)}
+.hx-map-h a{color:var(--paper)}
+.hx-map svg{width:100%;height:auto;display:block}
+.hx-map svg a{text-decoration:none} .hx-map svg a rect{transition:opacity .15s} .hx-map svg a:hover rect{opacity:.75}
+.hx-map svg a:focus-visible rect{stroke:#fff;stroke-width:3}
+.hx-leg{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font:500 13px 'IBM Plex Mono',monospace;color:#E8E4DC}
+.hx-leg span{display:inline-flex;align-items:center;gap:6px} .hx-leg i{width:11px;height:11px;display:inline-block}
+.hx-win{border-left:4px solid var(--red);padding:6px 0 6px clamp(18px,3vw,32px)}
+.hx-win-k{margin:0;font:700 15px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#B7B0A6}
+.hx-win-n{margin:.1em 0 0;font:800 clamp(88px,11vw,150px)/.86 var(--f-display);color:var(--red);letter-spacing:-.02em;white-space:nowrap}
+.hx-win-u{margin:.15em 0 18px;font:800 clamp(28px,3vw,40px)/1 var(--f-display);text-transform:uppercase}
+.hx-clips{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.hx-clips a{display:block;text-decoration:none;border-top:1px solid #3B3733;padding-top:10px}
+.hx-clips a:hover .hx-hed{text-decoration:underline}
+.hx-src{display:block;font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#B7B0A6}
+.hx-hed{display:block;font:600 19px/1.25 var(--f-display);color:var(--paper)}
+@media (max-width:900px){.hx-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.hx .signup{flex-wrap:wrap}.hx .signup input[name=email]{flex-basis:100%}.hx .signup input[name=zip]{flex:1;border-left:0;border-top:2px solid var(--black)}.hx .signup button{padding:14px 22px}}
+
+/* key findings strip */
+.kfx{background:var(--paper);padding-block:clamp(48px,7vw,88px);border-bottom:1px solid var(--line)}
+.kfx-head h2{max-width:22ch}
+.kfx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.kfx-card{display:block;text-decoration:none;background:#fff;border-top:5px solid var(--red);padding:18px 18px 20px;transition:transform .15s}
+.kfx-card:hover{transform:translateY(-3px)}
+.kfx-n{font:800 clamp(52px,5.5vw,72px)/.9 var(--f-display);color:var(--red);letter-spacing:-.02em}
+.kfx-n span{font-size:.36em;color:var(--black);margin-left:6px;letter-spacing:0}
+.kfx-l{font:700 19px/1.15 var(--f-display);margin-top:10px}
+.kfx-foot{margin:28px 0 0;display:flex;gap:12px;flex-wrap:wrap}
+@media (max-width:900px){.kfx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.kfx-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* state finder band */
+.finder-band{background:var(--black);color:var(--paper)}
+.finder-band a{color:var(--paper)}
+.finder-band .prose p{color:#E8E4DC}
+.sec.finder-band + .sec{border-top:0}

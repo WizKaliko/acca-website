@@ -228,3 +228,14 @@ for i, s in STATE_OF_PAGE.items():
         f'How {FS[s]["n"]} treats adults who use cannabis: access, protections, equity and market ratings, with the facts behind them.'))
 (SITE / 'report.css').write_text(WEB_CSS)
 print('web: report +', len(STATE_OF_PAGE), 'state pages')
+
+# ---------- homepage: protections map and key findings, filled between markers in /index.html ----------
+HOME = SITE.parent / 'index.html'
+if HOME.exists():
+    h = HOME.read_text()
+    hmap = CMAP_WEB.replace('class="cover-map"', 'class="hx-mapsvg"') + f'<div class="hx-leg">{CLEG}</div>'
+    cards = ''.join(f'<a class="kfx-card" href="/scorecard/"><div class="kfx-n">{E(n)}<span>{E(u)}</span></div><div class="kfx-l">{E(l[0].upper() + l[1:])}</div></a>' for n, u, l in big)
+    h = re.sub(r'<!--ACCA:map-->.*?<!--/ACCA:map-->', lambda m: f'<!--ACCA:map-->{hmap}<!--/ACCA:map-->', h, flags=re.S)
+    h = re.sub(r'<!--ACCA:findings-->.*?<!--/ACCA:findings-->', lambda m: f'<!--ACCA:findings--><div class="kfx-grid">{cards}</div><!--/ACCA:findings-->', h, flags=re.S)
+    HOME.write_text(h)
+    print('web: homepage map and findings updated')
