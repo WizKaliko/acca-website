@@ -36,7 +36,7 @@ body.web { font-size: 16px; }
 .hero .kicker { font-size: 15px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; display: inline-block; background: var(--red); padding: 4px 12px; margin-bottom: 16px; }
 .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(40px, 7vw, 76px); line-height: .92; font-weight: 800; text-transform: uppercase; margin-bottom: 16px; }
 .hero p { font-size: 19px; max-width: 46ch; color: #E8E4DC; }
-.hero .meta { margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #CFC8BC; display: flex; gap: 22px; flex-wrap: wrap; }
+.hero .meta a { color: inherit; text-decoration: none; } .hero .meta { margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #CFC8BC; display: flex; gap: 22px; flex-wrap: wrap; }
 .btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
 .btn { display: inline-block; padding: 11px 18px; font-weight: 700; text-decoration: none; border-radius: 3px; background: var(--red); color: #fff !important; }
 .btn.ghost { background: transparent; border: 1.5px solid var(--paper); }
@@ -161,7 +161,6 @@ hero = f'''<div class="hero"><div class="hero-in">
 <div class="kicker">2026 Scorecard Report</div>
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
-<div class="meta"><span>Law and official records as of November 28, 2026</span><span>51 jurisdictions · 1,428 scored facts</span></div>
 <div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
 <div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
