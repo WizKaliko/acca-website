@@ -5,7 +5,7 @@ SITE = Path('/home/claude/acca-website/scorecard')
 ORDER = sorted(FS, key=lambda k: FS[k]['n'])
 PDF_NAME = 'state-of-the-american-cannabis-consumer-2026.pdf'
 # Flip to True when the final PDF is approved: the form then unlocks the download instead of promising an email.
-PDF_LIVE = False
+PDF_LIVE = True
 
 WEB_CSS = (HERE / 'style.css').read_text().replace('@page { size: 8.5in 11in; margin: 0; }', '') + '''
 /* ---------- screen overrides: the print pages become web sections ---------- */
@@ -69,6 +69,7 @@ body.web { font-size: 16px; }
 .gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
 .gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
 .dl-ready { margin-top: 14px; }
+.corr-list { font-size: 17px; line-height: 1.6; padding-left: 1.3em; } .corr-email { font-size: 19px; font-weight: 600; margin-top: 18px; }
 #get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
 @media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
 /* profile at reading size, full notes */
@@ -117,7 +118,7 @@ body.web { font-size: 16px; }
 }
 '''
 
-def shell(title, body, cur='', desc='', signup=False):
+def shell(title, body, cur='', desc='', signup=False, script=False):
     opts = ''.join(f'<option value="{s.lower()}">{E(FS[s]["n"])}</option>' for s in ORDER)
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{l}</a>' for k, h, l in
                   [('report', '/scorecard/', 'The report'), ('explore', '/scorecard/explore/', 'Explore the data'), ('method', '/scorecard/explore/#method', 'How we rate')])
@@ -126,7 +127,6 @@ def shell(title, body, cur='', desc='', signup=False):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="description" content="{E(desc or 'Draft. Not for publication.')}">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -147,18 +147,13 @@ def shell(title, body, cur='', desc='', signup=False):
 <select aria-label="Go to a state" onchange="if(this.value)location.href='/scorecard/'+this.value+'/'"><option value="">Go to a state</option>{opts}</select>
 </div></header>
 {body}
-<footer class="wfoot">Draft ratings for ACCA review. Not for publication until legal review is complete. Law and official records as of November 28, 2026. <a href="/">American Cannabis Consumer Alliance</a></footer>
-{'<script src="/assets/site.js"></script>' if signup else ''}
+<footer class="wfoot">Ratings reflect state law and official records as of November 28, 2026. Corrections, with a source: {CORR_HTML}. <a href="/">American Cannabis Consumer Alliance</a></footer>
+{'<script src="/assets/site.js"></script>' if (signup or script) else ''}
 </body>
 </html>
 '''
 
-ML_HEAD = """<!-- MailerLite Universal -->
-<script>
-(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-ml('account', '2176802');
-</script>"""
+ML_HEAD = ""
 
 REDIRECT_OLD = """<script>(function(){var h=location.hash;if(/^#(overview|access|rights|equity|market|compare|method|[A-Z]{2})$/.test(h))location.replace('/scorecard/explore/'+h);})();</script>"""
 
@@ -177,13 +172,13 @@ hero = f'''<div class="hero"><div class="hero-in"><div class="hero-copy">
 </div><div class="cover-mapwrap">{CMAP_WEB}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
 if PDF_LIVE:
-    GATE_LEDE = 'All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
-    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup."'
+    GATE_LEDE = f'All {len(pages)} pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
+    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below."'
     GATE_BTN = 'Get the report'
     GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
 else:
     GATE_LEDE = 'The full report, with a one-page profile for every state, is coming soon. Sign up and we’ll email it to you the day it’s out.'
-    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out. Check your inbox for an email to confirm your signup."'
+    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out."'
     GATE_BTN = 'Email me the report'
     GATE_DL = ''
 GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
@@ -199,7 +194,7 @@ GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div c
 </div>
 <p style="margin-top:16px"><button class="btn" type="submit">{GATE_BTN}</button></p>
 <p class="form-msg" role="status" aria-live="polite"></p>
-</form><div style="display:none"><div class="ml-embedded" data-form="FY3GyK"></div></div>
+</form>
 {GATE_DL}
 </div></div></section>'''
 body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
@@ -210,7 +205,7 @@ body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one pa
 (SITE / 'report' / 'index.html').write_text('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://americancannabisconsumer.com/scorecard/"><title>The State of the American Cannabis Consumer 2026</title><script>location.replace(\'/scorecard/\' + location.hash);</script><meta http-equiv="refresh" content="0; url=/scorecard/"></head><body><p>The report moved to <a href="/scorecard/">americancannabisconsumer.com/scorecard</a>.</p></body></html>\n')
 (SITE / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
     'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
-if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME)
+if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026.pdf', SITE / 'report' / PDF_NAME)
 elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
 
 # ---------- state pages ----------
@@ -227,4 +222,31 @@ for i, s in STATE_OF_PAGE.items():
     (d / 'index.html').write_text(shell(f'{FS[s]["n"]} · American Cannabis Consumer Scorecard', crumb + sec(b, 'profile') + pn, '',
         f'How {FS[s]["n"]} treats adults who use cannabis: access, protections, equity and market ratings, with the facts behind them.'))
 (SITE / 'report.css').write_text(WEB_CSS)
+# corrections page: the address shows from CORRECTIONS_EMAIL in /assets/site.js (set by Kaliko on GitHub)
+(SITE / 'corrections').mkdir(exist_ok=True)
+(SITE / 'corrections' / 'index.html').write_text(shell('Send a correction · American Cannabis Consumer Scorecard', sec('''<div class="eyebrow">Corrections</div>
+<h2>Found an error? Tell us.</h2>
+<p class="lede">Every rating in the American Cannabis Consumer Scorecard rests on a public record: a statute, a regulation or a regulator's own data. If a fact is wrong or out of date, we want to fix it.</p>
+<h3 style="margin-top:28px">Send us three things</h3>
+<ol class="corr-list"><li>The state and the fact you're correcting (for example, "Ohio, possession limit").</li><li>What it should say.</li><li>A link to the source: the statute, regulation or official record.</li></ol>
+<p class="corr-email" data-corrections hidden>Email your correction to <a data-corrections-email href="#"></a>.</p>
+<p class="corr-email" data-corrections-missing>Our corrections inbox is being set up. Check back soon.</p>
+<p>We review every correction. When one changes a rating, we update the Scorecard and list the change, with its date, in the <a href="/scorecard/explore/#method">corrections log</a>.</p>'''), '', 'How to send a correction to the American Cannabis Consumer Scorecard.', script=True))
+# explore tool: method page links to the corrections page
+xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
+xh = xh.replace('Corrections: <a href="mailto:[corrections email]">[corrections email]</a>.', 'Corrections: <a href="/scorecard/corrections/">send a correction</a>, with a source.'); xp.write_text(xh)
+if CORR:
+    xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
+    xh = xh.replace('mailto:[corrections email]', f'mailto:{CORR}').replace('[corrections email]', CORR); xp.write_text(xh)
 print('web: report +', len(STATE_OF_PAGE), 'state pages')
+
+# ---------- homepage: protections map and key findings, filled between markers in /index.html ----------
+HOME = SITE.parent / 'index.html'
+if HOME.exists():
+    h = HOME.read_text()
+    hmap = CMAP_WEB.replace('class="cover-map"', 'class="hx-mapsvg"') + f'<div class="hx-leg">{CLEG}</div>'
+    cards = ''.join(f'<a class="kfx-card" href="/scorecard/"><div class="kfx-n">{E(n)}<span>{E(u)}</span></div><div class="kfx-l">{E(l[0].upper() + l[1:])}</div></a>' for n, u, l in big)
+    h = re.sub(r'<!--ACCA:map-->.*?<!--/ACCA:map-->', lambda m: f'<!--ACCA:map-->{hmap}<!--/ACCA:map-->', h, flags=re.S)
+    h = re.sub(r'<!--ACCA:findings-->.*?<!--/ACCA:findings-->', lambda m: f'<!--ACCA:findings--><div class="kfx-grid">{cards}</div><!--/ACCA:findings-->', h, flags=re.S)
+    HOME.write_text(h)
+    print('web: homepage map and findings updated')
