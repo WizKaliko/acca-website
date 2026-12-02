@@ -86,7 +86,7 @@ body.web { font-size: 16px; }
 .web .kf-l { font-size: 20px; } .web .kf-t { font-size: 15.5px; }
 .web .letter-cols p { font-size: 17px; line-height: 1.55; margin-bottom: 12px; }
 .web .letter-cols { column-gap: 44px; }
-.web .lhead { grid-template-columns: 1fr 150px; } .web .portrait-sm { width: 150px; height: 176px; }
+.web .lhead { grid-template-columns: 1fr 150px; } .web .ldeck { font-size: 24px; } .web .sigimg { height: 64px; } .web .portrait-sm { width: 150px; height: 176px; }
 .web .lsrc { font-size: 13px !important; }
 .web .pull { font-size: 24px; }
 @media (max-width: 800px) {

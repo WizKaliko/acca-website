@@ -101,6 +101,23 @@ svg.map{width:100%;height:auto;display:block}
 .pill[data-c="stop"]{background:repeating-linear-gradient(135deg,var(--stop) 0 6px,color-mix(in srgb,var(--stop) 80%,var(--stop-2)) 6px 9px);color:var(--stop-ink)}
 .pill[data-c="warn"]{background:var(--warn);color:var(--warn-ink)}
 .pill[data-c="nd"]{background:var(--nodata);color:var(--ink-2);border:1px dashed var(--line-2)}
+.ptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 22px}
+.ptile{padding:12px 14px;border-radius:6px;min-height:104px;background:var(--t0);color:var(--t-ink0)}
+.ptile[data-c="t3"]{background:var(--t3);color:var(--t-ink3)} .ptile[data-c="t2"]{background:var(--t2);color:var(--t-ink2)}
+.ptile[data-c="t1"]{background:var(--t1);color:var(--t-ink1)} .ptile[data-c="t0"]{background:var(--t0);color:var(--t-ink0);border:1px solid var(--line-2)}
+.ptile[data-c="nd"]{background:var(--nodata);color:var(--ink-2);border:1px dashed var(--line-2)}
+.pt-q{font:700 12px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.pt-t{font:700 21px/1.1 var(--f-display);margin-top:4px} .pt-s{font:500 26px/1.1 var(--f-mono);margin-top:4px} .pt-s span{font-size:12px;opacity:.8}
+.pt-c{font-size:13px;font-weight:600;margin-top:4px}
+.pcols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.pq{border-top:3px solid var(--ink);padding-top:10px;margin-bottom:28px}
+.pq h3{font-size:20px} .pq h3 span{color:var(--red,#C8102E);text-transform:uppercase;letter-spacing:.05em;margin-right:4px}
+.psay{font-style:italic;color:var(--ink-2);margin:6px 0 10px;font-size:15.5px}
+.pfr{display:grid;grid-template-columns:44% 56%;border-top:1px solid var(--line);padding:8px 0;font-size:14.5px}
+.pfl{font-weight:600;padding-right:8px} .pfn{grid-column:1/-1;color:var(--muted);font-size:13.5px;margin-top:3px}
+.psec{font:600 11px var(--f-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+@media (max-width:760px){.ptiles{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr;gap:0}}
 .pill.legal{background:var(--bg);color:var(--ink-2);border:1px solid var(--line-2)}
 /* table */
 .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
@@ -265,7 +282,7 @@ const legalOf = s => D.states[s].med === "restricted" ? "Restricted medical" : L
 const concOf = s => (D.states[s].r.market[3] || {});
 const jailStates = () => ST.filter(s => { const v = D.states[s].rows.rights[0][0]; return /jail/.test(v) || v === "Patients only"; });
 const tip = document.getElementById("tip");
-const UI = {tab:"summary", a:"CA", b:"FL", sortK:"n", sortD:1, filter:"", fq:""};
+const UI = {tab:"profile", a:"CA", b:"FL", sortK:"n", sortD:1, filter:"", fq:""};
 
 // ---- tier → color class ----
 function cls(q, label){
@@ -366,13 +383,33 @@ function vState(s){
   const S = D.states[s];
   return `<div class="crumb"><a href="#overview">Overview</a> › ${esc(S.n)}</div>
   <div class="shead"><div><div style="margin-bottom:8px"><span class="pill ${S.ls === "prohibited" ? "" : "legal"}"${S.ls === "prohibited" ? ' data-c="stop"' : ""}>${esc(legalOf(s))}</span></div><h1>${esc(S.n)}</h1></div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/scorecard/${s.toLowerCase()}/">One-page profile</a><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/scorecard/${s.toLowerCase()}/">Shareable page</a><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
   <div class="tabs" role="tablist" aria-label="State file">
-    ${[["summary","Summary"],["details","Details"],["file","Full research file"]].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${UI.tab === k}">${l}</button>`).join("")}</div>
+    ${[["profile","Profile"],["summary","Ratings"],["file","Full research file"]].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${UI.tab === k}">${l}</button>`).join("")}</div>
   <div id="tabbody">${tabBody(s)}</div>`;
+}
+const SKIP_ROWS = new Set(["Stores held by chains in 2+ states", "Largest single owner", "Biggest chains here"]);
+function ptile(q, s){
+  const [sc, lab] = D.states[s].r[q]; const c = lab === "No program" ? "t0" : cls(q, lab); const nd = c === "nd" || c === "stop" || lab === "Low-THC only";
+  const conc = concOf(s).concentration || "";
+  let sub = q === "market" && conc && conc !== "No stores open" ? conc.toLowerCase() : "";
+  if (q === "rights" && lab === "Weak" && sc >= 30) sub = "capped: jail possible";
+  if (lab === "No program" && sc > 0) sub = "points from other measures";
+  return `<div class="ptile" data-c="${nd ? "nd" : c}"><div class="pt-q">${QK[q]}</div><div class="pt-t">${esc(lab)}</div>${nd || sc == null ? "" : `<div class="pt-s">${sc}<span>/100</span></div>`}${sub ? `<div class="pt-c">${esc(sub)}</div>` : ""}</div>`;
+}
+function profile(s){
+  const S = D.states[s];
+  const block = q => `<div class="pq"><h3><span>${QK[q]}</span> ${esc(QQ[q])}</h3><p class="psay">${esc(S.say[q])}</p>` +
+    D.rows[q].map((lab, i) => { const c = S.rows[q][i] || []; const v = String(c[0] ?? "").trim();
+      if (SKIP_ROWS.has(lab) || !v || /^(not applicable|n\/a)$/i.test(v)) return "";
+      return `<div class="pfr"><div class="pfl">${esc(lab)}</div><div class="pfv">${esc(v)}${c[2] === "secondary" ? ` <span class="psec">Secondary source</span>` : ""}</div>${c[1] ? `<div class="pfn">${esc(c[1])}</div>` : ""}</div>`; }).join("") + `</div>`;
+  return `<div class="ptiles">${QS.map(q => ptile(q, s)).join("")}</div>
+    <div class="pcols"><div>${block("access")}${block("rights")}</div><div>${block("equity")}${block("market")}</div></div>
+    <p class="ink2" style="font-size:14px;margin-top:6px">See <button class="linkbtn" data-tab="summary">Ratings</button> for how each score adds up, or the <button class="linkbtn" data-tab="file">full research file</button> for a source on every fact.</p>`;
 }
 function tabBody(s){
   const S = D.states[s];
+  if (UI.tab === "profile") return profile(s);
   if (UI.tab === "summary") return `<div class="two"><div class="card" style="padding:4px 18px"><div class="answers">${QS.map(q => { const r = S.r[q]; const R = D.rubric[q];
       const why = r[2] && r[0] != null ? `<details class="why"><summary>Why ${esc(r[1])}? Score ${r[0]} of 100</summary><table><tbody>${R.rules.map((rule, i) => `<tr><td>${esc(rule[0])}</td><td class="p">${r[2][i] == null ? "not scored" : r[2][i] + " / " + rule[1]}</td></tr>`).join("")}</tbody></table></details>`
         : (D.special[r[1]] && !(r[1] === "Prohibited" && q !== "access") ? `<div class="why muted">${esc(D.special[r[1]])}</div>` : "");
@@ -446,14 +483,16 @@ function route(){
 }
 function bindState(s){
   document.getElementById("cmpgo").addEventListener("click", () => { UI.a = s; if (UI.b === s) UI.b = s === "CA" ? "NY" : "CA"; });
-  document.querySelector(".tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (!b) return; UI.tab = b.dataset.tab;
-    document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === UI.tab)); renderTab(s); });
+  const pick = e => { const b = e.target.closest("[data-tab]"); if (!b) return; UI.tab = b.dataset.tab;
+    document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-selected", x.dataset.tab === UI.tab)); renderTab(s); };
+  document.querySelector(".tabs").addEventListener("click", pick);
+  document.getElementById("tabbody").addEventListener("click", pick);
   renderTab(s, true);
 }
 function renderTab(s, first){ const tb = document.getElementById("tabbody"); if (!first) tb.innerHTML = tabBody(s);
   const fq = document.getElementById("fq"); if (fq) fq.addEventListener("input", e => { UI.fq = e.target.value; const pos = e.target.selectionStart; renderTab(s); const n = document.getElementById("fq"); n.focus(); n.setSelectionRange(pos, pos); }); }
 document.getElementById("finder").innerHTML = `<option value="">Find a state…</option>` + ST.map(s => `<option value="${s}">${esc(D.states[s].n)}</option>`).join("");
-document.getElementById("finder").addEventListener("change", e => { if (e.target.value){ UI.tab = "summary"; location.hash = e.target.value; } });
+document.getElementById("finder").addEventListener("change", e => { if (e.target.value){ UI.tab = "profile"; location.hash = e.target.value; } });
 addEventListener("hashchange", route); route();
 </script>
 
