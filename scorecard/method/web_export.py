@@ -4,6 +4,8 @@ import shutil
 SITE = Path('/home/claude/acca-website/scorecard')
 ORDER = sorted(FS, key=lambda k: FS[k]['n'])
 PDF_NAME = 'state-of-the-american-cannabis-consumer-2026.pdf'
+# Flip to True when the final PDF is approved: the form then unlocks the download instead of promising an email.
+PDF_LIVE = False
 
 WEB_CSS = (HERE / 'style.css').read_text().replace('@page { size: 8.5in 11in; margin: 0; }', '') + '''
 /* ---------- screen overrides: the print pages become web sections ---------- */
@@ -160,41 +162,51 @@ hero = f'''<div class="hero"><div class="hero-in">
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
 <div class="meta"><span>Law and official records as of November 28, 2026</span><span>51 jurisdictions · 1,428 scored facts</span></div>
-<div class="btns"><a class="btn" href="#get-report">Get the report (PDF)</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
+<div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
 <div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
+if PDF_LIVE:
+    GATE_LEDE = 'All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
+    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup."'
+    GATE_BTN = 'Get the report'
+    GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
+else:
+    GATE_LEDE = 'The full report, with a one-page profile for every state, is coming soon. Sign up and we’ll email it to you the day it’s out.'
+    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out. Check your inbox for an email to confirm your signup."'
+    GATE_BTN = 'Email me the report'
+    GATE_DL = ''
 GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
-<div><div class="eyebrow">Free download</div><h2 id="gate-h">Get the full report</h2>
-<p>All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.</p>
+<div><div class="eyebrow">Free download</div><h2 id="gate-h">{'Get the full report' if PDF_LIVE else 'Be the first to get the full report'}</h2>
+<p>{GATE_LEDE}</p>
 <p class="fine">You'll also join the American Cannabis Consumer Alliance's free list. We'll email you when a bill moves. Unsubscribe anytime.</p></div>
-<div><form data-signup data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download"
- data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup." novalidate>
+<div><form data-signup {GATE_ATTR} novalidate>
 <div class="form-grid">
 <label for="g-first">First name<input id="g-first" name="first" autocomplete="given-name"></label>
 <label for="g-last">Last name<input id="g-last" name="last" autocomplete="family-name"></label>
 <label for="g-email">Email<input id="g-email" name="email" type="email" autocomplete="email" required></label>
 <label for="g-zip">ZIP code<input id="g-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10" required></label>
 </div>
-<p style="margin-top:16px"><button class="btn" type="submit">Get the report</button></p>
+<p style="margin-top:16px"><button class="btn" type="submit">{GATE_BTN}</button></p>
 <p class="form-msg" role="status" aria-live="polite"></p>
 </form><div style="display:none"><div class="ml-embedded" data-form="FY3GyK"></div></div>
-<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF, 1.4 MB)</a></div>
+{GATE_DL}
 </div></div></section>'''
 body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
 body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one page each</h2>
 <p class="lede">Each profile shows the four ratings and the facts behind them. Every fact links to its source in the full research file.</p>
-<div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report (PDF)</a></p>''')
+<div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report</a></p>''')
 (SITE / 'report').mkdir(exist_ok=True)
 (SITE / 'report' / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
     'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
-shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME) if (HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf').exists() else None
+if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME)
+elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
 
 # ---------- state pages ----------
 for i, s in STATE_OF_PAGE.items():
     b = pages[i][0]
     k = ORDER.index(s); prv = ORDER[k - 1] if k else None; nxt = ORDER[k + 1] if k + 1 < len(ORDER) else None
     more = (f'<div class="purl"><a href="/scorecard/#{s}">Full research file, with a source for every fact →</a>'
-            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a><a href="/scorecard/report/#get-report">Download the full report (PDF) →</a></div>')
+            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a><a href="/scorecard/report/#get-report">Get the full report →</a></div>')
     b = re.sub(r'<div class="purl">.*?</div>', more, b, flags=re.S)
     crumb = f'<div class="crumb"><a href="/scorecard/">Scorecard</a> › <a href="/scorecard/report/">2026 Report</a> › {E(FS[s]["n"])}</div>'
     pn = '<div class="pnav">' + (f'<a href="/scorecard/{prv.lower()}/">← {E(FS[prv]["n"])}</a>' if prv else '<span></span>') + \
