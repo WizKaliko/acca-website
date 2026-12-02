@@ -5,7 +5,7 @@ SITE = Path('/home/claude/acca-website/scorecard')
 ORDER = sorted(FS, key=lambda k: FS[k]['n'])
 PDF_NAME = 'state-of-the-american-cannabis-consumer-2026.pdf'
 # Flip to True when the final PDF is approved: the form then unlocks the download instead of promising an email.
-PDF_LIVE = False
+PDF_LIVE = True
 
 WEB_CSS = (HERE / 'style.css').read_text().replace('@page { size: 8.5in 11in; margin: 0; }', '') + '''
 /* ---------- screen overrides: the print pages become web sections ---------- */
@@ -126,7 +126,6 @@ def shell(title, body, cur='', desc='', signup=False):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="description" content="{E(desc or 'Draft. Not for publication.')}">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
@@ -147,7 +146,7 @@ def shell(title, body, cur='', desc='', signup=False):
 <select aria-label="Go to a state" onchange="if(this.value)location.href='/scorecard/'+this.value+'/'"><option value="">Go to a state</option>{opts}</select>
 </div></header>
 {body}
-<footer class="wfoot">Draft ratings for ACCA review. Not for publication until legal review is complete. Law and official records as of November 28, 2026. <a href="/">American Cannabis Consumer Alliance</a></footer>
+<footer class="wfoot">Ratings reflect state law and official records as of November 28, 2026. Corrections, with a source: {CORR_HTML}. <a href="/">American Cannabis Consumer Alliance</a></footer>
 {'<script src="/assets/site.js"></script>' if signup else ''}
 </body>
 </html>
@@ -177,7 +176,7 @@ hero = f'''<div class="hero"><div class="hero-in"><div class="hero-copy">
 </div><div class="cover-mapwrap">{CMAP_WEB}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
 if PDF_LIVE:
-    GATE_LEDE = 'All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
+    GATE_LEDE = f'All {len(pages)} pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
     GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup."'
     GATE_BTN = 'Get the report'
     GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
@@ -210,7 +209,7 @@ body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one pa
 (SITE / 'report' / 'index.html').write_text('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://americancannabisconsumer.com/scorecard/"><title>The State of the American Cannabis Consumer 2026</title><script>location.replace(\'/scorecard/\' + location.hash);</script><meta http-equiv="refresh" content="0; url=/scorecard/"></head><body><p>The report moved to <a href="/scorecard/">americancannabisconsumer.com/scorecard</a>.</p></body></html>\n')
 (SITE / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
     'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
-if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME)
+if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026.pdf', SITE / 'report' / PDF_NAME)
 elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
 
 # ---------- state pages ----------
@@ -227,6 +226,10 @@ for i, s in STATE_OF_PAGE.items():
     (d / 'index.html').write_text(shell(f'{FS[s]["n"]} · American Cannabis Consumer Scorecard', crumb + sec(b, 'profile') + pn, '',
         f'How {FS[s]["n"]} treats adults who use cannabis: access, protections, equity and market ratings, with the facts behind them.'))
 (SITE / 'report.css').write_text(WEB_CSS)
+# explore tool: corrections address, when set
+if CORR:
+    xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
+    xh = xh.replace('mailto:[corrections email]', f'mailto:{CORR}').replace('[corrections email]', CORR); xp.write_text(xh)
 print('web: report +', len(STATE_OF_PAGE), 'state pages')
 
 # ---------- homepage: protections map and key findings, filled between markers in /index.html ----------

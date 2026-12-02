@@ -7,7 +7,7 @@ window.accaEvent = function (name, title) {
 
 /* Flip to true when the Scorecard is approved for public launch.
    It reveals every element marked data-scorecard (nav link, homepage teaser). */
-var SCORECARD_LIVE = false;
+var SCORECARD_LIVE = true;
 if (SCORECARD_LIVE) document.documentElement.classList.add('scorecard-live');
 
 /* Flip to true when Who Controls the Market (/market/) is approved for public launch.
