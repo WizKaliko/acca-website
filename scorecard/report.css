@@ -184,6 +184,9 @@ h2.pname { font-size: 25pt; white-space: nowrap; }
 .letter-cols p { font-size: 10pt; line-height: 1.45; margin-bottom: 6px; break-inside: auto; }
 .letter-cols .sign { break-inside: avoid; margin-top: 10px; }
 .lsrc { margin-top: 8px; font-size: 7.2pt; line-height: 1.3; }
+/* links: visible but quiet in print */
+a { color: inherit; text-decoration: underline; text-decoration-color: rgba(200,16,46,.55); text-underline-offset: 1.5px; text-decoration-thickness: .6pt; }
+.back a, .cover a { text-decoration-color: rgba(248,246,241,.5); }
 
 /* ---------- screen overrides: the print pages become web sections ---------- */
 html, body { background: #fff; }
