@@ -161,7 +161,6 @@ hero = f'''<div class="hero"><div class="hero-in">
 <div class="kicker">2026 Scorecard Report</div>
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
-<div class="meta"><span>Law and official records as of November 28, 2026</span><span>51 jurisdictions · 1,428 scored facts</span></div>
 <div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
 <div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
