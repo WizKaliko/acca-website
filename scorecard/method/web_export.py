@@ -48,6 +48,19 @@ body.web { font-size: 16px; }
 .web .cover-leg { font-size: 13px; flex-wrap: wrap; gap: 10px 18px; } .web .cover-leg b { font-size: 16px; }
 .web .qbox dl { grid-template-columns: 130px 1fr; font-size: 15px; } .web .qbox dt { font-size: 16px; } .web .qbox p { font-size: 15px !important; }
 .web .howto dl { grid-template-columns: 130px 1fr; }
+/* email-gated download */
+.gate { background: var(--paper); border-bottom: 1px solid var(--line); }
+.gate-in { max-width: 1080px; margin: 0 auto; padding: 44px 28px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.gate h2 { font-size: 36px; margin: 6px 0 12px; } .gate p { font-size: 17px; line-height: 1.5; }
+.gate .fine { font-size: 14px; color: var(--mid); margin-top: 10px; }
+.gate .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.gate .form-grid label { display: grid; gap: 4px; font: 600 16px 'Barlow Condensed', sans-serif; }
+.gate .form-grid input { font: 17px 'Barlow', sans-serif; padding: 11px; border: 2px solid var(--black); background: #fff; border-radius: 0; min-width: 0; }
+.gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
+.gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
+.dl-ready { margin-top: 14px; }
+#get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
+@media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
 /* profile at reading size, full notes */
 .web h2.pname { font-size: 46px; white-space: normal; }
 .web .pmeta { font-size: 14px; flex-wrap: wrap; white-space: normal; }
@@ -94,7 +107,7 @@ body.web { font-size: 16px; }
 }
 '''
 
-def shell(title, body, cur='', desc=''):
+def shell(title, body, cur='', desc='', signup=False):
     opts = ''.join(f'<option value="{s.lower()}">{E(FS[s]["n"])}</option>' for s in ORDER)
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{l}</a>' for k, h, l in
                   [('sc', '/scorecard/', 'Scorecard'), ('report', '/scorecard/report/', '2026 Report'), ('method', '/scorecard/#method', 'How we rate')])
@@ -114,6 +127,7 @@ def shell(title, body, cur='', desc=''):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/scorecard/report.css">
+{ML_HEAD if signup else ''}
 </head>
 <body class="web">
 <header class="wbar"><div class="wbar-in">
@@ -123,9 +137,17 @@ def shell(title, body, cur='', desc=''):
 </div></header>
 {body}
 <footer class="wfoot">Draft ratings for ACCA review. Not for publication until legal review is complete. Law and official records as of November 28, 2026. <a href="/">American Cannabis Consumer Alliance</a></footer>
+{'<script src="/assets/site.js"></script>' if signup else ''}
 </body>
 </html>
 '''
+
+ML_HEAD = """<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2176802');
+</script>"""
 
 def sec(b, cls=''):
     return f'<section class="page {cls}"><div class="content">{b}</div></section>'
@@ -138,16 +160,33 @@ hero = f'''<div class="hero"><div class="hero-in">
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
 <div class="meta"><span>Law and official records as of November 28, 2026</span><span>51 jurisdictions · 1,428 scored facts</span></div>
-<div class="btns"><a class="btn" href="/scorecard/report/{PDF_NAME}">Download the report (PDF)</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
+<div class="btns"><a class="btn" href="#get-report">Get the report (PDF)</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
 <div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
-body = hero + ''.join(sec(b, c) for b, c, f in pages[1:appx])
+GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
+<div><div class="eyebrow">Free download</div><h2 id="gate-h">Get the full report</h2>
+<p>All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.</p>
+<p class="fine">You'll also join the American Cannabis Consumer Alliance's free list. We'll email you when a bill moves. Unsubscribe anytime.</p></div>
+<div><form data-signup data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download"
+ data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup." novalidate>
+<div class="form-grid">
+<label for="g-first">First name<input id="g-first" name="first" autocomplete="given-name"></label>
+<label for="g-last">Last name<input id="g-last" name="last" autocomplete="family-name"></label>
+<label for="g-email">Email<input id="g-email" name="email" type="email" autocomplete="email" required></label>
+<label for="g-zip">ZIP code<input id="g-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10" required></label>
+</div>
+<p style="margin-top:16px"><button class="btn" type="submit">Get the report</button></p>
+<p class="form-msg" role="status" aria-live="polite"></p>
+</form><div style="display:none"><div class="ml-embedded" data-form="FY3GyK"></div></div>
+<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF, 1.4 MB)</a></div>
+</div></div></section>'''
+body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
 body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one page each</h2>
 <p class="lede">Each profile shows the four ratings and the facts behind them. Every fact links to its source in the full research file.</p>
-<div class="statelinks">{links}</div>''')
+<div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report (PDF)</a></p>''')
 (SITE / 'report').mkdir(exist_ok=True)
 (SITE / 'report' / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
-    'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.'))
+    'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
 shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME) if (HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf').exists() else None
 
 # ---------- state pages ----------
@@ -155,7 +194,7 @@ for i, s in STATE_OF_PAGE.items():
     b = pages[i][0]
     k = ORDER.index(s); prv = ORDER[k - 1] if k else None; nxt = ORDER[k + 1] if k + 1 < len(ORDER) else None
     more = (f'<div class="purl"><a href="/scorecard/#{s}">Full research file, with a source for every fact →</a>'
-            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a></div>')
+            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a><a href="/scorecard/report/#get-report">Download the full report (PDF) →</a></div>')
     b = re.sub(r'<div class="purl">.*?</div>', more, b, flags=re.S)
     crumb = f'<div class="crumb"><a href="/scorecard/">Scorecard</a> › <a href="/scorecard/report/">2026 Report</a> › {E(FS[s]["n"])}</div>'
     pn = '<div class="pnav">' + (f'<a href="/scorecard/{prv.lower()}/">← {E(FS[prv]["n"])}</a>' if prv else '<span></span>') + \

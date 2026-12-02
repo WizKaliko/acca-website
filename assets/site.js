@@ -66,6 +66,16 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
   }
   // The embed sits in a hidden wrapper, so check the success panel's own display value.
   function visible(el) { return el && getComputedStyle(el).display !== 'none'; }
+  // A signup form with data-unlock="#id" reveals that element after a successful signup
+  // (e.g. the report download), and remembers it on this browser for return visits.
+  function unlock(form, save) {
+    var sel = form.getAttribute('data-unlock'); if (!sel) return;
+    document.querySelectorAll(sel).forEach(function (el) { el.hidden = false; });
+    if (save) { try { localStorage.setItem('acca-unlock:' + sel, '1'); } catch (e) { /* storage off */ } }
+  }
+  document.querySelectorAll('form[data-signup][data-unlock]').forEach(function (form) {
+    try { if (localStorage.getItem('acca-unlock:' + form.getAttribute('data-unlock'))) unlock(form, false); } catch (e) { /* storage off */ }
+  });
   document.querySelectorAll('form[data-signup]').forEach(function (form) {
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
@@ -95,8 +105,9 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
         var err = m.ml.querySelector('.ml-error');
         if (visible(m.ok)) {
           clearInterval(timer); btn.disabled = false; form.reset();
-          msg.textContent = "You're signed up. Check your inbox for a confirmation email and click the link to finish.";
-          window.accaEvent('signup', 'Free signup');
+          msg.textContent = form.getAttribute('data-ok') || "You're signed up. Check your inbox for a confirmation email and click the link to finish.";
+          window.accaEvent(form.getAttribute('data-event') || 'signup', form.getAttribute('data-event-title') || 'Free signup');
+          unlock(form, true);
         } else if (err && tries > 2) {
           clearInterval(timer); btn.disabled = false;
           msg.textContent = 'MailerLite rejected that signup. Check your email and ZIP code and try again.';
