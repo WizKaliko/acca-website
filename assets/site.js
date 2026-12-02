@@ -121,7 +121,7 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
 
   // ---- Scorecard state picker (teaser) ----
   var pick = document.getElementById('state-pick');
-  if (pick) pick.addEventListener('change', function () { if (pick.value) location.href = '/scorecard/#' + pick.value; });
+  if (pick) pick.addEventListener('change', function () { if (pick.value) location.href = '/scorecard/' + pick.value.toLowerCase() + '/'; });
 })();
 
 /* ---- rotating home hero: auto-advances every 8s; pauses on hover or focus; Pause button stops it;

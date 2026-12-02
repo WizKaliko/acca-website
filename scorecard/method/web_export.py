@@ -112,7 +112,7 @@ body.web { font-size: 16px; }
 def shell(title, body, cur='', desc='', signup=False):
     opts = ''.join(f'<option value="{s.lower()}">{E(FS[s]["n"])}</option>' for s in ORDER)
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{l}</a>' for k, h, l in
-                  [('sc', '/scorecard/', 'Scorecard'), ('report', '/scorecard/report/', '2026 Report'), ('method', '/scorecard/#method', 'How we rate')])
+                  [('report', '/scorecard/', 'The report'), ('explore', '/scorecard/explore/', 'Explore the data'), ('method', '/scorecard/explore/#method', 'How we rate')])
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -130,6 +130,7 @@ def shell(title, body, cur='', desc='', signup=False):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/scorecard/report.css">
 {ML_HEAD if signup else ''}
+{REDIRECT_OLD if cur == 'report' else ''}
 </head>
 <body class="web">
 <header class="wbar"><div class="wbar-in">
@@ -151,6 +152,8 @@ n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document
 ml('account', '2176802');
 </script>"""
 
+REDIRECT_OLD = """<script>(function(){var h=location.hash;if(/^#(overview|access|rights|equity|market|compare|method|[A-Z]{2})$/.test(h))location.replace('/scorecard/explore/'+h);})();</script>"""
+
 def sec(b, cls=''):
     return f'<section class="page {cls}"><div class="content">{b}</div></section>'
 
@@ -161,7 +164,7 @@ hero = f'''<div class="hero"><div class="hero-in">
 <div class="kicker">2026 Scorecard Report</div>
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
-<div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
+<div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/explore/">Explore the data</a></div>
 <div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
 if PDF_LIVE:
@@ -195,7 +198,8 @@ body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one pa
 <p class="lede">Each profile shows the four ratings and the facts behind them. Every fact links to its source in the full research file.</p>
 <div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report</a></p>''')
 (SITE / 'report').mkdir(exist_ok=True)
-(SITE / 'report' / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
+(SITE / 'report' / 'index.html').write_text('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://americancannabisconsumer.com/scorecard/"><title>The State of the American Cannabis Consumer 2026</title><script>location.replace(\'/scorecard/\' + location.hash);</script><meta http-equiv="refresh" content="0; url=/scorecard/"></head><body><p>The report moved to <a href="/scorecard/">americancannabisconsumer.com/scorecard</a>.</p></body></html>\n')
+(SITE / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
     'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
 if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME)
 elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
@@ -204,10 +208,10 @@ elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink(
 for i, s in STATE_OF_PAGE.items():
     b = pages[i][0]
     k = ORDER.index(s); prv = ORDER[k - 1] if k else None; nxt = ORDER[k + 1] if k + 1 < len(ORDER) else None
-    more = (f'<div class="purl"><a href="/scorecard/#{s}">Full research file, with a source for every fact →</a>'
-            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a><a href="/scorecard/report/#get-report">Get the full report →</a></div>')
+    more = (f'<div class="purl"><a href="/scorecard/explore/#{s}">Full research file, with a source for every fact →</a>'
+            f'<a href="/scorecard/explore/#compare">Compare with another state →</a><a href="/scorecard/">Read the 2026 report →</a><a href="/scorecard/#get-report">Get the full report →</a></div>')
     b = re.sub(r'<div class="purl">.*?</div>', more, b, flags=re.S)
-    crumb = f'<div class="crumb"><a href="/scorecard/">Scorecard</a> › <a href="/scorecard/report/">2026 Report</a> › {E(FS[s]["n"])}</div>'
+    crumb = f'<div class="crumb"><a href="/scorecard/">Scorecard</a> › {E(FS[s]["n"])}</div>'
     pn = '<div class="pnav">' + (f'<a href="/scorecard/{prv.lower()}/">← {E(FS[prv]["n"])}</a>' if prv else '<span></span>') + \
          (f'<a href="/scorecard/{nxt.lower()}/">{E(FS[nxt]["n"])} →</a>' if nxt else '<span></span>') + '</div>'
     d = SITE / s.lower(); d.mkdir(exist_ok=True)
