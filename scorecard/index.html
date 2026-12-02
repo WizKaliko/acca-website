@@ -261,6 +261,9 @@ const QK = {access:"Access", rights:"Protections", equity:"Equity", market:"Mark
 const QQ = {access:"Can I buy and use cannabis here?", rights:"Am I protected?", equity:"Is the opportunity shared fairly?", market:"Who controls the market?"};
 const ST = Object.keys(D.states).sort((a,b) => D.states[a].n.localeCompare(D.states[b].n));
 const LEGAL = {adult_use:"Legal for adults", medical_only:"Medical only", low_thc_only:"Low-THC only", prohibited:"Prohibited"};
+const legalOf = s => D.states[s].med === "restricted" ? "Restricted medical" : LEGAL[D.states[s].ls];
+const concOf = s => (D.states[s].r.market[3] || {});
+const jailStates = () => ST.filter(s => { const v = D.states[s].rows.rights[0][0]; return /jail/.test(v) || v === "Patients only"; });
 const tip = document.getElementById("tip");
 const UI = {tab:"summary", a:"CA", b:"FL", sortK:"n", sortD:1, filter:"", fq:""};
 
@@ -275,7 +278,7 @@ function cls(q, label){
   return t.length === 3 ? ["t3","t2","t1"][i] : ["t3","t2","t1","t0"][i];
 }
 function fillOf(c, uid){ return c === "warn" ? "var(--warn)" : c === "stop" ? `url(#stop-${uid})` : c === "nd" ? `url(#nd-${uid})` : `var(--${c})`; }
-function pill(q, s){ const l = D.states[s].r[q][1]; return `<span class="pill" data-c="${cls(q, l)}">${esc(l)}</span>`; }
+function pill(q, s){ const l = D.states[s].r[q][1]; const cc = q === "market" && /Concentrated|Highly/.test(concOf(s).concentration || "") ? ` <span class="pill" data-c="warn">${esc(concOf(s).concentration)}</span>` : ""; return `<span class="pill" data-c="${cls(q, l)}">${esc(l)}</span>${cc}`; }
 function order(q){ const rated = D.rubric[q].tiers.map(x => x[1]); const sp = q === "access" ? ["Low-THC only","Prohibited"] : ["No licensed market","Prohibited"]; return rated.concat(sp); }
 function counts(q){ const c = {}; ST.forEach(s => { const l = D.states[s].r[q][1]; c[l] = (c[l] || 0) + 1; }); return c; }
 function swatch(c){ return c === "warn" ? "background:var(--warn)" : c === "stop" ? `background:repeating-linear-gradient(135deg,var(--stop) 0 3px,var(--stop-2) 3px 5px)` : c === "nd" ? `background:repeating-linear-gradient(45deg,var(--nodata) 0 3px,var(--hatch) 3px 5px)` : `background:var(--${c})`; }
@@ -310,17 +313,18 @@ function wireMaps(root){
 
 // ---- takeaways ----
 function takeaway(q){ const c = counts(q);
-  return {access:`${c.Strong} states give adults strong access. ${c.Prohibited} ban cannabis completely, and ${c["Low-THC only"]} allow only low-THC products.`,
-    rights:`Only ${c.Strong} states rate Strong. In ${c.Weak}, possessing cannabis can still mean jail.`,
-    equity:`${c.Strong} states rate Strong, but ${c["No program"]} licensed markets have no equity program at all.`,
-    market:`${c.Concentrated} markets are concentrated in a few chains' hands, and ${c["Closed to newcomers"]} more are closed to new businesses.`}[q]; }
+  const conc = ST.filter(s => /Concentrated|Highly/.test(concOf(s).concentration || "")); const concCap = conc.filter(s => concOf(s).capped);
+  return {access:`${c.Strong || 0} states give adults strong access. ${c.Prohibited || 0} ban cannabis completely, and ${c["Low-THC only"] || 0} allow only low-THC products.`,
+    rights:`Only ${c.Strong || 0} states rate Strong. In ${jailStates().length}, an adult without a medical card can still be jailed for a small amount.`,
+    equity:`${c.Strong || 0} states rate Strong, but ${c["No program"] || 0} licensed markets have no equity program at all.`,
+    market:`In ${conc.length} markets a few companies own or run most stores, and ${concCap.length} of them also cap licenses.`}[q]; }
 
 // ---- views ----
 function vOverview(){
   const ls = k => ST.filter(s => D.states[s].ls === k).length;
-  return `<div class="lede"><div><span class="draft">Draft ratings for review · data as of Oct 3, 2026</span></div>
+  return `<div class="lede"><div><span class="draft">${esc(D.edition || "Draft")} · law and data as of ${esc(D.asOf)}</span></div>
     <h1>Where cannabis stands in all 50 states</h1>
-    <p>The American Cannabis Consumer Scorecard rates every state on four questions every consumer should be able to answer. Start with the national picture, then open any state for the details and sources.</p></div>
+    <p>The American Cannabis Consumer Scorecard rates every state on four questions every consumer should be able to answer. Start with the national picture, then open any state for the details and sources. <a href="/scorecard/report/">Read the 2026 report: The State of the American Cannabis Consumer →</a></p></div>
   <div class="stats">
     <div class="stat"><b>${ls("adult_use")}</b><span><i style="background:var(--t3)"></i>Legal for adults (incl. DC)</span></div>
     <div class="stat"><b>${ls("medical_only")}</b><span><i style="background:var(--t2)"></i>Medical only</span></div>
@@ -339,7 +343,7 @@ function drawAll(){
   const k = UI.sortK; rows.sort((a, b) => UI.sortD * (k === "n" ? D.states[a].n.localeCompare(D.states[b].n) : k === "ls" ? ["adult_use","medical_only","low_thc_only","prohibited"].indexOf(D.states[a].ls) - ["adult_use","medical_only","low_thc_only","prohibited"].indexOf(D.states[b].ls) : rank(k, a) - rank(k, b)));
   const th = (key, lab) => `<th aria-sort="${UI.sortK === key ? (UI.sortD > 0 ? "ascending" : "descending") : "none"}"><button data-sort="${key}">${lab}${UI.sortK === key ? (UI.sortD > 0 ? " ↑" : " ↓") : ""}</button></th>`;
   document.getElementById("all").innerHTML = `<thead><tr>${th("n","State")}${th("ls","Legal status")}${QS.map(q => th(q, QK[q])).join("")}</tr></thead><tbody>${rows.map(s =>
-    `<tr class="row" data-st="${s}" tabindex="0"><td><a href="#${s}"><b>${esc(D.states[s].n)}</b></a><span class="pill legal only-phone">${esc(LEGAL[D.states[s].ls])}</span></td><td><span class="pill legal">${esc(LEGAL[D.states[s].ls])}</span></td>${QS.map(q => `<td data-l="${QK[q]}">${pill(q, s)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    `<tr class="row" data-st="${s}" tabindex="0"><td><a href="#${s}"><b>${esc(D.states[s].n)}</b></a><span class="pill legal only-phone">${esc(legalOf(s))}</span></td><td><span class="pill legal">${esc(legalOf(s))}</span></td>${QS.map(q => `<td data-l="${QK[q]}">${pill(q, s)}</td>`).join("")}</tr>`).join("")}</tbody>`;
 }
 function vQuestion(q){
   const c = counts(q); const R = D.rubric[q];
@@ -361,8 +365,8 @@ function factsTable(q){
 function vState(s){
   const S = D.states[s];
   return `<div class="crumb"><a href="#overview">Overview</a> › ${esc(S.n)}</div>
-  <div class="shead"><div><div style="margin-bottom:8px"><span class="pill ${S.ls === "prohibited" ? "" : "legal"}"${S.ls === "prohibited" ? ' data-c="stop"' : ""}>${esc(LEGAL[S.ls])}</span></div><h1>${esc(S.n)}</h1></div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
+  <div class="shead"><div><div style="margin-bottom:8px"><span class="pill ${S.ls === "prohibited" ? "" : "legal"}"${S.ls === "prohibited" ? ' data-c="stop"' : ""}>${esc(legalOf(s))}</span></div><h1>${esc(S.n)}</h1></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/scorecard/${s.toLowerCase()}/">One-page profile</a><a class="btn" href="#compare" id="cmpgo">Compare with another state</a></div></div>
   <div class="tabs" role="tablist" aria-label="State file">
     ${[["summary","Summary"],["details","Details"],["file","Full research file"]].map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${UI.tab === k}">${l}</button>`).join("")}</div>
   <div id="tabbody">${tabBody(s)}</div>`;
@@ -373,11 +377,11 @@ function tabBody(s){
       const why = r[2] && r[0] != null ? `<details class="why"><summary>Why ${esc(r[1])}? Score ${r[0]} of 100</summary><table><tbody>${R.rules.map((rule, i) => `<tr><td>${esc(rule[0])}</td><td class="p">${r[2][i] == null ? "not scored" : r[2][i] + " / " + rule[1]}</td></tr>`).join("")}</tbody></table></details>`
         : (D.special[r[1]] && !(r[1] === "Prohibited" && q !== "access") ? `<div class="why muted">${esc(D.special[r[1]])}</div>` : "");
       return `<div class="ans" data-q="${q}">${pill(q, s)}<div><h3>${esc(QQ[q])}</h3><p>${esc(S.say[q])}</p>${why}<div style="margin-top:6px;font-size:14px"><a href="#${q}">See how other states compare →</a></div></div></div>`; }).join("")}</div></div>
-    <aside class="card aside">${S.mso.length ? `<div><h3>Multistate chains here</h3><ul>${S.mso.map(e => `<li>${esc(e[0])}: ${e[1]} store${e[1] === 1 ? "" : "s"}</li>`).join("")}</ul></div>` : ""}
+    <aside class="card aside">${S.mso.length ? `<div><h3>Multistate chains here</h3><ul>${S.mso.map(e => `<li>${esc(e[0])}: ${e[1]} store${e[1] === 1 ? "" : "s"}${e[3] ? ` <span class="muted" style="font-size:13px">(company filing, ${esc(new Date(e[3] + "T12:00:00").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"}))})</span>` : ""}</li>`).join("")}</ul><p class="ink2" style="margin:6px 0 0;font-size:13.5px">Store counts from each company's own most recent filing. Current counts from state records are on the <a href="/scorecard/${s.toLowerCase()}/">one-page profile</a>.</p></div>` : ""}
       ${S.cities.length ? `<div><h3>Local equity programs</h3><ul>${S.cities.map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.j)}</a>` : esc(c.j)} · ${esc(c.st)}</li>`).join("")}</ul></div>` : ""}
       <div><h3>In this file</h3><p class="ink2" style="margin:4px 0 0">Details lists the same ${D.rows.access.length + D.rows.rights.length + D.rows.equity.length + D.rows.market.length} measures used for every state. The full research file has all ${Object.keys(S.f).length} coded items with their sources.</p></div></aside></div>`;
   if (UI.tab === "details") return `<div class="tbl"><table class="stack"><tbody>${QS.map(q => `<tr class="grp"><th colspan="2">${esc(QQ[q])} &nbsp;${pill(q, s)}</th></tr>` +
-      D.rows[q].map((lab, i) => { const c = S.rows[q][i]; return `<tr><td class="lab">${esc(lab)}</td><td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}</td></tr>`; }).join("")).join("")}</tbody></table></div>`;
+      D.rows[q].map((lab, i) => { const c = S.rows[q][i]; return `<tr><td class="lab">${esc(lab)}</td><td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}${c[2] === "secondary" ? `<span class="nt" style="font-style:italic">Secondary source</span>` : ""}</td></tr>`; }).join("")).join("")}</tbody></table></div>`;
   // full research file
   const groups = {}; D.order.forEach(fid => { if (S.f[fid]) (groups[D.fields[fid].g] ||= []).push(fid); });
   const fq = UI.fq.toLowerCase();
@@ -401,14 +405,16 @@ function vCompare(){
 function drawCompare(){ const A = D.states[UI.a], B = D.states[UI.b];
   let h = `<thead><tr><th></th><th><a href="#${UI.a}">${esc(A.n)}</a></th><th><a href="#${UI.b}">${esc(B.n)}</a></th></tr></thead><tbody>`;
   QS.forEach(q => { h += `<tr class="grp"><th colspan="3">${esc(QQ[q])}</th></tr><tr><td class="lab"><b>Rating</b></td><td>${pill(q, UI.a)}</td><td>${pill(q, UI.b)}</td></tr>`;
-    D.rows[q].forEach((lab, i) => { h += `<tr><td class="lab">${esc(lab)}</td>${[A, B].map(X => { const c = X.rows[q][i]; return `<td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}</td>`; }).join("")}</tr>`; }); });
+    D.rows[q].forEach((lab, i) => { h += `<tr><td class="lab">${esc(lab)}</td>${[A, B].map(X => { const c = X.rows[q][i]; return `<td><span class="v">${esc(c[0])}</span>${c[1] ? `<span class="nt">${esc(c[1])}</span>` : ""}${c[2] === "secondary" ? `<span class="nt" style="font-style:italic">Secondary source</span>` : ""}</td>`; }).join("")}</tr>`; }); });
   document.getElementById("ct").innerHTML = h + "</tbody>"; }
 function vMethod(){
   return `<div class="crumb"><a href="#overview">Overview</a> › How we rate</div><div class="lede"><h1>How we rate</h1>
-    <p>Each rating adds up points from facts that are measured the same way in every state. A fact a state doesn't publish is left out, and the score is figured on what can be measured. These are draft rules for ACCA's review.</p></div>
+    <p>Each rating adds up points from facts that are measured the same way in every state. We rate the adult 21+ without a medical card. A fact that doesn't apply is left out; a state's unpublished equity results score 0; a fact we could not verify is not published, and the rating is marked provisional.</p>
+    <p>Ratings reflect state laws and official records as of ${esc(D.asOf)}. ${esc(D.sourcing || "")} Where a state does not publish a result, we score only what can be documented, and we have asked the states for the missing figures. We will update ratings when they respond and list every change below. Corrections: <a href="mailto:[corrections email]">[corrections email]</a>.</p></div>
+    <div class="card" style="padding:16px 18px;margin-bottom:18px"><h3 style="font-size:17px;margin-bottom:8px">Corrections and updates</h3><p class="ink2" style="font-size:14.5px;margin:0">${(D.corrections || []).length ? D.corrections.map(c => esc(c)).join("<br>") : "None yet."}</p></div>
     <div class="card" style="padding:16px 18px;margin-bottom:18px"><h3 style="font-size:17px;margin-bottom:8px">Labels that aren't scores</h3>
       ${Object.entries(D.special).map(([k, v]) => `<div style="display:flex;gap:10px;align-items:start;margin:6px 0"><span class="pill" data-c="${k === "Prohibited" ? "stop" : k === "Low-THC only" ? "t0" : "nd"}" style="min-width:150px">${esc(k)}</span><span class="ink2" style="font-size:14.5px">${esc(v)}</span></div>`).join("")}
-      <p class="ink2" style="font-size:14px;margin:10px 0 0">Colors: darker green is better for consumers (brighter green in dark mode). Red with stripes always means prohibited. Amber marks markets concentrated in a few chains. Hatching means not scored.</p></div>
+      <p class="ink2" style="font-size:14px;margin:10px 0 0">Colors: darker green is better for consumers (brighter green in dark mode). Red with stripes always means prohibited. Amber marks markets where a few companies own or run most stores. Hatching means not scored.</p></div>
     ${QS.map(q => { const R = D.rubric[q]; const total = R.rules.reduce((a, r) => a + r[1], 0);
       return `<details class="how" open><summary>${esc(R.q)}</summary>
         <p class="ink2" style="margin:0 0 10px;font-size:14.5px">${R.tiers.map((t, i) => R.tier_notes && R.tier_notes[t[1]] ? `<b>${esc(t[1])}</b>: ${esc(R.tier_notes[t[1]])}` : `<b>${esc(t[1])}</b> ${t[0] ? t[0] + "+" : "below " + R.tiers[i - 1][0]}`).join(" · ")} (scores out of 100)</p>${R.note ? `<p class="ink2" style="margin:0 0 10px;font-size:14.5px">${esc(R.note)}</p>` : ""}
@@ -417,7 +423,7 @@ function vMethod(){
 
 // ---- router ----
 function nav(cur){ const items = [["overview","Overview"], ...QS.map(q => [q, QK[q]]), ["compare","Compare"], ["method","How we rate"]];
-  document.getElementById("nav").innerHTML = items.map(([k, l]) => `<a href="#${k}"${k === cur ? ' aria-current="page"' : ""}>${l}</a>`).join(""); }
+  document.getElementById("nav").innerHTML = items.map(([k, l]) => `<a href="#${k}"${k === cur ? ' aria-current="page"' : ""}>${l}</a>`).join("") + `<a href="/scorecard/report/">2026 Report</a>`; }
 function route(){
   const h = (location.hash || "#overview").slice(1); const view = document.getElementById("view"); let cur = h;
   if (D.states[h.toUpperCase()] && h.length === 2){ const s = h.toUpperCase(); cur = ""; view.innerHTML = vState(s); bindState(s); document.getElementById("finder").value = s; }

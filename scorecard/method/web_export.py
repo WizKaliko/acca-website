@@ -1,0 +1,218 @@
+# Web export: runs at the end of build.py (exec), so it reuses the exact page content of the PDF.
+# Writes /scorecard/report/index.html, /scorecard/<code>/index.html and /scorecard/report.css into the website repo.
+import shutil
+SITE = Path('/home/claude/acca-website/scorecard')
+ORDER = sorted(FS, key=lambda k: FS[k]['n'])
+PDF_NAME = 'state-of-the-american-cannabis-consumer-2026.pdf'
+# Flip to True when the final PDF is approved: the form then unlocks the download instead of promising an email.
+PDF_LIVE = False
+
+WEB_CSS = (HERE / 'style.css').read_text().replace('@page { size: 8.5in 11in; margin: 0; }', '') + '''
+/* ---------- screen overrides: the print pages become web sections ---------- */
+html, body { background: #fff; }
+body.web { font-size: 16px; }
+.web .page { width: auto; height: auto; overflow: visible; break-after: auto; page-break-after: auto; max-width: 1080px; margin: 0 auto; padding: 56px 28px; border-bottom: 1px solid var(--line); }
+.web .page.profile { border-bottom: 0; }
+.web .content, .web .profile .content { position: static; inset: auto; }
+.web .foot { display: none; }
+.web .purl { position: static; margin-top: 28px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.web .purl a { color: var(--black); font-weight: 600; }
+.web svg { max-width: 100%; height: auto; }
+.web table.data { width: 100%; }
+.web a { color: inherit; }
+.wbar { background: var(--black); color: var(--paper); position: sticky; top: 0; z-index: 5; }
+.wbar-in { max-width: 1080px; margin: 0 auto; padding: 12px 28px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.wbar .org { font-family: 'Barlow Condensed', sans-serif; font-size: 19px; font-weight: 600; text-decoration: none; color: var(--paper); text-transform: uppercase; letter-spacing: .02em; }
+.wbar .org b { color: var(--red); font-weight: 800; }
+.wbar nav { display: flex; gap: 18px; flex: 1; }
+.wbar nav a { color: #E8E4DC; text-decoration: none; font-weight: 600; font-size: 15px; }
+.wbar nav a[aria-current] { color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
+.wbar select { font: inherit; font-size: 14px; padding: 6px 8px; border-radius: 3px; border: 0; }
+.crumb { max-width: 1080px; margin: 0 auto; padding: 18px 28px 0; font-size: 14px; color: var(--mid); }
+.crumb a { color: var(--ink2); }
+.wfoot { max-width: 1080px; margin: 0 auto; padding: 28px; font-size: 13px; color: var(--mid); }
+.hero { background: var(--black); color: var(--paper); }
+.hero-in { max-width: 1080px; margin: 0 auto; padding: 56px 28px 48px; }
+.hero .kicker { font-size: 15px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; display: inline-block; background: var(--red); padding: 4px 12px; margin-bottom: 16px; }
+.hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(40px, 7vw, 76px); line-height: .92; font-weight: 800; text-transform: uppercase; margin-bottom: 16px; }
+.hero p { font-size: 19px; max-width: 46ch; color: #E8E4DC; }
+.hero .meta { margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #CFC8BC; display: flex; gap: 22px; flex-wrap: wrap; }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.btn { display: inline-block; padding: 11px 18px; font-weight: 700; text-decoration: none; border-radius: 3px; background: var(--red); color: #fff !important; }
+.btn.ghost { background: transparent; border: 1.5px solid var(--paper); }
+.hero .cover-mapwrap { position: static; margin-top: 34px; }
+.statelinks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-top: 18px; }
+.statelinks a { display: block; padding: 10px 12px; background: var(--paper); text-decoration: none; border-left: 4px solid var(--red); }
+.statelinks a b { display: block; font-size: 16px; }
+.statelinks a span { font-size: 13px; color: var(--mid); }
+.pnav { display: flex; justify-content: space-between; gap: 12px; max-width: 1080px; margin: 0 auto; padding: 0 28px 28px; font-size: 15px; }
+.pnav a { color: var(--black); font-weight: 600; }
+.web .cover-leg { font-size: 13px; flex-wrap: wrap; gap: 10px 18px; } .web .cover-leg b { font-size: 16px; }
+.web .qbox dl { grid-template-columns: 130px 1fr; font-size: 15px; } .web .qbox dt { font-size: 16px; } .web .qbox p { font-size: 15px !important; }
+.web .howto dl { grid-template-columns: 130px 1fr; }
+/* email-gated download */
+.gate { background: var(--paper); border-bottom: 1px solid var(--line); }
+.gate-in { max-width: 1080px; margin: 0 auto; padding: 44px 28px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.gate h2 { font-size: 36px; margin: 6px 0 12px; } .gate p { font-size: 17px; line-height: 1.5; }
+.gate .fine { font-size: 14px; color: var(--mid); margin-top: 10px; }
+.gate .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.gate .form-grid label { display: grid; gap: 4px; font: 600 16px 'Barlow Condensed', sans-serif; }
+.gate .form-grid input { font: 17px 'Barlow', sans-serif; padding: 11px; border: 2px solid var(--black); background: #fff; border-radius: 0; min-width: 0; }
+.gate .btn { border: 0; font: 700 16px 'Barlow', sans-serif; cursor: pointer; }
+.gate .form-msg { min-height: 1.5em; font-size: 16px; margin-top: 10px; font-weight: 500; }
+.dl-ready { margin-top: 14px; }
+#get-report { scroll-margin-top: 70px; } @media (max-width: 800px) { #get-report { scroll-margin-top: 150px; } }
+@media (max-width: 800px) { .gate-in { grid-template-columns: 1fr; gap: 20px; padding: 32px 18px; } .gate .form-grid { grid-template-columns: 1fr; } }
+/* profile at reading size, full notes */
+.web h2.pname { font-size: 46px; white-space: normal; }
+.web .pmeta { font-size: 14px; flex-wrap: wrap; white-space: normal; }
+.web .tiles { grid-template-columns: repeat(4, 132px); gap: 8px; }
+.web .tile { min-height: 104px; padding: 10px 11px; }
+.web .tile-q { font-size: 13px; } .web .tile .tile-t { font-size: 19px; } .web .tile.nd .tile-t { font-size: 15px; }
+.web .tile-s { font-size: 24px; } .web .tile-s span { font-size: 11px; } .web .tile-c { font-size: 12px; }
+.web .pgrid { gap: 36px; }
+.web .pblock { margin-bottom: 26px; }
+.web .pb-h { font-size: 20px; padding-top: 8px; }
+.web .say { font-size: 15.5px; line-height: 1.45; margin: 6px 0 10px; }
+.web .fr { grid-template-columns: 44% 56%; padding: 8px 0; }
+.web .fl, .web .fv { font-size: 14.5px; line-height: 1.35; }
+.web .fn { display: block; -webkit-line-clamp: unset; overflow: visible; font-size: 13.5px; line-height: 1.4; margin-top: 3px; }
+.web .sec { font-size: 11px; }
+/* report sections at reading size */
+.web .page:not(.profile) p, .web .page:not(.profile) li { font-size: 17px; line-height: 1.55; }
+.web .page:not(.profile) p.src, .web .page:not(.profile) .chart-sub { font-size: 14px; }
+.web .page:not(.profile) table.data { font-size: 14px; }
+.web .page:not(.profile) h2 { font-size: 40px; }
+.web .kf-l { font-size: 20px; } .web .kf-t { font-size: 15.5px; }
+.web .letter-cols p { font-size: 17px; line-height: 1.55; margin-bottom: 12px; }
+.web .letter-cols { column-gap: 44px; }
+.web .lhead { grid-template-columns: 1fr 150px; } .web .portrait-sm { width: 150px; height: 176px; }
+.web .lsrc { font-size: 13px !important; }
+.web .pull { font-size: 24px; }
+@media (max-width: 800px) {
+  .web h2.pname { font-size: 36px; }
+  .web .letter-cols { column-count: 1; }
+  .web .lhead { grid-template-columns: 1fr 96px; gap: 14px; } .web .portrait-sm { width: 96px; height: 112px; }
+  .web .tbwrap, .web .page svg { max-width: 100%; }
+  .web .page { overflow-x: hidden; }
+  .web .tiles { grid-template-columns: 1fr 1fr; }
+  .web .page:not(.profile) h2 { font-size: 30px; }
+  .web .page { padding: 36px 18px; }
+  .web .letter-grid, .web .two, .web .pgrid, .web .kf-grid, .web .howto { display: block !important; }
+  .web .letter-side { margin-top: 24px; max-width: 320px; }
+  .web .prof-head { display: block !important; }
+  .web .tiles { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+  .web .pblock, .web .kf { margin-bottom: 18px; }
+  .web h2 { font-size: 26px; }
+  .web table.data { display: block; overflow-x: auto; white-space: normal; }
+  .wbar nav { flex-basis: 100%; order: 3; }
+}
+'''
+
+def shell(title, body, cur='', desc='', signup=False):
+    opts = ''.join(f'<option value="{s.lower()}">{E(FS[s]["n"])}</option>' for s in ORDER)
+    nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{l}</a>' for k, h, l in
+                  [('sc', '/scorecard/', 'Scorecard'), ('report', '/scorecard/report/', '2026 Report'), ('method', '/scorecard/#method', 'How we rate')])
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="{E(desc or 'Draft. Not for publication.')}">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#0A0A0A">
+<title>{E(title)}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/scorecard/report.css">
+{ML_HEAD if signup else ''}
+</head>
+<body class="web">
+<header class="wbar"><div class="wbar-in">
+<a class="org" href="/"><b>American</b> Cannabis Consumer Alliance</a>
+<nav aria-label="Scorecard">{nav}</nav>
+<select aria-label="Go to a state" onchange="if(this.value)location.href='/scorecard/'+this.value+'/'"><option value="">Go to a state</option>{opts}</select>
+</div></header>
+{body}
+<footer class="wfoot">Draft ratings for ACCA review. Not for publication until legal review is complete. Law and official records as of November 28, 2026. <a href="/">American Cannabis Consumer Alliance</a></footer>
+{'<script src="/assets/site.js"></script>' if signup else ''}
+</body>
+</html>
+'''
+
+ML_HEAD = """<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2176802');
+</script>"""
+
+def sec(b, cls=''):
+    return f'<section class="page {cls}"><div class="content">{b}</div></section>'
+
+# ---------- report page ----------
+appx = next(i for i, (b, c, f) in enumerate(pages) if 'eyebrow">Appendix' in b)
+links = ''.join(f'<a href="/scorecard/{s.lower()}/"><b>{E(FS[s]["n"])}</b><span>{E(legal(s))}</span></a>' for s in ORDER)
+hero = f'''<div class="hero"><div class="hero-in">
+<div class="kicker">2026 Scorecard Report</div>
+<h1>The State of the American Cannabis Consumer</h1>
+<p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
+<div class="meta"><span>Law and official records as of November 28, 2026</span><span>51 jurisdictions · 1,428 scored facts</span></div>
+<div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/">Explore the Scorecard</a></div>
+<div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
+</div></div>'''
+if PDF_LIVE:
+    GATE_LEDE = 'All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
+    GATE_ATTR = 'data-unlock="#dl-ready" data-event="report-download" data-event-title="Report download" data-ok="Thanks! Your download is ready below. Check your inbox for an email to confirm your signup."'
+    GATE_BTN = 'Get the report'
+    GATE_DL = f'<div id="dl-ready" class="dl-ready" hidden><a class="btn" href="/scorecard/report/{PDF_NAME}" download>Download the report (PDF)</a></div>'
+else:
+    GATE_LEDE = 'The full report, with a one-page profile for every state, is coming soon. Sign up and we’ll email it to you the day it’s out.'
+    GATE_ATTR = 'data-event="report-waitlist" data-event-title="Report waitlist" data-ok="You’re on the list. We’ll email you the report when it’s out. Check your inbox for an email to confirm your signup."'
+    GATE_BTN = 'Email me the report'
+    GATE_DL = ''
+GATE = f'''<section class="gate" id="get-report" aria-labelledby="gate-h"><div class="gate-in">
+<div><div class="eyebrow">Free download</div><h2 id="gate-h">{'Get the full report' if PDF_LIVE else 'Be the first to get the full report'}</h2>
+<p>{GATE_LEDE}</p>
+<p class="fine">You'll also join the American Cannabis Consumer Alliance's free list. We'll email you when a bill moves. Unsubscribe anytime.</p></div>
+<div><form data-signup {GATE_ATTR} novalidate>
+<div class="form-grid">
+<label for="g-first">First name<input id="g-first" name="first" autocomplete="given-name"></label>
+<label for="g-last">Last name<input id="g-last" name="last" autocomplete="family-name"></label>
+<label for="g-email">Email<input id="g-email" name="email" type="email" autocomplete="email" required></label>
+<label for="g-zip">ZIP code<input id="g-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10" required></label>
+</div>
+<p style="margin-top:16px"><button class="btn" type="submit">{GATE_BTN}</button></p>
+<p class="form-msg" role="status" aria-live="polite"></p>
+</form><div style="display:none"><div class="ml-embedded" data-form="FY3GyK"></div></div>
+{GATE_DL}
+</div></div></section>'''
+body = hero + GATE + ''.join(sec(b, c) for b, c, f in pages[1:appx])
+body += sec(f'''<div class="eyebrow">State profiles</div><h2>Every state, one page each</h2>
+<p class="lede">Each profile shows the four ratings and the facts behind them. Every fact links to its source in the full research file.</p>
+<div class="statelinks">{links}</div><p style="margin-top:28px"><a class="btn" href="#get-report">Get the full report</a></p>''')
+(SITE / 'report').mkdir(exist_ok=True)
+(SITE / 'report' / 'index.html').write_text(shell('The State of the American Cannabis Consumer 2026 · American Cannabis Consumer Alliance', body, 'report',
+    'How all 50 states and D.C. treat the adults who use cannabis: access, protections, equity and who controls the market.', signup=True))
+if PDF_LIVE: shutil.copy(HERE / 'ACCA_State_of_the_Consumer_2026_DRAFT.pdf', SITE / 'report' / PDF_NAME)
+elif (SITE / 'report' / PDF_NAME).exists(): (SITE / 'report' / PDF_NAME).unlink()
+
+# ---------- state pages ----------
+for i, s in STATE_OF_PAGE.items():
+    b = pages[i][0]
+    k = ORDER.index(s); prv = ORDER[k - 1] if k else None; nxt = ORDER[k + 1] if k + 1 < len(ORDER) else None
+    more = (f'<div class="purl"><a href="/scorecard/#{s}">Full research file, with a source for every fact →</a>'
+            f'<a href="/scorecard/#compare">Compare with another state →</a><a href="/scorecard/report/">Read the 2026 report →</a><a href="/scorecard/report/#get-report">Get the full report →</a></div>')
+    b = re.sub(r'<div class="purl">.*?</div>', more, b, flags=re.S)
+    crumb = f'<div class="crumb"><a href="/scorecard/">Scorecard</a> › <a href="/scorecard/report/">2026 Report</a> › {E(FS[s]["n"])}</div>'
+    pn = '<div class="pnav">' + (f'<a href="/scorecard/{prv.lower()}/">← {E(FS[prv]["n"])}</a>' if prv else '<span></span>') + \
+         (f'<a href="/scorecard/{nxt.lower()}/">{E(FS[nxt]["n"])} →</a>' if nxt else '<span></span>') + '</div>'
+    d = SITE / s.lower(); d.mkdir(exist_ok=True)
+    (d / 'index.html').write_text(shell(f'{FS[s]["n"]} · American Cannabis Consumer Scorecard', crumb + sec(b, 'profile') + pn, '',
+        f'How {FS[s]["n"]} treats adults who use cannabis: access, protections, equity and market ratings, with the facts behind them.'))
+(SITE / 'report.css').write_text(WEB_CSS)
+print('web: report +', len(STATE_OF_PAGE), 'state pages')

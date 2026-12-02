@@ -1,0 +1,719 @@
+{
+ "AK": {
+  "step": "None",
+  "note": "Alaska has no law that seals or destroys old cannabis records. A law taking effect Jan. 2027 will only let people ask agencies to keep small-possession convictions out of background checks.",
+  "sources": "CSHB 81(STA), 34th Leg. (text enacted in HB 239) Sec. 2 (AS 12.62.160(f)); Sec. 3 (repeal of (f)(4) Jan. 1, 2028); Sec. 4 (eff. Jan. 1, 2027) \u2014 https://www.akleg.gov/pdf/34/Bills/HB0081B.pdf | Alaska Public Media, 'Alaskans with certain low-level marijuana convictions can keep record private under new law' HB 239 became law without signature; effective 2027; request to DPS; 2023 CourtView removal kept records in background checks \u2014 https://alaskapublic.org/news/politics/2026-07-08/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law",
+  "medical": null
+ },
+ "AZ": {
+  "step": "Sealed on petition",
+  "note": "Arizona's cannabis 'expungement' is by petition and seals the record; it isn't destroyed. The person may say they were never arrested or convicted, and prosecutors can't use it.",
+  "sources": "A.R.S. 36-2862 (expungement of marijuana offenses) (A) petition; (B)(3); (C)(1)(b), (C)(1)(e) seal all records; (C)(2)-(3); (D) no use in later prosecution; (E) may state never arrested \u2014 https://www.azleg.gov/ars/36/02862.htm",
+  "medical": null
+ },
+ "CT": {
+  "step": "Partly destroyed automatically",
+  "note": "Connecticut automatically erased many cannabis possession convictions in 2023; others (pre-2000, some later) need a free petition. Erased cases are legally treated as never having happened.",
+  "sources": "Conn. Gen. Stat. 54-142u (FindLaw, current as of Jan. 1, 2025) (a) automatic erasure of 21a-279(c) convictions Jan. 1, 2000-Sept. 30, 2015; (h) \u2014 https://codes.findlaw.com/ct/title-54-criminal-procedure/ct-gen-st-sect-54-142u/ | Conn. Gen. Stat. 54-142a (FindLaw, current as of Jan. 1, 2025) (e)(1) erasure by operation of law for offenses on/after Jan. 1, 2000, petition before 2000; (g)(2) 'deemed to have never been arrested'; (g)(1) physical destruction on request \u2014 https://codes.findlaw.com/ct/title-54-criminal-procedure/ct-gen-st-sect-54-142a/ | CT Clean Slate, Cannabis eligibility automatic vs petition categories \u2014 https://portal.ct.gov/cleanslate/cannabis-eligibility",
+  "medical": null
+ },
+ "FL": {
+  "step": "Destroyed on petition",
+  "note": "Florida has no automatic clearing. By petition, a person who was never found guilty can get a one-time expunction; agencies destroy the records, though FDLE keeps a confidential copy.",
+  "sources": "s. 943.0585, F.S. (2026), court-ordered expunction (1)(d) never adjudicated guilty; (1)(g) no prior sealing/expunction; (3)(a) certificate of eligibility; (6) physical destruction, FDLE retains confidential copy \u2014 http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0943/Sections/0943.0585.html",
+  "medical": {
+   "qualifying_conditions": "10 named conditions (cancer, epilepsy, glaucoma, HIV, AIDS, PTSD, ALS, Crohn's, Parkinson's, MS) plus comparable conditions, terminal conditions and chronic nonmalignant pain (about 13 categories)",
+   "chronic_pain": "Yes, limited: 'chronic nonmalignant pain' must be caused by or originate from a qualifying condition",
+   "smokable_flower": "Allowed (with physician documentation for smoking); flower can also be vaporized",
+   "purchase_or_thc_cap": "Smokable flower: 2.5 oz per 35 days (4 oz possession); other forms: 70-day supply at a DOH-set daily dose; edibles max 200 mg THC per package",
+   "physician_discretion": "No (only listed conditions or ones 'of the same kind or class', with documentation sent to the board)",
+   "recommended_category": "Medical",
+   "note": "Florida allows smokable flower and lists chronic pain tied to a qualifying condition; flower purchases up to 2.5 oz per 35 days.",
+   "sources": [
+    {
+     "title": "s. 381.986, F.S. (2026), medical use of marijuana",
+     "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0381/Sections/0381.986.html",
+     "type": "statute",
+     "pinpoint": "(1)(c); (2); (4)(a), (4)(c), (4)(f); (8)(b); (14)(a); (16)(b)",
+     "date": "2026"
+    }
+   ]
+  }
+ },
+ "IA": {
+  "step": "Sealed on petition",
+  "note": "Iowa's one-time misdemeanor 'expungement', available by application after 8 years, makes the court record confidential and removes it from state criminal-history files; it is sealing, not destruction.",
+  "sources": "Iowa Code 901C.3 (expungement of misdemeanor convictions) subsecs. 1-4: application, 8 years, one time; expunged record confidential, released only by court order \u2014 https://www.legis.iowa.gov/docs/code/901C.3.pdf",
+  "medical": {
+   "qualifying_conditions": "14 conditions in rule (11 in statute plus board-added), closed list",
+   "chronic_pain": "Yes ('chronic pain' is a listed condition)",
+   "smokable_flower": "Not allowed; flower may not be vaporized either (only vaporizable/nebulizable cannabidiol products)",
+   "purchase_or_thc_cap": "4.5 g total THC per 90 days (waivable by practitioner or for terminal illness)",
+   "physician_discretion": "No",
+   "recommended_category": "Restricted medical",
+   "note": "No flower in any form and a 4.5 g THC per 90-day cap (about 1.5 g a month), far below other medical states.",
+   "sources": [
+    {
+     "title": "Iowa Code 124E.2 (definitions)",
+     "url": "https://www.legis.iowa.gov/docs/code/124E.2.pdf",
+     "type": "statute",
+     "pinpoint": "debilitating medical condition (a)-(k); (10) medical cannabidiol",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "Iowa Code 124E.9 (dispensaries)",
+     "url": "https://www.legis.iowa.gov/docs/code/124E.9.pdf",
+     "type": "statute",
+     "pinpoint": "(1)(b) forms by rule; (14) 4.5 g THC/90 days; (15) exceptions",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "Iowa Admin. Code 641-ch. 154 (IAC 6/10/26)",
+     "url": "https://www.legis.iowa.gov/docs/iac/chapter/06-10-2026.641.154.pdf",
+     "type": "regulation",
+     "pinpoint": "154.1 debilitating condition (14 items), 'vaporization' excludes flower; 154.13(2) allowable forms; 154.4(2)(a) raw flower prohibited",
+     "date": "2026-06-10"
+    }
+   ]
+  }
+ },
+ "IN": {
+  "step": "Destroyed on petition",
+  "note": "Indiana lets people petition to expunge a cannabis possession conviction after 5 years. Records are sealed, but the law treats the person as never convicted.",
+  "sources": "Ind. Code 35-38-9-2 (Justia, 2025) petition; 5 years; (e) court shall order records expunged \u2014 https://law.justia.com/codes/indiana/title-35/article-38/chapter-9/section-35-38-9-2/ | Ind. Code 35-38-9-10 (Justia, 2019 Indiana Code) (e) 'shall be treated as if the person had never been convicted' \u2014 https://law.justia.com/codes/indiana/2019/title-35/article-38/chapter-9/section-35-38-9-10/",
+  "medical": null
+ },
+ "LA": {
+  "step": "Sealed on petition",
+  "note": "Louisiana expungement, by motion, removes cannabis records from public view but by law does not destroy them; police, prosecutors and courts can still see them.",
+  "sources": "La. C.Cr.P. art. 972 (definitions) art. 972(2): 'Expunge a record' ... 'does not mean destruction of the record' \u2014 https://www.legis.la.gov/LEGIS/Law.aspx?d=919663 | La. C.Cr.P. art. 973 (effect of expunged record) art. 973(A): confidential; law enforcement, prosecutors, court order access \u2014 https://www.legis.la.gov/LEGIS/Law.aspx?d=919664",
+  "medical": {
+   "qualifying_conditions": "About 22 listed conditions plus any condition a clinician considers debilitating",
+   "chronic_pain": "Yes: 'intractable pain' (chronic and severe enough to warrant opiates), fibromyalgia- and sickle-cell-related chronic pain, and any other pain via the clinician catch-all",
+   "smokable_flower": "Allowed: raw or crude flower is sold; statute is silent on smoking (the old inhalation ban was repealed in 2021)",
+   "purchase_or_thc_cap": "2.5 oz (71 g) of raw/crude flower per 14 days; no numeric THC cap",
+   "physician_discretion": "Yes",
+   "recommended_category": "Medical",
+   "note": "Clinicians can recommend for any condition they consider debilitating, and patients can buy up to 2.5 oz of flower every 14 days.",
+   "sources": [
+    {
+     "title": "La. R.S. 40:1046",
+     "url": "https://legis.la.gov/legis/Law.aspx?d=96986",
+     "type": "statute",
+     "pinpoint": "(A)(1) forms incl. raw/crude; (A)(2)(a)(xi), (xix)-(xx), (xxii); (A)(2)(c); (A)(5)(a) 2.5 oz/14 days; (I)",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "ME": {
+  "step": "Sealed on petition",
+  "note": "Maine lets people ask a court to seal old cannabis possession and grow convictions (pre-2017), but sealed records stay confidential and available to police and prosecutors, not destroyed.",
+  "sources": "15 M.R.S. 2261 sub-\u00a76(B) eligible marijuana convictions before Jan. 30, 2017 \u2014 https://legislature.maine.gov/statutes/15/title15sec2261.html | 15 M.R.S. 2262 subsecs. 1-5 conditions; chapter heading 'post-judgment motion to seal' \u2014 https://legislature.maine.gov/statutes/15/title15sec2262.html | 15 M.R.S. 2265 (restrictions on dissemination of sealed records) sealed record 'is confidential'; criminal justice agency access \u2014 https://legislature.maine.gov/statutes/15/title15sec2265.html",
+  "medical": null
+ },
+ "MO": {
+  "step": "Partly destroyed automatically",
+  "note": "Courts automatically expunged most past cannabis possession records under the 2022 amendment, restoring people as if the offense never happened; people still in prison must petition.",
+  "sources": "Mo. Const. art. XIV, sec. 2 2.10(7)(a) incarcerated must petition, 'as if such event had never taken place'; 2.10(7)(b) automatic vacatur on supervision; 2.10(8)(a)-(c) automatic court-ordered expungement \u2014 https://revisor.mo.gov/main/OneSection.aspx?section=XIV%20%20%202&bid=34944&constit=y",
+  "medical": null
+ },
+ "NC": {
+  "step": "Destroyed on petition",
+  "note": "North Carolina requires a petition (and fee) to expunge a cannabis conviction, after 3 years for one nonviolent misdemeanor; the person is then restored to their pre-arrest status in law.",
+  "sources": "N.C. Gen. Stat. 15A-145.5 (c)(1)(a) 3 years; (c2) restored to pre-arrest status; (e)-(g) expunged from court and agency records; $175 fee \u2014 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_15A/GS_15A-145.5.html | N.C. Gen. Stat. 15A-153 (a) clear the public record; (b) no perjury for nondisclosure \u2014 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_15A/GS_15A-153.html",
+  "medical": null
+ },
+ "NH": {
+  "step": "Destroyed on petition",
+  "note": "People arrested or convicted for 3/4 oz or less before Sept. 2017 can petition to annul the record; the law then treats them as never arrested or convicted. Nothing is automatic.",
+  "sources": "RSA 651:5-b (annulment of marijuana possession records) whole section \u2014 https://gc.nh.gov/rsa/html/LXII/651/651-5-b.htm | RSA 651:5 (annulment of criminal records) X 'treated in all respects as if he or she had never been arrested'; X(c)-(d); XI(b) law enforcement may retain \u2014 https://gc.nh.gov/rsa/html/LXII/651/651-5.htm",
+  "medical": {
+   "qualifying_conditions": "About 26 named conditions/symptom pairs plus a provider-discretion clause for adults",
+   "chronic_pain": "Yes ('moderate to severe chronic pain' and 'severe pain' are standalone conditions)",
+   "smokable_flower": "Allowed (usable cannabis includes dried flowers; smoking/vaping barred only in public places and where a lease bans it)",
+   "purchase_or_thc_cap": "2 oz usable cannabis per 10 days; 2 oz possession",
+   "physician_discretion": "Yes, for patients 21+ (any debilitating condition where benefits likely outweigh risks)",
+   "recommended_category": "Medical",
+   "note": "Chronic pain qualifies, flower is sold, and providers may certify any debilitating condition for adults; purchases capped at 2 oz per 10 days.",
+   "sources": [
+    {
+     "title": "RSA 126-X:1 (definitions)",
+     "url": "https://gc.nh.gov/rsa/html/X/126-X/126-X-1.htm",
+     "type": "statute",
+     "pinpoint": "IX qualifying medical condition (a), (b)(1)-(2), (b)(8); XV usable cannabis",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "RSA 126-X:2",
+     "url": "https://gc.nh.gov/rsa/html/X/126-X/126-X-2.htm",
+     "type": "statute",
+     "pinpoint": "I(a) 2 oz possession",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "RSA 126-X:3",
+     "url": "https://gc.nh.gov/rsa/html/X/126-X/126-X-3.htm",
+     "type": "statute",
+     "pinpoint": "smoking/vaporizing limits in public places and leases",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "RSA 126-X:8",
+     "url": "https://gc.nh.gov/rsa/html/X/126-X/126-X-8.htm",
+     "type": "statute",
+     "pinpoint": "XIII(b) 2 oz per 10 days",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "NV": {
+  "step": "Destroyed on petition",
+  "note": "Nevadans must file a free request with the court to seal records for cannabis conduct that is now legal; once sealed, the proceedings are legally deemed never to have occurred.",
+  "sources": "NRS ch. 179 NRS 179.271(1) written request for decriminalized offenses; 179.285(1)(a) 'deemed never to have occurred' \u2014 https://www.leg.state.nv.us/nrs/nrs-179.html",
+  "medical": null
+ },
+ "OK": {
+  "step": "Destroyed on petition",
+  "note": "Oklahoma expunges old cannabis misdemeanor records by court petition or, since Nov. 2026, a request through a state portal; sealed actions are deemed never to have occurred. Automatic expungement isn't required until Nov. 2027.",
+  "sources": "22 O.S. 19 (Justia, 2025 Oklahoma Statutes) (A) petition; (B) automatic clean slate; (H) 'deemed never to have occurred'; (L); (O) destruction after 10 years \u2014 https://law.justia.com/codes/oklahoma/title-22/section-22-19/ | OSBI, Clean Slate Initiative expedited clean slate portal launched Nov. 1, 2026 \u2014 https://oklahoma.gov/osbi/cleanslate.html",
+  "medical": {
+   "qualifying_conditions": "None required: 'There are no qualifying conditions'",
+   "chronic_pain": "Yes (any condition a physician judges appropriate)",
+   "smokable_flower": "Allowed (statute lets patients consume marijuana without limiting the method)",
+   "purchase_or_thc_cap": "Possession caps, not THC caps: 3 oz on person, 8 oz at home, 1 oz concentrate, 72 oz edibles",
+   "physician_discretion": "Yes",
+   "recommended_category": "Medical",
+   "note": "No list of conditions; physicians recommend under ordinary medical standards, and patients may carry 3 oz of flower.",
+   "sources": [
+    {
+     "title": "63 O.S. 420 (Justia, 2025 Oklahoma Statutes)",
+     "url": "https://law.justia.com/codes/oklahoma/title-63/section-63-420/",
+     "type": "statute",
+     "pinpoint": "(A) possession limits; (M) no qualifying conditions",
+     "date": "2025"
+    }
+   ]
+  }
+ },
+ "RI": {
+  "step": "Sealed automatically",
+  "note": "Rhode Island automatically 'expunged' possession-only cannabis records by July 2024, but expungement keeps records confidential rather than destroying them; police and courts can still use them.",
+  "sources": "R.I. Gen. Laws 12-1.3-5 (a)-(b) automatic by July 1, 2024; (f); (k)-(m) \u2014 https://webserver.rilegislature.gov/Statutes/TITLE12/12-1.3/12-1.3-5.htm | R.I. Gen. Laws 12-1.3-4 custodian nondisclosure; may state never convicted; usable at later sentencing \u2014 https://webserver.rilegislature.gov/Statutes/TITLE12/12-1.3/12-1.3-4.htm",
+  "medical": null
+ },
+ "TN": {
+  "step": "Destroyed on petition",
+  "note": "Tennesseans can petition to expunge up to two old offenses, such as cannabis possession, 5 years after the sentence ends; agencies and courts must then destroy the records.",
+  "sources": "Tenn. Code Ann. 40-32-107 (Justia, 2025) (a) 5 years for misdemeanors; (b) up to two offenses \u2014 https://law.justia.com/codes/tennessee/title-40/chapter-32/section-40-32-107/ | Tenn. Code Ann. 40-32-102 (Justia, 2025) agencies and clerks 'shall remove and destroy the records within sixty (60) days' \u2014 https://law.justia.com/codes/tennessee/title-40/chapter-32/section-40-32-102/",
+  "medical": null
+ },
+ "VA": {
+  "step": "Sealed automatically",
+  "note": "Since July 2026, old cannabis possession records are sealed automatically, with no court order. Sealing only blocks public access; records are not destroyed.",
+  "sources": "Va. Code 19.2-392.6:1 (eff. July 1, 2026) (A)-(B) sealed without court order; former 18.2-250.1 \u2014 https://law.lis.virginia.gov/vacode/19.2-392.6:1/ | Va. Code 19.2-392.5 'Sealing' = prohibit public access; inter-agency sharing allowed; subsecs. C-E \u2014 https://law.lis.virginia.gov/vacode/19.2-392.5/",
+  "medical": null
+ },
+ "WI": {
+  "step": "None",
+  "note": "Wisconsin has no way to clear an old cannabis record. Judges can order expungement only at sentencing, for people under 25.",
+  "sources": "Wis. Stat. 973.015 (Justia, 2022) (1m)(a)1. at time of sentencing; annotations State v. Arberry, State v. Hemp \u2014 https://law.justia.com/codes/wisconsin/2022/chapter-973/section-973-015/",
+  "medical": null
+ },
+ "AL": {
+  "step": "Destroyed on petition",
+  "note": "No automatic clearing. You can petition to expunge a misdemeanor cannabis possession conviction; the law then destroys the record and treats the case as never having occurred.",
+  "sources": "Ala. Code \u00a7 15-27-6 (Justia copy) (a) court orders expungement of court and agency records incl. law enforcement; (b) proceedings 'deemed never to have occurred'; agencies reply no record exists \u2014 https://law.justia.com/codes/alabama/title-15/chapter-27/section-15-27-6/",
+  "medical": {
+   "qualifying_conditions": "16 listed conditions (\u00a7 20-2A-3(21)); each qualifies only after conventional treatment has failed unless cannabis is the standard of care",
+   "chronic_pain": "Limited: 'chronic or intractable pain in which conventional therapeutic intervention and opiate therapy is contraindicated or has proved ineffective'; cancer-related chronic pain listed separately",
+   "smokable_flower": "Not allowed. Raw plant material and any product administered by smoking, combustion or vaping are excluded; inhalers/nebulizers only",
+   "purchase_or_thc_cap": "Daily dose capped at 50 mg THC (up to 75 mg after 90 days; higher only for terminal illness); max 60 daily dosages per purchase and 70 in possession (about 3,000-4,500 mg THC per 60 days)",
+   "physician_discretion": "no",
+   "recommended_category": "Restricted medical",
+   "note": "No flower, smoking or vaping; pain qualifies only after opiate therapy fails; THC cap of roughly 1.5-2.25 g per month.",
+   "sources": [
+    {
+     "title": "Alabama Medical Cannabis Statute (AMCC compilation, updated Nov. 2024)",
+     "url": "https://amcc.alabama.gov/wp-content/uploads/2024/11/Alabama-Medical-Cannabis-Statute-updated-November-2024.pdf",
+     "type": "statute (regulator compilation)",
+     "pinpoint": "\u00a7 20-2A-3(14) forms and exclusions; \u00a7 20-2A-3(21) conditions a-p; \u00a7 20-2A-30(d) 60/70 daily dosages; \u00a7 20-2A-33(f) 50/75 mg daily dose",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "CA": {
+  "step": "Destroyed automatically",
+  "note": "Small possession records since 1976 are destroyed automatically after two years; pre-1976 records are destroyed only if you apply to the state Justice Department. Records from before 1976 require an application; all later small-possession records are destroyed automatically.",
+  "sources": "Cal. Health & Safety Code \u00a7 11361.5 (public.law copy) (a) records of \u00a7 11357/\u00a7 11360(b) arrests and convictions 'shall not be kept beyond two years', no application; excludes pre-1976 convictions; (b) pre-1976 records destroyed on application to DOJ, fee up to $37.50 \u2014 https://california.public.law/codes/health_and_safety_code_section_11361.5",
+  "medical": null
+ },
+ "DC": {
+  "step": "Sealed on petition",
+  "note": "Cannabis records can be sealed by court motion, hiding them from the public but not from police or prosecutors. Automatic expungement of pre-2015 possession records is not due until Oct. 2027.",
+  "sources": "D.C. Code \u00a7 16-803.02 motion to seal records of decriminalized/legalized conduct; court 'shall grant' if no other charges; law enforcement and prosecutors keep nonpublic file \u2014 https://code.dccouncil.gov/us/dc/council/code/sections/16-803.02 | D.C. Code \u00a7 16-802 (a) automatic expungement of pre-Feb. 15, 2015 simple marijuana possession; (b) deadline Oct. 1, 2027; applicability notes conflict on implementation \u2014 https://code.dccouncil.gov/us/dc/council/code/sections/16-802",
+  "medical": null
+ },
+ "GA": {
+  "step": "Sealed on petition",
+  "note": "Georgia can only seal cannabis convictions: you petition for record restriction four years after the conviction. Police and courts can still see restricted records; nothing is erased.",
+  "sources": "O.C.G.A. \u00a7 35-3-37 (Justia copy) (a)(6) restricted records available to criminal justice agencies; (h) automatic restriction for non-conviction dispositions; (j)(4) misdemeanor conviction petition, 4-year clean period, 2 lifetime \u2014 https://law.justia.com/codes/georgia/current/title-35/chapter-3/article-2/section-35-3-37",
+  "medical": {
+   "qualifying_conditions": "About 17-18 listed conditions plus hospice (expanded July 1, 2026 by SB 220, adding lupus, IBD, Alzheimer's, stage III HIV)",
+   "chronic_pain": "Only 'intractable pain' (statutory definition requires that the full range of pain treatments has failed); peripheral neuropathy listed separately",
+   "smokable_flower": "Smoking not allowed. Since July 1, 2026, vaporization of cannabis flower is allowed for patients 21+ (secondary sources; enrolled bill text could not be loaded)",
+   "purchase_or_thc_cap": "Possession cap of 12,000 mg THC at any one time (replaced the 5% potency cap); no per-period purchase cap found",
+   "physician_discretion": "no",
+   "recommended_category": "Restricted medical",
+   "note": "Borderline. After SB 220 flower vaping and a 12,000 mg cap pass the test; Restricted rests only on the intractable-pain-only rule.",
+   "sources": [
+    {
+     "title": "Georgia DPH, Low THC Oil / Medical Cannabis Registry",
+     "url": "https://dph.georgia.gov/low-thc-oil-registry",
+     "type": "regulator guidance",
+     "pinpoint": "condition list incl. 'Intractable pain'; 12,000 mg possession limit; updated July 1, 2026",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "Marijuana Policy Project, Georgia medical cannabis law summary",
+     "url": "https://www.mpp.org/states/georgia/georgia-medical-cannabis-law-summary/",
+     "type": "secondary (advocacy summary)",
+     "pinpoint": "SB 220 signed May 12, 2026; vaporization of flower 21+; smoking illegal; 12,000 mg",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "ID": {
+  "step": "Sealed on petition",
+  "note": "Cannabis possession convictions can't be erased. You can petition to shield the record from public view 5 years after your sentence ends; police, prosecutors and courts still see it.",
+  "sources": "Idaho Code \u00a7 67-3004 (11)(a),(c) petition to shield misdemeanor records 5 years after sentence; (11)(f),(j) law enforcement and prosecutor access; (10) expungement only for uncharged/acquitted/dismissed \u2014 https://legislature.idaho.gov/statutesrules/idstat/title67/t67ch30/sect67-3004/",
+  "medical": null
+ },
+ "KS": {
+  "step": "Destroyed on petition",
+  "note": "You can petition to expunge a cannabis possession conviction 3 years after finishing your sentence; a judge decides, and you are then treated as never arrested or convicted, with exceptions.",
+  "sources": "K.S.A. 21-6614 (a)(1) misdemeanor petition after 3 years; (i) 'treated as not having been arrested, convicted or diverted'; exceptions for later sentencing and some licensing disclosures \u2014 https://www.ksrevisor.gov/statutes/chapters/ch21/021_066_0014.html",
+  "medical": null
+ },
+ "MA": {
+  "step": "Destroyed on petition",
+  "note": "You must petition a court to erase records of cannabis conduct that is no longer a crime; if granted, the records are permanently destroyed.",
+  "sources": "M.G.L. c. 276, \u00a7 100K (a)(2) court 'may order' expungement where offense no longer a crime; clear and convincing evidence; (b) hearing on petitioner's or DA's request \u2014 https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleII/Chapter276/Section100K",
+  "medical": null
+ },
+ "MI": {
+  "step": "Partly destroyed automatically",
+  "note": "Michigan automatically sets aside eligible misdemeanors, including marijuana possession, after 7 years, treating you as never convicted; faster marijuana set-asides require an application.",
+  "sources": "Michigan State Police, Michigan Clean Slate automatic set-aside: misdemeanors after 7 years (93+ day misdemeanors capped at 4); operating since Apr. 11, 2023 \u2014 https://www.michigan.gov/msp/services/chr/conviction-set-aside-public-information/michigan-clean-slate | MCL 780.622 (1) after order or automatic set-aside, person 'considered not to have been previously convicted'; (9) may still count as prior conviction \u2014 https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-780-622",
+  "medical": null
+ },
+ "MS": {
+  "step": "Partly destroyed automatically",
+  "note": "For first and second small possession convictions, the state narcotics bureau's record is expunged automatically after 2 years; clearing court records requires a petition, which restores you to pre-arrest status.",
+  "sources": "Miss. Code \u00a7 41-29-139 (2024, Justia copy) (c)(2)(A) \u226430 g: $100-$250 fine; Bureau nonpublic record; 'record of each conviction shall be expunged' after 2 years; silent on court files \u2014 https://law.justia.com/codes/mississippi/2024/title-41/chapter-29/article-3/section-41-29-139/ | Miss. Code \u00a7 99-19-71 (FindLaw copy) (1) first-offender misdemeanor expunction petition; (3) restores person to pre-arrest status; nonpublic MCIC/DA record kept \u2014 https://codes.findlaw.com/ms/title-99-criminal-procedure/ms-code-sect-99-19-71/",
+  "medical": {
+   "qualifying_conditions": "About 20 named conditions plus conditions producing chronic pain, cachexia, severe nausea, seizures or severe spasms; MDOH (not doctors) may add more by petition",
+   "chronic_pain": "Yes, as a symptom category; 'chronic pain' defined as pain whose cause cannot be removed or otherwise treated",
+   "smokable_flower": "Allowed. Flower is a permitted product; smoking/vaping is barred only in public places and vehicles",
+   "purchase_or_thc_cap": "24 MMCEUs per 30 days, 28 in possession (1 MMCEU = 3.5 g flower or 1 g total THC in concentrate/infused product), i.e. about 84 g flower per month",
+   "physician_discretion": "no",
+   "recommended_category": "Medical",
+   "note": "Flower and smoking allowed, chronic pain qualifies, generous monthly limit.",
+   "sources": [
+    {
+     "title": "Miss. HB 1753 (2026), introduced, official Legislature text bringing forward \u00a7\u00a7 41-137-3 to -67",
+     "url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1753IN.htm",
+     "type": "statute (reproduced in bill)",
+     "pinpoint": "\u00a7 41-137-3(p) chronic pain, (r) conditions, (w) MMCEU; \u00a7 41-137-13(2)(c) public smoking; \u00a7 41-137-39(10) 24/30 days, 28 possession",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "ND": {
+  "step": "Sealed on petition",
+  "note": "Cannabis records can't be erased. A court must seal a first small possession conviction on motion if you have no new drug conviction within 2 years; sealing hides it but doesn't erase it.",
+  "sources": "N.D. Cent. Code ch. 19-03.1 (official PDF) \u00a7 19-03.1-23(9) court 'upon motion, shall seal' first \u22641 oz possession conviction after 2 clean years; no expungement \u2014 https://ndlegis.gov/cencode/t19c03-1.pdf",
+  "medical": {
+   "qualifying_conditions": "About 26 listed conditions (25 named plus a symptom catch-all)",
+   "chronic_pain": "Yes, with a hurdle: 'severe debilitating pain' that has not responded to prescribed medication or surgery for more than 3 months, or where other treatments caused serious side effects",
+   "smokable_flower": "Allowed. Usable marijuana includes dried leaves and flowers in a combustible delivery form",
+   "purchase_or_thc_cap": "2.5 oz flower per 30 days (6 oz enhanced); 6,000 mg THC per 30 days in concentrates/products; 3 oz flower possession",
+   "physician_discretion": "no",
+   "recommended_category": "Medical",
+   "note": "Flower and combustion allowed and limits are generous; borderline only because pain must first resist other treatment for 3 months.",
+   "sources": [
+    {
+     "title": "N.D. Cent. Code ch. 19-24.1 (official PDF)",
+     "url": "https://www.ndlegis.gov/cencode/t19c24-1.pdf",
+     "type": "statute",
+     "pinpoint": "\u00a7 19-24.1-01 conditions (a)-(z), (z)(2) pain, (47) usable marijuana; 30-day purchase limits",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "NJ": {
+  "step": "Partly destroyed automatically",
+  "note": "Most past marijuana convictions were erased automatically in 2021 and are treated as never having happened; other cannabis records still require a petition.",
+  "sources": "N.J.S.A. 2C:52-6.1 (Justia copy) (a) cases 'solely' for listed marijuana/hashish offenses 'expunged by operation of law' \u2014 https://law.justia.com/codes/new-jersey/title-2c/section-2c-52-6-1/ | N.J.S.A. 2C:52-27 (Justia copy) arrest, conviction and proceedings 'deemed not to have occurred' \u2014 https://law.justia.com/codes/new-jersey/title-2c/section-2c-52-27/",
+  "medical": null
+ },
+ "NY": {
+  "step": "Partly destroyed automatically",
+  "note": "Past convictions for now-legal marijuana possession were automatically vacated and expunged, legally treated as never having happened; records are destroyed on request. Other cannabis convictions need a court motion.",
+  "sources": "N.Y. CPL \u00a7 160.50 (5)(a) listed marihuana convictions vacated, dismissed and expunged; (5)(b) marked expunged, destroyed on request; (5)(c) further relief by motion \u2014 https://www.nysenate.gov/legislation/laws/CPL/160.50 | N.Y. CPL \u00a7 1.20 subd. 45 'expunge': arrest and disposition 'deemed a nullity', restored to pre-arrest status \u2014 https://www.nysenate.gov/legislation/laws/CPL/1.20",
+  "medical": null
+ },
+ "OR": {
+  "step": "Destroyed on petition",
+  "note": "Erasing a cannabis conviction requires a court motion; once set aside, the conviction is deemed never to have occurred. Pardoned pre-2016 possession convictions were sealed automatically in 2022, not erased.",
+  "sources": "ORS 137.225 (public.law copy) (1)(a) set-aside by motion; (3) effect on entry of order; (4) conviction treated as not having occurred; no automatic route \u2014 https://oregon.public.law/statutes/ors_137.225",
+  "medical": null
+ },
+ "SC": {
+  "step": "Destroyed on petition",
+  "note": "You can apply to expunge a first cannabis possession record after conditional discharge or 3 years after conviction; the law restores you to pre-arrest status, though a nonpublic law enforcement copy is kept.",
+  "sources": "S.C. Code tit. 44 ch. 53 (scstatehouse.gov) \u00a7 44-53-450(A) conditional discharge 'not a conviction'; (B) apply to expunge; order restores person 'in the contemplation of the law' to prior status \u2014 https://www.scstatehouse.gov/code/t44c053.php | S.C. Code \u00a7 22-5-910 (Justia copy) (A) application after 3 years for \u226430-day/\u2264$1,000 convictions; once only; SLED nonpublic record \u2014 https://law.justia.com/codes/south-carolina/title-22/chapter-5/section-22-5-910/",
+  "medical": null
+ },
+ "TX": {
+  "step": "Sealed on petition",
+  "note": "Cannabis possession convictions can't be erased. Records can only be hidden from the public through nondisclosure orders, usually on petition; police and other agencies still have them.",
+  "sources": "Tex. Gov't Code \u00a7 411.072 (public.law copy) court 'shall issue' nondisclosure on discharge from misdemeanor deferred adjudication; $28 fee; bars public disclosure only \u2014 https://texas.public.law/statutes/tex._gov't_code_section_411.072 | Tex. Gov't Code \u00a7 411.0735 (public.law copy) petition for nondisclosure after misdemeanor conviction; 2-year wait for non-fine-only \u2014 https://texas.public.law/statutes/tex._gov't_code_section_411.0735",
+  "medical": {
+   "qualifying_conditions": "14 listed conditions (Occ. Code \u00a7 169.003, as amended by HB 46, eff. Sept. 1, 2025)",
+   "chronic_pain": "Yes, defined narrowly: severe continuous or intermittent pain for more than 90 days from a chronic pathological process, not relieved by other pain treatment",
+   "smokable_flower": "Not allowed. Smoking excluded; aerosol/vapor inhalation by medical device only if medically necessary; flower vaporization not authorized",
+   "purchase_or_thc_cap": "10 mg THC per dosage unit; no package or inhalation device over 1 g THC; amounts set by prescription",
+   "physician_discretion": "no",
+   "recommended_category": "Restricted medical",
+   "note": "No smokable or vaporizable flower and a 10 mg-per-dose ceiling, though chronic pain now qualifies.",
+   "sources": [
+    {
+     "title": "Tex. HB 46 (89th Leg., 2025), enrolled",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00046F.htm",
+     "type": "session law",
+     "pinpoint": "Occ. Code \u00a7\u00a7 169.001(1),(3),(5), 169.003(a),(d), 169.006; HSC \u00a7 487.107(c); eff. Sept. 1, 2025",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "VT": {
+  "step": "Partly destroyed automatically",
+  "note": "Pre-2021 small cannabis possession records were expunged automatically by 2022 and treated as never having happened; other cannabis records require a petition.",
+  "sources": "Vt. S.234 (Act 167 of 2020), as passed (official) Sec. 31(b) court 'shall order the expungement' of 18 V.S.A. \u00a7 4230(a)(1) records, done by Jan. 1, 2022; (c) treated as never arrested; (f)(4) documents destroyed \u2014 https://legislature.vermont.gov/Documents/2020/Docs/BILLS/S-0234/S-0234%20As%20Passed%20by%20Both%20House%20and%20Senate%20Official.pdf",
+  "medical": null
+ },
+ "WV": {
+  "step": "Destroyed on petition",
+  "note": "Cannabis records can be cleared only by petitioning a court after 1-2 years; once expunged, the case is legally treated as never having happened.",
+  "sources": "W. Va. Code \u00a7 61-11-26 (a)(1),(d) verified petition; (b) 1 year (single) / 2 years (multiple misdemeanors); (l)(1) 'considered, as a matter of law, never to have occurred'; no automatic route \u2014 https://code.wvlegislature.gov/61-11-26/",
+  "medical": {
+   "qualifying_conditions": "15 listed conditions (\u00a7 16A-2-1(a)(30))",
+   "chronic_pain": "Yes: 'severe chronic or intractable pain' (also of neuropathic origin)",
+   "smokable_flower": "Dry leaf/plant form allowed for vaporization per OMC; statute lists no smokable form (smoking not authorized)",
+   "purchase_or_thc_cap": "Up to 6 oz flower or 60 g concentrate (or equivalent) per rolling 30 days, unless physician sets less",
+   "physician_discretion": "no",
+   "recommended_category": "Medical",
+   "note": "Flower can be vaporized, chronic pain qualifies, and the monthly limit is high; smoking is not authorized.",
+   "sources": [
+    {
+     "title": "W. Va. Code \u00a7 16A-2-1",
+     "url": "https://code.wvlegislature.gov/16A-2-1/",
+     "type": "statute",
+     "pinpoint": "(a)(30) serious medical conditions",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "W. Va. Office of Medical Cannabis, Act/Rules",
+     "url": "https://omc.wv.gov/rules/Pages/default.aspx",
+     "type": "regulator guidance",
+     "pinpoint": "forms limited by law incl. vaporization 'dry leaf or plant form'",
+     "date": "2026-11-28 (accessed)"
+    },
+    {
+     "title": "W. Va. OMC, Patient Allotment and Purchase Limit Information",
+     "url": "https://omc.wv.gov/news/Documents/Patient%20Allotment%20and%20Purchase%20Limit%20Information.pdf",
+     "type": "regulator guidance",
+     "pinpoint": "6 oz flower or 60 g concentrate per rolling 30 days",
+     "date": "2026-11-28 (accessed)"
+    }
+   ]
+  }
+ },
+ "AR": {
+  "step": "Destroyed on petition",
+  "note": "Arkansas has no automatic clearing. On petition a court seals old cannabis convictions, and the law then treats the conduct as never having occurred. That legal erasure counts as destroyed.",
+  "sources": "Ark. Code \u00a7 16-90-1417, Effect of sealing (Justia) (b)(1) underlying conduct 'deemed as a matter of law never to have occurred'; (b)(2) record still usable in criminal proceedings, habitual-offender status, impeachment \u2014 https://law.justia.com/codes/arkansas/title-16/subtitle-6/chapter-90/subchapter-14/section-16-90-1417/",
+  "medical": {
+   "qualifying_conditions": "About 18: 12 named conditions (cancer, glaucoma, HIV/AIDS, hepatitis C, ALS, Tourette's, Crohn's, ulcerative colitis, PTSD, severe arthritis, fibromyalgia, Alzheimer's), plus 6 symptoms of a chronic or debilitating disease, plus any the Health Department approves",
+   "chronic_pain": "Only 'intractable pain', defined as pain that has not responded to ordinary medications, treatment or surgery for more than six months",
+   "smokable_flower": "Allowed. 'Usable marijuana' includes dried leaves and flowers; smoking is barred only in public places and where tobacco smoking is banned",
+   "purchase_or_thc_cap": "2.5 oz of usable marijuana per 14 days; no total-THC cap",
+   "physician_discretion": "No. Conditions must be on the list or approved by the Department of Health (a 2024 measure adding doctor discretion was struck from the ballot and is not law)",
+   "recommended_category": "Restricted medical",
+   "note": "Flower is allowed and the cap is generous, but pain qualifies only as 'intractable' pain lasting more than six months despite other treatment. That hurdle meets the board's Restricted test.",
+   "sources": [
+    {
+     "title": "Ark. Const. amend. 98, \u00a7 2 (FindLaw)",
+     "url": "https://codes.findlaw.com/ar/arkansas-constitution-of-1874/ar-const-amend-98-sect-2/",
+     "type": "constitution",
+     "pinpoint": "\u00a7 2(13) qualifying medical condition; \u00a7 2(17)(A) usable marijuana incl. dried flowers",
+     "date": "current FindLaw copy"
+    },
+    {
+     "title": "Ark. Const. amend. 98, \u00a7 10 (FindLaw)",
+     "url": "https://codes.findlaw.com/ar/arkansas-constitution-of-1874/ar-const-amend-98-sect-10/",
+     "type": "constitution",
+     "pinpoint": "\u00a7 10(b)(8)(A) no more than 2.5 oz per 14-day period",
+     "date": "current FindLaw copy"
+    }
+   ]
+  }
+ },
+ "CO": {
+  "step": "Sealed automatically",
+  "note": "Colorado seals old cannabis possession convictions automatically under its Clean Slate law (since July 2024), or on a motion the court must grant. Sealed records are kept, not destroyed.",
+  "sources": "Colorado SB 22-099 (signed act), C.R.S. 13-3-117 13-3-117(1)(a.5) automatic sealing list: civil infractions after 4 yrs, petty offenses/misdemeanors after 7 yrs; (1)(d) drug convictions included from July 1, 2024; no petition needed \u2014 https://content.leg.colorado.gov/sites/default/files/2022a_099_signed.pdf | C.R.S. 24-72-710 (Colorado Public Law) sealing after pardon, on motion \u2014 https://colorado.public.law/statutes/crs_24-72-710",
+  "medical": null
+ },
+ "DE": {
+  "step": "Sealed automatically",
+  "note": "Delaware automatically 'expunges' old cannabis possession cases, but records may be kept by the state police bureau rather than destroyed. That means Delaware seals these records; it does not destroy them.",
+  "sources": "11 Del. C. ch. 43, subch. VII (\u00a7\u00a7 4371-4377) \u00a7 4372(c)(4) records 'destroyed, segregated, or placed in the custody of' SBI; \u00a7 4372(e)(1),(4) 'there is no record'; \u00a7 4373(a)(1)(c) marijuana possession; \u00a7 4373A(b) monthly automatic expungement from Aug. 1, 2024; \u00a7 4376(c)-(d) court/DOJ records need not be destroyed \u2014 https://delcode.delaware.gov/title11/c043/sc07/index.html",
+  "medical": null
+ },
+ "HI": {
+  "step": "Destroyed on petition",
+  "note": "People convicted of possessing 3 grams or less of cannabis can ask a court to expunge the conviction, and the court must grant it. Expunged arrests are treated as never having happened. Nothing is automatic since the 2025 pilot ended.",
+  "sources": "HRS \u00a7 706-622.5 (official HRS current) (5) upon motion, court 'shall grant an expungement order' for possession of 3 g or less with no other charge \u2014 https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0706/HRS_0706-0622_0005.htm | HRS \u00a7 831-3.2 (official HRS current) (b) treated as not having been arrested; (c)-(d) confidential file open to courts (presentence), security agencies and law enforcement \u2014 https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0831/HRS_0831-0003_0002.htm",
+  "medical": {
+   "qualifying_conditions": "About 12 named or symptom-based conditions (cancer, glaucoma, lupus, epilepsy, MS, rheumatoid arthritis, HIV/AIDS; chronic conditions causing cachexia, severe pain, severe nausea, seizures, severe and persistent muscle spasms or PTSD), plus Health Department additions and provider discretion",
+   "chronic_pain": "Yes: 'severe pain' caused by a chronic or debilitating disease or condition, or by its treatment",
+   "smokable_flower": "Allowed. Patients may hold 4 oz of usable cannabis (dried flower); the law does not bar smoking in private",
+   "purchase_or_thc_cap": "Dispensary sales capped at 4 oz per 15 days and 8 oz per 30 days; possession capped at 4 oz plus 10 plants; no THC cap",
+   "physician_discretion": "Yes. A primary treating provider may certify a condition not on the list if they state in writing that the benefits likely outweigh the health risks",
+   "recommended_category": "Medical",
+   "note": "Flower is allowed, severe pain qualifies, purchase limits are generous, and the treating provider may certify unlisted conditions.",
+   "sources": [
+    {
+     "title": "HRS \u00a7 329-121 (official HRS current)",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329/HRS_0329-0121.htm",
+     "type": "statute",
+     "pinpoint": "'debilitating medical condition' (1)-(3); 'qualifying patient' (2) provider certification of non-listed condition; 'adequate supply' 4 oz/10 plants",
+     "date": "current"
+    },
+    {
+     "title": "HRS \u00a7 329D-7 (official HRS current)",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329D/HRS_0329D-0007.htm",
+     "type": "statute",
+     "pinpoint": "(12) 4 oz per 15 days / 8 oz per 30 days",
+     "date": "current"
+    }
+   ]
+  }
+ },
+ "IL": {
+  "step": "Partly destroyed automatically",
+  "note": "Police had to automatically destroy old minor cannabis arrest records, and the state started pardons that lead to expunging minor convictions. Other cannabis convictions need a court motion to vacate and expunge.",
+  "sources": "20 ILCS 2630/5.2 (ILGA official ILCS) (a)(1)(E) expunge = physically destroy; (i)(1) automatic arrest-record expungement (deadlines 2021-2025); (i)(2) state-initiated pardon then AG-filed expungement; (i)(3)-(4) motion to vacate and expunge \u2014 https://ilga.gov/legislation/ilcs/documents/002026300K5.2.htm",
+  "medical": null
+ },
+ "KY": {
+  "step": "Destroyed on petition",
+  "note": "Kentucky has no automatic clearing for cannabis convictions. People must petition a court to expunge, after which the law treats the case as never having occurred and removes the records.",
+  "sources": "KRS 431.078 (Justia, 2025) (1) 'may petition'; (5) court shall order expunged; (6) proceedings 'deemed never to have occurred'; records removed from computer systems \u2014 https://law.justia.com/codes/kentucky/chapter-431/section-431-078/",
+  "medical": {
+   "qualifying_conditions": "6 in statute (cancer; chronic, severe, intractable or debilitating pain; epilepsy/seizure disorders; MS, spasms or spasticity; chronic nausea/cyclical vomiting; PTSD), plus about 14 conditions recognized by regulation 915 KAR 2:050 (e.g., ALS, Parkinson's, Crohn's, sickle cell, fibromyalgia) and a June 2026 executive order (EO 2026-318) that also clarifies the definition",
+   "chronic_pain": "Yes: 'chronic, severe, intractable, or debilitating pain'",
+   "smokable_flower": "Smoking is banned, but raw flower is sold for vaporizing (vape products for cardholders 21 and older only)",
+   "purchase_or_thc_cap": "30-day supply: 112 g of raw plant material, 28 g of concentrate, or 3,900 mg of THC in products; 10-day supply carried: 37.5 g flower / 9.5 g concentrate / 1,300 mg THC",
+   "physician_discretion": "No. The patient must have a statutory or recognized condition",
+   "recommended_category": "Medical",
+   "note": "Smoking is banned, but flower can be vaporized, chronic pain qualifies, and the 112 g monthly flower limit is in line with other medical states.",
+   "sources": [
+    {
+     "title": "KRS 218B.010 (Ky. Legislature)",
+     "url": "https://apps.legislature.ky.gov/law/Statutes/statute.aspx?id=54615",
+     "type": "statute",
+     "pinpoint": "(26) qualifying medical condition; (27) raw plant material; (34) smoking; (37) use excludes smoking",
+     "date": "eff. Apr. 17, 2024"
+    },
+    {
+     "title": "Kentucky Medical Cannabis Program, Patients and Caregivers",
+     "url": "https://kymedcan.ky.gov/patients-and-caregivers/",
+     "type": "regulator guidance",
+     "pinpoint": "30-day/10-day supply amounts; smoking prohibited; vaping 21+; EO 2026-318 note",
+     "date": "accessed Nov. 28, 2026"
+    }
+   ]
+  }
+ },
+ "MD": {
+  "step": "Sealed automatically",
+  "note": "Maryland automatically 'expunged' cases where cannabis possession was the only charge, removing them from the state repository and court search. Its law lets expunged records be moved to a secure area instead of destroyed, so this is sealing.",
+  "sources": "Md. Code, Crim. Proc. \u00a7 10-112 (2024 statute text) (a) expunge = remove references from Central Repository; (b) by July 1, 2024 DPSCS expunges possession-only cases charged before July 1, 2023 \u2014 https://mgaleg.maryland.gov/2024RS/Statute_Web/gcp/10-112.pdf | Md. Code, Crim. Proc. \u00a7 10-101 (2024 statute text) (d)-(e) expungement = removal from public inspection by obliteration or removal to separate secure area \u2014 https://mgaleg.maryland.gov/2024RS/Statute_Web/gcp/10-101.pdf | Md. Code, Crim. Proc. \u00a7 10-105 (2024 statute text) (a)(12) petition for possession convictions; (c)(8); (d)(2) court shall order expungement \u2014 https://mgaleg.maryland.gov/2024RS/Statute_Web/gcp/10-105.pdf",
+  "medical": null
+ },
+ "MN": {
+  "step": "Sealed automatically",
+  "note": "Minnesota automatically 'expunges' low-level cannabis records with no application, but the law does this by sealing them, not destroying them. Felony cases go to a state review board.",
+  "sources": "Minn. Stat. \u00a7 609A.055 (Revisor) subd. 1 eligibility; subd. 3 BCA grants expungement relief and seals records 'without requiring an application, petition, or motion' \u2014 https://www.revisor.mn.gov/statutes/cite/609A.055",
+  "medical": null
+ },
+ "MT": {
+  "step": "Destroyed on petition",
+  "note": "People must petition to clear old cannabis convictions, but courts presume they qualify and expunge the conviction as legally invalid. In Montana, expungement means permanently destroying the record.",
+  "sources": "Mont. Code Ann. 16-12-113 (1),(5) petition; (2),(6) presumption; expunge 'as legally invalid'; (7) no hearing unless requested \u2014 https://mca.legmt.gov/bills/mca/title_0160/chapter_0120/part_0010/section_0130/0160-0120-0010-0130.html | Mont. Code Ann. 46-18-1103 (Justia, 2023) (1) expunge = 'permanently destroy, delete, or erase' \u2014 https://law.justia.com/codes/montana/title-46/chapter-18/part-11/section-46-18-1103/",
+  "medical": null
+ },
+ "NE": {
+  "step": "Sealed on petition",
+  "note": "Nebraska has no cannabis-specific clearing. On petition a court can set aside a conviction, which nullifies it, but the record is not destroyed and can still be used in later cases. Arrests that end without charges drop from public view.",
+  "sources": "Neb. Rev. Stat. \u00a7 29-2264 (2)-(3) petition; (5)(a) nullify the conviction; (6) still usable for impeachment, sentencing, enhancement \u2014 https://nebraskalegislature.gov/laws/statutes.php?statute=29-2264 | Neb. Rev. Stat. \u00a7 29-3523 (1),(3) non-conviction records not public after set periods; criminal justice agencies retain access \u2014 https://nebraskalegislature.gov/laws/statutes.php?statute=29-3523",
+  "medical": {
+   "qualifying_conditions": "No list. Under the 2024 initiative, a practitioner may recommend cannabis for any medical condition where in their judgment the benefits outweigh the harms",
+   "chronic_pain": "Yes (any condition the practitioner judges appropriate)",
+   "smokable_flower": "Not allowed. Commission rules ban raw plant material and any product that is smoked, combusted or vaped",
+   "purchase_or_thc_cap": "5 g total THC per 90 days (and no more than 5 oz or a 30-day supply)",
+   "physician_discretion": "Yes",
+   "recommended_category": "Restricted medical",
+   "note": "The statute lets any condition qualify, but Commission rules ban flower and vaping and cap THC at 5 g per 90 days. No patient can yet buy legally.",
+   "sources": [
+    {
+     "title": "Neb. Rev. Stat. \u00a7 71-24,104",
+     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=71-24,104",
+     "type": "statute",
+     "pinpoint": "'written recommendation' in practitioner's professional judgment for a patient's medical condition; allowable amount 5 oz",
+     "date": "current"
+    },
+    {
+     "title": "238 NAC 1, Nebraska Medical Cannabis Commission adopted regulations",
+     "url": "https://mcc.nebraska.gov/sites/default/files/medical_cannabis/Revised%20-%20238%20NAC%201%20DRAFT.3.31.pdf",
+     "type": "regulation",
+     "pinpoint": "\u00a7 13.07 5 oz / 30-day supply / 5 g Total THC per 90 days; \u00a7 13.09(B)(i)-(ii) no raw plant, no smoking/combustion/vaping",
+     "date": "approved July 1, 2026"
+    },
+    {
+     "title": "Nebraska Medical Cannabis Commission, regulations page",
+     "url": "https://mcc.nebraska.gov/node/1189",
+     "type": "regulator guidance",
+     "pinpoint": "current rules approved by AG June 30 and Governor July 1, 2026; amendments pending, expected early 2027",
+     "date": "accessed Nov. 28, 2026"
+    }
+   ]
+  }
+ },
+ "NM": {
+  "step": "Partly destroyed automatically",
+  "note": "Records for cannabis conduct that is no longer a crime are expunged automatically after two years, and the law treats them as never having occurred. Cases mixed with other charges need a request.",
+  "sources": "NMSA 1978, \u00a7 29-3A-8 (Justia, 2025) A automatic expungement 2 years after conviction/arrest; B AOC verification/expedited request; C mixed-charge cases on request \u2014 https://law.justia.com/codes/new-mexico/chapter-29/article-3a/section-29-3a-8/",
+  "medical": null
+ },
+ "OH": {
+  "step": "Destroyed on petition",
+  "note": "People must apply to a court, pay a $50 fee (waived if indigent) and attend a hearing to expunge old minor cannabis possession records. Expunged records are destroyed and the case is treated as never having occurred.",
+  "sources": "Ohio Rev. Code 2953.321 (A)(1) expunge = 'destroy, delete, and erase'; (B)-(C) application on/after Mar. 20, 2026; (D)-(E) hearing; (F) considered not to have occurred; (G) $50 fee \u2014 https://codes.ohio.gov/ohio-revised-code/section-2953.321",
+  "medical": null
+ },
+ "PA": {
+  "step": "Destroyed on petition",
+  "note": "Pennsylvania only seals small cannabis possession convictions automatically, under Clean Slate. Destroying the record requires a pardon, which the person must apply for; the court then expunges it.",
+  "sources": "18 Pa.C.S. \u00a7 9122 (official text) (a)(2.1) pardon; (a.1) Board of Pardons notice, court 'shall order' expungement; (b) age 70 / deceased / summary \u2014 https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.091.022.000..HTM | 18 Pa.C.S. \u00a7 9122.2, Clean slate limited access (official text) (a)(1) automatic limited access for misdemeanors punishable by up to 2 years after 7 years; (c) access limits \u2014 https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.091.022.002..HTM",
+  "medical": {
+   "qualifying_conditions": "24 serious medical conditions (e.g., anxiety disorders, autism, cancer, epilepsy, PTSD, opioid use disorder, neuropathies, severe chronic or intractable pain), plus any the Advisory Board recommends and the Secretary approves",
+   "chronic_pain": "Yes: 'severe chronic or intractable pain of neuropathic origin or severe chronic or intractable pain'. The earlier requirement that opioids be contraindicated or ineffective was dropped in 2018",
+   "smokable_flower": "Smoking is not allowed, but dry leaf/flower is sold for vaporizing (since 2018)",
+   "purchase_or_thc_cap": "Up to a 90-day supply as set by the practitioner's certification; no THC cap",
+   "physician_discretion": "No. Limited to the listed serious medical conditions",
+   "recommended_category": "Medical",
+   "note": "Flower can be vaporized, severe chronic pain qualifies with no extra hurdle, and the supply is set by the doctor rather than a low THC cap.",
+   "sources": [
+    {
+     "title": "Pa. Dept. of Health, Medical Marijuana Patients",
+     "url": "https://www.pa.gov/en/agencies/health/programs/medical-marijuana/medical-marijuana-patients.html",
+     "type": "regulator guidance",
+     "pinpoint": "list of serious medical conditions (24; page FAQ says 23)",
+     "date": "accessed Nov. 28, 2026"
+    },
+    {
+     "title": "Pa. Bulletin 48 Pa.B. 2898, Medical Marijuana Advisory Board recommendations",
+     "url": "https://www.pabulletin.com/secure/data/vol48/48-19/747.html",
+     "type": "regulator notice",
+     "pinpoint": "Rec. 3 broadened pain condition; Recs. 14, 20, 21 dry leaf for vaporization adopted",
+     "date": "May 12, 2018"
+    }
+   ]
+  }
+ },
+ "SD": {
+  "step": "Sealed on petition",
+  "note": "South Dakota has no way to clear a cannabis conviction. Arrests that end without a conviction can be expunged on application, which restores the person's legal status but does not erase the record.",
+  "sources": "SDCL 23A-3-27 (S.D. Legislature) application to expunge arrest record: no charge filed, dismissal, acquittal \u2014 https://sdlegislature.gov/api/Statutes/23A-3-27.html | SDCL 23A-3-32 (S.D. Legislature) restored to pre-arrest status 'in the contemplation of the law'; no perjury for nondisclosure \u2014 https://sdlegislature.gov/api/Statutes/23A-3-32.html",
+  "medical": {
+   "qualifying_conditions": "About 10 plus Health Department additions: chronic or debilitating conditions causing cachexia, severe debilitating pain, severe nausea, seizures or severe persistent muscle spasms; cancer with severe or chronic pain; AIDS/HIV; ALS; MS; Crohn's; epilepsy; glaucoma; PTSD",
+   "chronic_pain": "Yes: 'severe, debilitating pain' caused by a chronic or debilitating disease or its treatment",
+   "smokable_flower": "Allowed",
+   "purchase_or_thc_cap": "Allowable amount 3 oz of cannabis (product amounts set by rule); no THC cap in statute",
+   "physician_discretion": "No. Certification must name a qualifying debilitating condition",
+   "recommended_category": "Medical",
+   "note": "Flower is allowed, severe pain qualifies, and patients may have 3 oz with no low THC cap.",
+   "sources": [
+    {
+     "title": "SDCL 34-20G-1 (S.D. Legislature)",
+     "url": "https://sdlegislature.gov/api/Statutes/34-20G-1.html",
+     "type": "statute",
+     "pinpoint": "(1) allowable amount 3 oz; (8) debilitating medical condition",
+     "date": "current"
+    }
+   ]
+  }
+ },
+ "UT": {
+  "step": "Sealed automatically",
+  "note": "Utah automatically 'expunges' some old misdemeanor cannabis convictions, but its law defines expungement as sealing or restricting access and says it does not include destroying the record.",
+  "sources": "Utah Code 77-40a-101 (eff. 7/1/2026) (2) automatic expungement without petition; (8) clean slate eligible case; (16)(a) expunge = seal or restrict; (16)(b) 'does not include the destruction of a record' \u2014 https://le.utah.gov/xcode/Title77/Chapter40A/C77-40a-S101_2026050620260701.pdf",
+  "medical": {
+   "qualifying_conditions": "17 listed (incl. Alzheimer's, ALS, autism, cancer, cachexia, Crohn's, epilepsy, MS, PTSD, terminal illness, persistent pain, acute pain), plus Compassionate Use Board case-by-case approvals",
+   "chronic_pain": "Yes: pain lasting longer than two weeks that isn't adequately managed, in the provider's opinion, despite non-opioid medications or physical interventions; acute pain also qualifies (limited supply)",
+   "smokable_flower": "Smoking is not allowed, but unprocessed flower is sold and vaping is allowed",
+   "purchase_or_thc_cap": "Per 30 days (provider-set, maximum): 113 g of unprocessed flower plus 20 g of total THC in other forms",
+   "physician_discretion": "No. Unlisted conditions require Compassionate Use Board approval case by case",
+   "recommended_category": "Medical",
+   "note": "Flower can be vaporized, pain lasting over two weeks qualifies, and the monthly limit of 113 g flower plus 20 g THC is generous.",
+   "sources": [
+    {
+     "title": "Utah Code 26B-4-203 (eff. 7/1/2025)",
+     "url": "https://le.utah.gov/xcode/Title26B/Chapter4/C26B-4-S203_2025070120250507.pdf",
+     "type": "statute",
+     "pinpoint": "(2)(a)-(q) qualifying conditions; (o) persistent pain; (p) acute pain; (q) Compassionate Use Board",
+     "date": "eff. July 1, 2025"
+    },
+    {
+     "title": "Utah Center for Medical Cannabis, Patients",
+     "url": "https://medicalcannabis.utah.gov/patients/",
+     "type": "regulator guidance",
+     "pinpoint": "monthly limit 113 g flower + 20 g THC; vaping legal; do not smoke",
+     "date": "accessed Nov. 28, 2026"
+    }
+   ]
+  }
+ },
+ "WA": {
+  "step": "Destroyed on petition",
+  "note": "Courts must vacate misdemeanor cannabis convictions on application, and the person may then say they were never convicted. Records are restricted to police and courts, not destroyed, and the conviction can still count in later prosecutions.",
+  "sources": "RCW 9.96.060 (official PDF) (5) 'shall vacate' on application (21+ at offense); (8)(a) released from penalties, may state never convicted, but usable in later prosecution; (9) records not disseminated except to criminal justice agencies \u2014 https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%20%209%20%20TITLE/RCW%20%20%209%20.%2096%20%20CHAPTER/RCW%20%20%209%20.%2096%20.060.pdf",
+  "medical": null
+ },
+ "WY": {
+  "step": "Sealed on petition",
+  "note": "Wyoming lets people petition once to expunge a misdemeanor possession record, but expungement only restricts the state record and seals the court file. The record is not destroyed.",
+  "sources": "Wyo. Stat. \u00a7 7-13-1501 (Justia, 2025) petition after 5 years; court files placed under seal; (k) one time only \u2014 https://law.justia.com/codes/wyoming/title-7/chapter-13/article-15/section-7-13-1501/",
+  "medical": null
+ }
+}
