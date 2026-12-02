@@ -187,6 +187,8 @@ h2.pname { font-size: 25pt; white-space: nowrap; }
 /* links: visible but quiet in print */
 a { color: inherit; text-decoration: underline; text-decoration-color: rgba(200,16,46,.55); text-underline-offset: 1.5px; text-decoration-thickness: .6pt; }
 .back a, .cover a { text-decoration-color: rgba(248,246,241,.5); }
+.lhead h2.serif { font-size: 26pt; line-height: 1.02; }
+.ldeck { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 16pt; color: var(--red); margin-top: 6px; }
 
 /* ---------- screen overrides: the print pages become web sections ---------- */
 html, body { background: #fff; }
@@ -266,7 +268,7 @@ body.web { font-size: 16px; }
 .web .kf-l { font-size: 20px; } .web .kf-t { font-size: 15.5px; }
 .web .letter-cols p { font-size: 17px; line-height: 1.55; margin-bottom: 12px; }
 .web .letter-cols { column-gap: 44px; }
-.web .lhead { grid-template-columns: 1fr 150px; } .web .portrait-sm { width: 150px; height: 176px; }
+.web .lhead { grid-template-columns: 1fr 150px; } .web .ldeck { font-size: 24px; } .web .portrait-sm { width: 150px; height: 176px; }
 .web .lsrc { font-size: 13px !important; }
 .web .pull { font-size: 24px; }
 @media (max-width: 800px) {
