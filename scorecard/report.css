@@ -227,6 +227,14 @@ body.web { font-size: 16px; }
 .btn { display: inline-block; padding: 11px 18px; font-weight: 700; text-decoration: none; border-radius: 3px; background: var(--red); color: #fff !important; }
 .btn.ghost { background: transparent; border: 1.5px solid var(--paper); }
 .hero .cover-mapwrap { position: static; margin-top: 34px; }
+.hero .cover-map a rect { transition: opacity .15s; } .hero .cover-map a:hover rect, .hero .cover-map a:focus rect { opacity: .75; }
+.hero .cover-map a { text-decoration: none; } .hero .cover-map a:focus { outline: none; } .hero .cover-map a:focus-visible rect { stroke: #fff; stroke-width: 2; }
+@media (min-width: 1000px) {
+  .hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 44px; align-items: center; max-width: 1080px; padding: 48px 28px 44px; }
+  .hero h1 { font-size: clamp(44px, 4.6vw, 68px); }
+  .hero p { font-size: 18px; }
+  .hero .cover-mapwrap { margin-top: 0; }
+}
 .statelinks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-top: 18px; }
 .statelinks a { display: block; padding: 10px 12px; background: var(--paper); text-decoration: none; border-left: 4px solid var(--red); }
 .statelinks a b { display: block; font-size: 16px; }

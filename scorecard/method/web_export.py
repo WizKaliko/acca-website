@@ -41,6 +41,14 @@ body.web { font-size: 16px; }
 .btn { display: inline-block; padding: 11px 18px; font-weight: 700; text-decoration: none; border-radius: 3px; background: var(--red); color: #fff !important; }
 .btn.ghost { background: transparent; border: 1.5px solid var(--paper); }
 .hero .cover-mapwrap { position: static; margin-top: 34px; }
+.hero .cover-map a rect { transition: opacity .15s; } .hero .cover-map a:hover rect, .hero .cover-map a:focus rect { opacity: .75; }
+.hero .cover-map a { text-decoration: none; } .hero .cover-map a:focus { outline: none; } .hero .cover-map a:focus-visible rect { stroke: #fff; stroke-width: 2; }
+@media (min-width: 1000px) {
+  .hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 44px; align-items: center; max-width: 1080px; padding: 48px 28px 44px; }
+  .hero h1 { font-size: clamp(44px, 4.6vw, 68px); }
+  .hero p { font-size: 18px; }
+  .hero .cover-mapwrap { margin-top: 0; }
+}
 .statelinks { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-top: 18px; }
 .statelinks a { display: block; padding: 10px 12px; background: var(--paper); text-decoration: none; border-left: 4px solid var(--red); }
 .statelinks a b { display: block; font-size: 16px; }
@@ -160,12 +168,13 @@ def sec(b, cls=''):
 # ---------- report page ----------
 appx = next(i for i, (b, c, f) in enumerate(pages) if 'eyebrow">Appendix' in b)
 links = ''.join(f'<a href="/scorecard/{s.lower()}/"><b>{E(FS[s]["n"])}</b><span>{E(legal(s))}</span></a>' for s in ORDER)
-hero = f'''<div class="hero"><div class="hero-in">
+CMAP_WEB = re.sub(r'(<rect [^>]*/><text [^>]*>([A-Z]{2})</text>)', lambda m: f'<a href="/scorecard/{m.group(2).lower()}/" aria-label="{E(FS[m.group(2)]["n"])}">{m.group(1)}</a>', CMAP)
+hero = f'''<div class="hero"><div class="hero-in"><div class="hero-copy">
 <div class="kicker">2026 Scorecard Report</div>
 <h1>The State of the American Cannabis Consumer</h1>
 <p>How all 50 states and Washington, D.C., treat the adults who use cannabis: access, protections, equity and who controls the market.</p>
 <div class="btns"><a class="btn" href="#get-report">{"Get the report (PDF)" if PDF_LIVE else "Get the report"}</a><a class="btn ghost" href="/scorecard/explore/">Explore the data</a></div>
-<div class="cover-mapwrap">{CMAP}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
+</div><div class="cover-mapwrap">{CMAP_WEB}<div class="cover-leg"><b>Am I protected?</b> {CLEG}</div></div>
 </div></div>'''
 if PDF_LIVE:
     GATE_LEDE = 'All 65 pages, with a one-page profile for every state. Tell us where to send updates and the download opens right away.'
