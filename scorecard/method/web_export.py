@@ -246,7 +246,7 @@ for i, s in STATE_OF_PAGE.items():
 <ol class="corr-list"><li>The state and the fact you're correcting (for example, "Ohio, possession limit").</li><li>What it should say.</li><li>A link to the source: the statute, regulation or official record.</li></ol>
 <p class="corr-email" data-corrections hidden>Email your correction to <a data-corrections-email href="#"></a>.</p>
 <p class="corr-email" data-corrections-missing>Our corrections inbox is being set up. Check back soon.</p>
-<p>We review every correction. When one changes a rating, we update the Scorecard and list the change, with its date, in the <a href="/scorecard/explore/#method">corrections log</a>.</p>'''), '', 'How to send a correction to the American Cannabis Consumer Scorecard.', script=True))
+<p>We review corrections. When one changes a rating, we update the Scorecard.</p>'''), '', 'How to send a correction to the American Cannabis Consumer Scorecard.', script=True))
 # explore tool: method page links to the corrections page
 xp = SITE / 'explore' / 'index.html'; xh = xp.read_text()
 xh = xh.replace('Corrections: <a href="mailto:[corrections email]">[corrections email]</a>.', 'Corrections: <a href="/scorecard/corrections/">send a correction</a>, with a source.'); xp.write_text(xh)
