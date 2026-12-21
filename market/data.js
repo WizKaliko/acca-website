@@ -11,7 +11,7 @@
         lead    optional: how the header line should read when this is the newest entry ("On Jan. 15, ...")
         source  a filing, court record, official notice or named news outlet
         url     link to that source, or "" if none
-        see     where the page covers it: ch1 to ch9, or a full-record id (lookup, states, brands, money, groups, rules, equity, method)
+        see     where the page covers it: ch1 to ch8, or a full-record id (lookup, states, brands, money, groups, rules, equity, method)
    3. Change "updated" to today's date.
    4. Readers without JavaScript see the copy of the list typed into index.html (the <ol id="moves">).
       Paste the new entry there too when you can; readers with JavaScript always get this file's list.

@@ -137,7 +137,7 @@
       while (out.firstChild) out.removeChild(out.firstChild);
       if (!norm(v)) return;
       if (r.show.length) { r.show.forEach(function (it) { out.appendChild(render(it)); }); return; }
-      if (r.hits.length) { out.appendChild(el('p', 'mk-count', r.hits.length + ' names match. Pick one from the index below.')); return; }
+      if (r.hits.length) { if ($('index')) $('index').open = true; out.appendChild(el('p', 'mk-count', r.hits.length + ' names match. Pick one from the index below.')); return; }
       var p = el('p', null, 'Not on our list yet. '), a = el('a', null, 'Tell us the store name.');
       a.href = '/scorecard/corrections/'; p.appendChild(a); out.appendChild(p);
     }
