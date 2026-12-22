@@ -83,7 +83,7 @@ window.MARKET = {
     "text": "Marijuana Moment reported that 13 of the 14 House candidates that super PAC backed lost.",
     "source": "Marijuana Moment, Nov. 13, 2026",
     "url": "",
-    "see": "ch7"
+    "see": "ch5"
   },
   {
     "id": "2026-11-03-mass-q8",
