@@ -600,3 +600,17 @@ html.scorecard-live [data-scorecard-off]{display:none}
 .finder-band a{color:var(--paper)}
 .finder-band .prose p{color:#E8E4DC}
 .sec.finder-band + .sec{border-top:0}
+
+/* policy pages */
+.policy{max-width:760px}
+.policy h1{margin-bottom:10px}
+.policy h2{font-size:clamp(24px,3vw,30px);margin:36px 0 10px}
+.policy p,.policy li{font-size:18px}
+.policy ul{padding-left:22px;display:grid;gap:8px}
+.policy a{overflow-wrap:anywhere}
+.policy-key{border-left:5px solid var(--red);padding:12px 18px;background:var(--stone)}
+.final-sale{margin-top:28px}
+.cards{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.policy .cards{padding:0;display:flex}
+.cards li{border:1px solid var(--line);background:var(--white);padding:6px 12px;font-size:15px;font-weight:600}
+.foot .legal .policies{display:block;margin-bottom:10px;line-height:2}
