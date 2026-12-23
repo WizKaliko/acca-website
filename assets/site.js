@@ -235,7 +235,7 @@ if (MARKET_LIVE) document.documentElement.classList.add('market-live');
   var counter = document.querySelector('[data-founding-count]');
   if (counter) post({ kind: 'count' }).then(function (r) {
     if (r.ok && typeof r.founding === 'number' && r.founding >= 10) {
-      counter.textContent = r.founding + ' of 100 founding spots pledged.'; counter.hidden = false;
+      counter.textContent = r.founding + ' of 250 founding spots pledged.'; counter.hidden = false;
     }
   }).catch(function () {});
 })();
